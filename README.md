@@ -1,10 +1,23 @@
 # FIR-LMS-VLSI — GEI1064 — architecture A0
 
-## Prototype A1 de Haroun avec les outils disponibles
+## A1 de Haroun : simulation Model Composer validee
+
+Le modele natif `model_composer/A1_LMS/A1_LMS.slx` a ete genere et simule
+avec Model Composer 2022.2 et MATLAB R2021b Update 8. Sur les 2000 couples
+x/d du jeu commun regenere, y, e et les cinq poids apres mise a jour sont
+exactement egaux a la reference MATLAB : Emax_y = Emax_e = Ew_max = 0.
+Les CSV et metriques sont dans `synthesis/A1/MC_regenerated`.
+MSE initiale = 0,031266345 ; MSE finale = 0,00012834324 ; Ge = 23,867 dB.
+La generation HDL MC a ete tentee : licence SysGen absente (journal dans
+`synthesis/A1/MC_regenerated/generation_error.log`). La synthese MC et son
+timing restent bloques par cette licence ; les chiffres VHDL directs
+ci-dessous ne constituent pas les mesures du modele MC.
+
+### Essais anterieurs et variante VHDL directe
 
 La branche `A1-LMS` ajoute un prototype **Simulink R2025a**, une référence
 MATLAB indépendante et une variante **VHDL directe / Vivado 2022.2**.
-Ce prototype ne constitue pas encore le modèle Vitis Model Composer imposé.
+Le modele R2025a reste un prototype numerique distinct du modele MC natif.
 Les essais DEMO sur 2000 points donnent zéro écart y/e/poids dans Simulink,
 le RTL et la netlist fonctionnelle. Le préfixe disponible de 300 références
 est également vérifié dans Simulink. Les données DEMO sont identifiées.
@@ -17,8 +30,8 @@ Le précédent rapport R2025a décrit les essais DEMO historiques.
 Un jeu complet x/d est maintenant régénéré selon la méthode du script fourni
 du cours, graine 1064 : `data/inputs/common_regenerated`. Il remplace le
 préfixe incomplet pour les nouveaux essais A1 ; les anciennes entrées et les
-nouveaux désirés ne sont pas mélangés. La validation Model Composer reste à
-exécuter. Le statut A0 décrit ci-dessous concerne ses essais historiques.
+nouveaux désirés ne sont pas mélangés. La simulation Model Composer sur ce
+jeu est validee. Le statut A0 décrit ci-dessous concerne ses essais historiques.
 
 Responsable : Mourad Chrami. A0 fournit le FIR a coefficients fixes de
 reference. Haroun reprend ensuite cette base pour A1 (FIR-LMS).
@@ -28,7 +41,8 @@ Depot public : https://github.com/mourad97ch/FIR-LMS-VLSI
 Equipe : Mourad Chrami (`mourad97ch`), Haroun (`harounazzabi`),
 Aziz (`medazizamiri5`) et Hatem (`ChaabaneHatem`).
 Mourad realise A0 ; Haroun reprend A1 ; Aziz prepare A2 (D1=5, D2=3) ;
-Hatem prepare A3 et l'integration finale. Seule A0 est validee a ce stade.
+Hatem prepare A3 et l'integration finale. A0 est validee et A1 est validee
+en simulation MC ; sa synthese et son timing restent distincts.
 Les confirmations humaines de verification croisee restent a consigner.
 
 Pour Haroun : cloner ce depot, consulter `synthesis/A0/RESULTATS_A0.txt`,

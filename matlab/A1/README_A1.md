@@ -60,7 +60,7 @@ existante dans vivado_direct concerne le même circuit, indépendant du jeu
 d'entrée. build_A1_vivado.tcl permet de la régénérer. Les journaux distinguent
 les comparaisons fonctionnelles d'un PASS de timing : le STA global échoue.
 
-## Flot Model Composer préparé, exécution restant à réaliser
+## Flot Model Composer execute et compare
 
 Sur Model Composer 2022.2 avec MATLAB R2021a/b :
 
@@ -72,13 +72,18 @@ valider_A1_ModelComposer(dataset,'regenerated');
 
 Le générateur crée les blocs HDL natifs et le validateur calcule les CSV et
 métriques MC après une simulation réelle. Ces scripts refusent R2025a.
-Ils n'ont pas été exécutés dans MC sur ce poste. Le modèle R2025a ne doit
-pas être renommé A1_LMS.slx pour faire croire à un modèle MC validé.
-Les sorties MC réussies iront sous synthesis/A1/MC_regenerated.
+Ils ont ete executes avec MATLAB R2021b Update 8 et Model Composer 2022.2.
+Le modele natif est model_composer/A1_LMS/A1_LMS.slx. Les 2000 points y/e
+et les cinq poids correspondent exactement a MATLAB (tous les Emax nuls).
+Les CSV sont sous synthesis/A1/MC_regenerated, avec metrics.json.
+MSE_start=0.031266344990581271, MSE_ss=0.00012834323570132256,
+Ge=23.8670413 dB. Les horodatages ont aussi ete compares sans decalage libre.
 
 Le choix d'arrondi suit AMD UG1483 2022.2 :
 https://docs.amd.com/r/2022.2-English/ug1483-model-composer-sys-gen-user-guide/Convert
 
-Le jeu complet n'est plus bloquant. Restent l'exécution/synthèse/cross-probing
-du modèle MC dans l'environnement compatible et la vérification humaine
+Le jeu complet et la simulation MC sont valides. Restent la synthese/cross-probing
+du modèle MC et la vérification humaine
 prévue avec l'équipe. Les résultats Simulink/VHDL ne les remplacent pas.
+La generation HDL a ete tentee avec generer_A1_MC : echec de checkout de
+licence SysGen. Le journal brut est dans MC_regenerated/generation_error.log.

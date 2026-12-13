@@ -1,5 +1,5 @@
 function modelFile=creer_A1_ModelComposer(dataset,scope)
-% Generateur natif Vitis Model Composer 2022.2 ; non execute sur ce poste.
+% Generateur natif valide sous Vitis Model Composer 2022.2 / MATLAB R2021b.
 % Sources API : AMD UG1483 2022.2, API for Programmatic Generation et Convert.
 % Les gardes precedant new_system empechent un faux modele MC sous R2025a.
 if nargin<2,scope='demo';end

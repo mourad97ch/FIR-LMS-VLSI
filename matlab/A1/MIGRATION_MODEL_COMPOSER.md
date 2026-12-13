@@ -1,5 +1,10 @@
 # Reprise A1 dans Model Composer 2022.2
 
+Reprise executee : le modele natif A1_LMS.slx a ete simule sous R2021b
+Update 8 / MC 2022.2. Les 2000 points du jeu commun donnent zero ecart sur
+y/e/les cinq poids. Preuves : synthesis/A1/MC_regenerated. La synthese et
+le timing MC restent a mesurer ; la procedure ci-dessous reste reproductible.
+
 Le fichier `A1_LMS_Simulink_R2025a.slx` est un modèle numérique exécuté, pas un
 modèle contenant des blocs HDL AMD. Ne pas le renommer simplement `A1_LMS.slx`
 pour annoncer une conformité Model Composer.
