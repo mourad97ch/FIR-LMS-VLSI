@@ -62,6 +62,3 @@ Le modèle attendu est `00_MODELS/A1_LMS.slx`.
 4. Mesurer MSE_start sur 1–200, MSE_ss sur 1801–2000 et Ge.
 5. Synthétiser, caractériser ressources, latence, pire chemin et cross-probing.
 6. Comparer A0–A1 et rédiger l'analyse de boucle Tloop ≈ NM*TM + NA*TA.
-
-Assistance Codex : préparation du candidat, lecture de l'énoncé, tests et
-correction du gel hérité du Lab A2 ; aucune vérification humaine croisée revendiquée.
