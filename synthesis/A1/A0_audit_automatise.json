@@ -1,0 +1,6 @@
+{
+  "method": "Recalcul entier Python des CSV A0 publies ; pas de nouvelle simulation MC ni verification humaine",
+  "samples": 2000,
+  "different_samples": 0,
+  "source_commit": "bd467af"
+}

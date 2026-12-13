@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# xsim v2022.2.2 (64-bit)
+# SW Build 3788238 on Tue Feb 21 20:00:34 MST 2023
+# IP Build 3783773 on Tue Feb 21 23:41:56 MST 2023
+# Start of session at: Sun Dec 13 09:45:15 2026
+# Process ID: 48336
+# Current directory: C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/rtl
+# Command line: xsim.exe -log a1_rtl_check.log -mode tcl -source {xsim.dir/a1_rtl_check/xsim_script.tcl}
+# Log file: C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/rtl/a1_rtl_check.log
+# Journal file: C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/rtl\xsim.jou
+# Running On: LAPTOP-P1SR9LPD, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 16, Host memory: 16438 MB
+#-----------------------------------------------------------
+source xsim.dir/a1_rtl_check/xsim_script.tcl
+# xsim {a1_rtl_check} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Note: A1_RTL_CHECK samples=2000 errors=0
+Time: 100013500 ps  Iteration: 0  Process: /a1_lms_tb/line__19  File: C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/rtl/a1_lms_tb.vhd
+Note: A1_RTL_PASS_DEMO_NOT_OFFICIAL
+Time: 100013500 ps  Iteration: 0  Process: /a1_lms_tb/line__19  File: C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/rtl/a1_lms_tb.vhd
+$stop called at time : 100013500 ps
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 13 09:45:17 2026...

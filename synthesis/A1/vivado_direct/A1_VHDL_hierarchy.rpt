@@ -1,0 +1,28 @@
+Copyright 1986-2023 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2.2 (win64) Build 3788238 Tue Feb 21 20:00:34 MST 2023
+| Date         : Sun Dec 13 09:45:45 2026
+| Host         : LAPTOP-P1SR9LPD running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/vivado_direct/A1_VHDL_hierarchy.rpt
+| Design       : a1_lms
+| Device       : xc7k160tfbg676-3
+| Speed File   : -3
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------+--------+------------+------------+---------+------+-----+--------+--------+------------+
+| Instance | Module | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------+--------+------------+------------+---------+------+-----+--------+--------+------------+
+| a1_lms   |  (top) |        867 |        867 |       0 |    0 |  32 |      0 |      0 |         10 |
++----------+--------+------------+------------+---------+------+-----+--------+--------+------------+
+
+

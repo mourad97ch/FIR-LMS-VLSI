@@ -1,5 +1,21 @@
 # FIR-LMS-VLSI — GEI1064 — architecture A0
 
+## Prototype A1 de Haroun avec les outils disponibles
+
+La branche `A1-LMS` ajoute un prototype **Simulink R2025a**, une référence
+MATLAB indépendante et une variante **VHDL directe / Vivado 2022.2**.
+Ce prototype ne constitue pas encore le modèle Vitis Model Composer imposé.
+Les essais DEMO sur 2000 points donnent zéro écart y/e/poids dans Simulink,
+le RTL et la netlist fonctionnelle. Le préfixe disponible de 300 références
+est également vérifié dans Simulink. Les données DEMO sont identifiées.
+Le STA VHDL direct échoue au contrat global : WNS = -9,106 ns.
+
+Voir `matlab/A1/README_A1.md`, la procédure
+`matlab/A1/MIGRATION_MODEL_COMPOSER.md` et
+`report/A1/Rapport_A1_Haroun_R2025a.pdf` pour les résultats et limites.
+Les 2000 références désirées officielles et la validation Model Composer
+restent nécessaires. Le statut A0 décrit ci-dessous concerne le flot A0.
+
 Responsable : Mourad Chrami. A0 fournit le FIR a coefficients fixes de
 reference. Haroun reprend ensuite cette base pour A1 (FIR-LMS).
 

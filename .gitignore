@@ -20,3 +20,10 @@ netlist*/
 /report/verification/
 __pycache__/
 ~$*
+
+# A1: keep sources and selected evidence, not generated simulator workspaces.
+xsim.dir/
+/synthesis/A1/candidat_300_rejete/
+/synthesis/A1/vivado_direct/A1_VHDL_funcsim.v
+!/synthesis/A1/rtl/a1_rtl_check.log
+!/synthesis/A1/rtl/a1_netlist_check.log

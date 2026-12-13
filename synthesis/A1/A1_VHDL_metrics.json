@@ -1,0 +1,20 @@
+{
+  "scope": "VHDL direct, post-synthese, non Model Composer, donnees demo",
+  "LUT": 867,
+  "FF_external_to_DSP": 32,
+  "DSP": 10,
+  "BRAM": 0,
+  "WNS_ns": -9.106,
+  "critical_path_ns": 21.571,
+  "WHS_ns": 0.082,
+  "startpoint": "x[15]",
+  "endpoint": "w0_next[0]",
+  "requirement_ns": 12.5,
+  "target_clock_ns": 25,
+  "timing_pass": false,
+  "estimated_fmax_mhz_same_halfcycle_geometry": 23.14171989262242,
+  "rtl_demo_samples": 2000,
+  "rtl_differences": 0,
+  "netlist_demo_samples": 2000,
+  "netlist_differences": 0
+}

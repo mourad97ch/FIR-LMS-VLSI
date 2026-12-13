@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# xsim v2022.2.2 (64-bit)
+# SW Build 3788238 on Tue Feb 21 20:00:34 MST 2023
+# IP Build 3783773 on Tue Feb 21 23:41:56 MST 2023
+# Start of session at: Sun Dec 13 09:47:25 2026
+# Process ID: 18856
+# Current directory: C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/rtl
+# Command line: xsim.exe -log a1_netlist_check.log -mode tcl -source {xsim.dir/a1_netlist_check/xsim_script.tcl}
+# Log file: C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/rtl/a1_netlist_check.log
+# Journal file: C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/rtl\xsim.jou
+# Running On: LAPTOP-P1SR9LPD, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 16, Host memory: 16438 MB
+#-----------------------------------------------------------
+source xsim.dir/a1_netlist_check/xsim_script.tcl
+# xsim {a1_netlist_check} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+A1_NETLIST_CHECK samples=2000 errors=0
+A1_NETLIST_PASS_DEMO_NOT_OFFICIAL
+$finish called at time : 100213500 ps : File "C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/rtl/a1_netlist_tb.sv" Line 32
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:11 . Memory (MB): peak = 240.566 ; gain = 7.852
+exit
+INFO: xsimkernel Simulation Memory Usage: 21688 KB (Peak: 21688 KB), Simulation CPU Usage: 11468 ms
+INFO: [Common 17-206] Exiting xsim at Sun Dec 13 09:47:39 2026...

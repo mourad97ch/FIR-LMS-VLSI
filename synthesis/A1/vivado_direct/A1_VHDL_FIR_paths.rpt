@@ -1,0 +1,193 @@
+Copyright 1986-2023 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2.2 (win64) Build 3788238 Tue Feb 21 20:00:34 MST 2023
+| Date         : Sun Dec 13 09:49:19 2026
+| Host         : LAPTOP-P1SR9LPD running 64-bit major release  (build 9200)
+| Command      : report_timing -from [get_ports x*] -to [get_ports y*] -max_paths 3 -input_pins -file C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/vivado_direct/A1_VHDL_FIR_paths.rpt
+| Design       : a1_lms
+| Device       : 7k160t-fbg676
+| Speed File   : -3  PRODUCTION 1.12 2017-02-17
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             2.991ns  (required time - arrival time)
+  Source:                 x[15]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            y[0]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.474ns  (logic 8.607ns (90.847%)  route 0.867ns (9.153%))
+  Logic Levels:           6  (DSP48E1=4 IBUF=1 OBUF=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  x[15] (IN)
+                         net (fo=0)                   0.000    12.500    x[15]
+                                                                      r  x_IBUF[15]_inst/I
+                         IBUF (Prop_ibuf_I_O)         0.760    13.260 r  x_IBUF[15]_inst/O
+                         net (fo=55, unplaced)        0.434    13.694    x_IBUF[15]
+                                                                      r  RESIZE0/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_PCOUT[47])
+                                                      2.517    16.211 r  RESIZE0/PCOUT[47]
+                         net (fo=1, unplaced)         0.000    16.211    RESIZE0_n_106
+                                                                      r  RESIZE0__0/PCIN[47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.064    17.275 r  RESIZE0__0/PCOUT[47]
+                         net (fo=1, unplaced)         0.000    17.275    RESIZE0__0_n_106
+                                                                      r  RESIZE0__1/PCIN[47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.064    18.339 r  RESIZE0__1/PCOUT[47]
+                         net (fo=1, unplaced)         0.000    18.339    RESIZE0__1_n_106
+                                                                      r  RESIZE0__2/PCIN[47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[0])
+                                                      0.938    19.277 r  RESIZE0__2/P[0]
+                         net (fo=2, unplaced)         0.434    19.710    y_OBUF[0]
+                                                                      r  y_OBUF[0]_inst/I
+                         OBUF (Prop_obuf_I_O)         2.263    21.974 r  y_OBUF[0]_inst/O
+                         net (fo=0)                   0.000    21.974    y[0]
+                                                                      r  y[0] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.974    
+  -------------------------------------------------------------------
+                         slack                                  2.991    
+
+Slack (MET) :             2.991ns  (required time - arrival time)
+  Source:                 x[15]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            y[10]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.474ns  (logic 8.607ns (90.847%)  route 0.867ns (9.153%))
+  Logic Levels:           6  (DSP48E1=4 IBUF=1 OBUF=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  x[15] (IN)
+                         net (fo=0)                   0.000    12.500    x[15]
+                                                                      r  x_IBUF[15]_inst/I
+                         IBUF (Prop_ibuf_I_O)         0.760    13.260 r  x_IBUF[15]_inst/O
+                         net (fo=55, unplaced)        0.434    13.694    x_IBUF[15]
+                                                                      r  RESIZE0/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_PCOUT[47])
+                                                      2.517    16.211 r  RESIZE0/PCOUT[47]
+                         net (fo=1, unplaced)         0.000    16.211    RESIZE0_n_106
+                                                                      r  RESIZE0__0/PCIN[47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.064    17.275 r  RESIZE0__0/PCOUT[47]
+                         net (fo=1, unplaced)         0.000    17.275    RESIZE0__0_n_106
+                                                                      r  RESIZE0__1/PCIN[47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.064    18.339 r  RESIZE0__1/PCOUT[47]
+                         net (fo=1, unplaced)         0.000    18.339    RESIZE0__1_n_106
+                                                                      r  RESIZE0__2/PCIN[47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[10])
+                                                      0.938    19.277 r  RESIZE0__2/P[10]
+                         net (fo=2, unplaced)         0.434    19.710    y_OBUF[10]
+                                                                      r  y_OBUF[10]_inst/I
+                         OBUF (Prop_obuf_I_O)         2.263    21.974 r  y_OBUF[10]_inst/O
+                         net (fo=0)                   0.000    21.974    y[10]
+                                                                      r  y[10] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.974    
+  -------------------------------------------------------------------
+                         slack                                  2.991    
+
+Slack (MET) :             2.991ns  (required time - arrival time)
+  Source:                 x[15]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            y[11]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.474ns  (logic 8.607ns (90.847%)  route 0.867ns (9.153%))
+  Logic Levels:           6  (DSP48E1=4 IBUF=1 OBUF=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  x[15] (IN)
+                         net (fo=0)                   0.000    12.500    x[15]
+                                                                      r  x_IBUF[15]_inst/I
+                         IBUF (Prop_ibuf_I_O)         0.760    13.260 r  x_IBUF[15]_inst/O
+                         net (fo=55, unplaced)        0.434    13.694    x_IBUF[15]
+                                                                      r  RESIZE0/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_PCOUT[47])
+                                                      2.517    16.211 r  RESIZE0/PCOUT[47]
+                         net (fo=1, unplaced)         0.000    16.211    RESIZE0_n_106
+                                                                      r  RESIZE0__0/PCIN[47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.064    17.275 r  RESIZE0__0/PCOUT[47]
+                         net (fo=1, unplaced)         0.000    17.275    RESIZE0__0_n_106
+                                                                      r  RESIZE0__1/PCIN[47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.064    18.339 r  RESIZE0__1/PCOUT[47]
+                         net (fo=1, unplaced)         0.000    18.339    RESIZE0__1_n_106
+                                                                      r  RESIZE0__2/PCIN[47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[11])
+                                                      0.938    19.277 r  RESIZE0__2/P[11]
+                         net (fo=2, unplaced)         0.434    19.710    y_OBUF[11]
+                                                                      r  y_OBUF[11]_inst/I
+                         OBUF (Prop_obuf_I_O)         2.263    21.974 r  y_OBUF[11]_inst/O
+                         net (fo=0)                   0.000    21.974    y[11]
+                                                                      r  y[11] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.974    
+  -------------------------------------------------------------------
+                         slack                                  2.991    
+
+
+
+
