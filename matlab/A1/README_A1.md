@@ -49,6 +49,28 @@ scripts PowerShell `run_RTL.ps1` et `run_netlist.ps1` sous `synthesis/A1`.
 `build_A1_vivado.tcl` génère la synthèse et le STA alternatifs.
 La procédure de migration est décrite dans `MIGRATION_MODEL_COMPOSER.md`.
 
+## Compléments préparés pour le flot imposé
+
+`creer_A1_ModelComposer(dataset,scope)` construit les blocs HDL natifs sur
+un poste MC 2022.2 + R2021a/b ; `valider_A1_ModelComposer(dataset,scope)`
+exécute la simulation, exporte les CSV y/e/poids et les métriques complètes.
+Le MAT d'entrée contient x et d, tous deux finis et de longueur 2000.
+`scope` vaut `demo` ou `official` selon la provenance réelle du fichier.
+La référence est toujours régénérée. Ces deux scripts n'ont pas été
+exécutés dans MC sur ce poste : ce statut est conservé explicitement.
+
+La conversion des blocs utilise l'arrondi symétrique loin de zéro décrit
+par AMD UG1483 2022.2 :
+https://docs.amd.com/r/2022.2-English/ug1483-model-composer-sys-gen-user-guide/Convert
+
+`A1_numeric_analysis(dataset)` compare le candidat fixe à une référence
+haute précision sur les mêmes entrées quantifiées, exporte la dynamique
+des nœuds, les six premières itérations et les saturations observées.
+Résultats DEMO : Emax_y = 0,0001932758568 ; SNRq = 79,0683 dB ; zéro
+saturation observée dans les conversions instrumentées.
+La matrice `synthesis/A1/A1_completion_matrix.csv` distingue les preuves
+disponibles des essais MC/officiels et vérifications humaines restants.
+
 Les CSV candidats ne doivent pas être renommés en CSV de validation MC.
 Les noms canoniques attendus après validation réelle sont
 `01_CSV/A1_LMS_signals.csv` et `01_CSV/A1_LMS_weights.csv`.

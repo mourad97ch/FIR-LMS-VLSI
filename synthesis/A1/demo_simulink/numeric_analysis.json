@@ -1,0 +1,21 @@
+{
+  "scope": "DEMO_NON_OFFICIEL",
+  "source": {
+    "path": "FIR-LMS-VLSI/synthesis/A1/demo_simulink/demo_inputs.mat",
+    "scope": "demo",
+    "samples": 2000,
+    "sha256": "b56be712b8b81c710ef827e119f0ac40431f0a01f987323da417cf25e0c5be92",
+    "reference_regenerated": true
+  },
+  "comparison": "Reference haute precision sur memes x/d deja quantifies",
+  "Emax_quantization_y": 0.00019327585680217751,
+  "MSE_quantization_y": 2.9847195577211552E-9,
+  "SNRq_dB": 79.068337392967379,
+  "Ew_quantization_max": 0.000260721492307589,
+  "input_saturations": 0,
+  "y_conversion_saturations": 0,
+  "error_saturations": 0,
+  "coefficient_saturations": 0,
+  "MSE_start_high_precision": 0.031511801666963254,
+  "MSE_ss_high_precision": 0.00041774660990013428
+}
