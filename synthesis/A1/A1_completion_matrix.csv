@@ -1,11 +1,11 @@
 rubric_id,requirement,status,evidence,remaining
 S4.1,Architecture FIR et LMS conventionnelle,PROTOTYPE_EXECUTED_MC_BUILDER_PREPARED,model_composer/A1_LMS/A1_LMS_Simulink_R2025a.slx;matlab/A1/creer_A1_ModelComposer.m,Executer le generateur avec les bibliotheques MC 2022.2
-S4.2,Reference MATLAB independante,EXECUTED,matlab/A1/A1_LMS_reference.m;matlab/A1/A1_FIR_LMS_reference.m,Recalculer sur donnees officielles completes
-S4.3,CSV signaux et cinq poids,DEMO_EXECUTED_OFFICIAL_PENDING,synthesis/A1/demo_simulink/DEMO_GENERE_2000_signals.csv;synthesis/A1/demo_simulink/DEMO_GENERE_2000_weights.csv,Produire les CSV MC avec le jeu officiel
-S4.4,Validation quantitative y e poids,DEMO_AND_PREFIX_EXECUTED_MC_PENDING,synthesis/A1/demo_simulink/metrics.json;matlab/A1/valider_A1_ModelComposer.m,Executer la comparaison MATLAB MC sur 2000 points officiels
-S4.5,Convergence fenetres 1-200 et 1801-2000,DEMO_EXECUTED,synthesis/A1/demo_simulink/metrics.json,Recalculer avec donnees officielles et MC
+S4.2,Reference MATLAB independante,REGENERATED_DATA_EXECUTED,matlab/A1/A1_LMS_reference.m;matlab/A1/A1_FIR_LMS_reference.m,Reference disponible pour validation MC
+S4.3,CSV signaux et cinq poids,COMMON_REGENERATED_EXECUTED_MC_PENDING,synthesis/A1/common_regenerated/A1_LMS_signals_Simulink.csv;synthesis/A1/common_regenerated/A1_LMS_weights_Simulink.csv,Produire les colonnes MC lors de la simulation MC
+S4.4,Validation quantitative y e poids,COMMON_REGENERATED_EXECUTED_MC_PENDING,synthesis/A1/common_regenerated/metrics.json;matlab/A1/valider_A1_ModelComposer.m,Executer la comparaison MATLAB MC sur le jeu commun
+S4.5,Convergence fenetres 1-200 et 1801-2000,COMMON_REGENERATED_EXECUTED,synthesis/A1/common_regenerated/metrics.json,Comparer ensuite la convergence MC
 S4.6,Ressources FPGA,VHDL_ALTERNATIVE_EXECUTED_MC_PENDING,synthesis/A1/vivado_direct/A1_VHDL_utilization.rpt,Synthetiser le modele MC reel
 S4.7,Timing et cross-probing,VHDL_ALTERNATIVE_EXECUTED_MC_PENDING,synthesis/A1/vivado_direct/A1_VHDL_timing_summary.rpt;synthesis/A1/vivado_direct/A1_VHDL_register_paths.rpt,Cross-prober les chemins du modele MC reel
 S4.8,Boucle et motivation A2,ALTERNATIVE_ANALYSED,report/A1/Rapport_A1_Haroun_R2025a.pdf,Confirmer la boucle et les delais TM TA dans MC
 TEAM,Verification croisee de Mourad,HUMAN_PENDING,NON_REALISE,Verification humaine reelle et enregistrement de sa methode
-DATA,Deux vecteurs officiels de 2000 points,BLOCKED_INPUT,d disponible sur 300 valeurs seulement,Fournir le signal desire officiel complet sans invention
+DATA,Deux vecteurs communs de 2000 points,REGENERATED_COMPLETE,data/inputs/common_regenerated/common_inputs.mat;data/inputs/common_regenerated/provenance.json,Reprendre ensemble x et d dans A0 A2 A3

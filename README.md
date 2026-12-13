@@ -12,9 +12,13 @@ Le STA VHDL direct échoue au contrat global : WNS = -9,106 ns.
 
 Voir `matlab/A1/README_A1.md`, la procédure
 `matlab/A1/MIGRATION_MODEL_COMPOSER.md` et
-`report/A1/Rapport_A1_Haroun_R2025a.pdf` pour les résultats et limites.
-Les 2000 références désirées officielles et la validation Model Composer
-restent nécessaires. Le statut A0 décrit ci-dessous concerne le flot A0.
+`report/A1/Rapport_A1_JeuCommun.pdf` pour les résultats actuels et limites.
+Le précédent rapport R2025a décrit les essais DEMO historiques.
+Un jeu complet x/d est maintenant régénéré selon la méthode du script fourni
+du cours, graine 1064 : `data/inputs/common_regenerated`. Il remplace le
+préfixe incomplet pour les nouveaux essais A1 ; les anciennes entrées et les
+nouveaux désirés ne sont pas mélangés. La validation Model Composer reste à
+exécuter. Le statut A0 décrit ci-dessous concerne ses essais historiques.
 
 Responsable : Mourad Chrami. A0 fournit le FIR a coefficients fixes de
 reference. Haroun reprend ensuite cette base pour A1 (FIR-LMS).

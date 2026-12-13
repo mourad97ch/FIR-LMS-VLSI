@@ -23,3 +23,15 @@ checkpoints ne sont pas publiés dans Git. Les preuves brutes sélectionnées
 et les scripts de reproduction sont conservés ; le ZIP local contient aussi
 les éléments binaires de validation. Le dépôt n'affirme aucune validation
 physique complète ni sur carte.
+
+## A1 : jeu commun régénéré
+
+Le fichier `data/inputs/common_regenerated/common_inputs.mat` est régénéré
+depuis la méthode de `FIR_LMS_EQ_2.m` fourni dans le Lab A2 (Messaoud Ahmed
+Ouameur, UQTR, version 1.0.0 du 1-9-2019). Ce n'est pas un fichier distribué
+par le professeur. La graine 1064, le canal, le biais du signal binaire et
+la formule historique du bruit sont documentés dans `provenance.json`.
+Les 2000 désirés sont générés avec leurs 2000 entrées correspondantes ;
+aucun remplacement des références manquantes de l'ancien yn.txt n'est fait.
+La référence LMS est recalculée et reste adaptative sur les 2000 points.
+Tous les nouveaux essais A0–A3 doivent reprendre les mêmes deux vecteurs.

@@ -1,0 +1,25 @@
+{
+  "status": "REGENERATED_FROM_COURSE_METHOD",
+  "seed": 1064,
+  "generator": "twister",
+  "samples": 2000,
+  "method_source": "FIR_LMS_EQ_2.m, Lab A2, Messaoud Ahmed Ouameur",
+  "desired_formula": "0.5*sign(2*randn(Ns,1)+1)",
+  "channel": [
+    0.5976,
+    0.02873,
+    -0.136,
+    0.0221,
+    0.00964
+  ],
+  "noise_formula": "randn(Ns,1)*10^(-10)",
+  "source_parameter_named_SNR": 10,
+  "noise_standard_deviation": 1E-10,
+  "measured_snr_db": 189.70828369004852,
+  "mu": 0.25,
+  "adaptation_samples": 2000,
+  "changes_from_old_lab": "Graine fixee ; export d complet ; adaptation A1 continue au lieu du gel ancien",
+  "teacher_supplied_file": false,
+  "same_data_required_A0_A3": true,
+  "csv_sha256": "cb3967797de584b88a32d930a547c530d8029124ba48bb6ad87854955f1aaa43"
+}

@@ -9,5 +9,5 @@ try {
     if($LASTEXITCODE -ne 0){throw 'Elaboration failed'}
     & (Join-Path $toolFolder 'xsim.bat') a1_rtl_check -runall -log a1_rtl_check.log
     if($LASTEXITCODE -ne 0){throw 'Simulation failed'}
-    if(-not (Select-String -LiteralPath a1_rtl_check.log -Pattern 'A1_RTL_PASS_DEMO_NOT_OFFICIAL' -Quiet)){throw 'PASS marker missing'}
+    if(-not (Select-String -LiteralPath a1_rtl_check.log -Pattern 'A1_RTL_PASS_REFERENCE' -Quiet)){throw 'PASS marker missing'}
 } finally {Pop-Location}

@@ -39,10 +39,20 @@ des sorties Model Composer : générer de nouvelles colonnes y_mc/e_mc/w_mc.
 Mesurer la latence et les horodatages ; ne pas chercher un décalage libre qui
 masquerait une mauvaise dépendance de coefficients.
 
-Le jeu officiel doit contenir 2000 valeurs **finies et alignées** pour x et d.
-La présence de 2000 entrées avec seulement 300 désirées ne suffit pas. Le PDF
-donne les exigences, pas les valeurs numériques, et ne contient pas de jeu
-de données joint. Les sorties historiques ne constituent pas une référence.
+Le jeu commun régénéré est `data/inputs/common_regenerated/common_inputs.mat`.
+Il contient 2000 x et 2000 d, une graine fixe et la provenance de génération.
+Utiliser les deux vecteurs ensemble dans A0–A3 : ne pas reprendre l'ancien
+yn.txt avec les nouveaux désirés. Le professeur n'ayant pas distribué de jeu
+complet selon l'utilisateur, les données sont identifiées comme régénérées
+depuis la méthode du script du cours et non comme fichier fourni.
+
+Commandes sur le poste MC compatible :
+
+```matlab
+addpath('matlab/A1');
+dataset='data/inputs/common_regenerated/common_inputs.mat';
+valider_A1_ModelComposer(dataset,'regenerated');
+```
 
 ## Timing
 

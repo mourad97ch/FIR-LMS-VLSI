@@ -9,5 +9,5 @@ try {
     if($LASTEXITCODE -ne 0){throw 'Netlist elaboration failed'}
     & (Join-Path $toolFolder 'xsim.bat') a1_netlist_check -runall -log a1_netlist_check.log
     if($LASTEXITCODE -ne 0){throw 'Netlist simulation failed'}
-    if(-not (Select-String -LiteralPath a1_netlist_check.log -Pattern 'A1_NETLIST_PASS_DEMO_NOT_OFFICIAL' -Quiet)){throw 'PASS marker missing'}
+    if(-not (Select-String -LiteralPath a1_netlist_check.log -Pattern 'A1_NETLIST_PASS_REFERENCE' -Quiet)){throw 'PASS marker missing'}
 } finally {Pop-Location}

@@ -29,6 +29,6 @@ module a1_netlist_tb;
     $fclose(f);
     $display("A1_NETLIST_CHECK samples=%0d errors=%0d",count,errors);
     if(count!=2000 || errors!=0)$fatal(1,"A1 netlist mismatch");
-    $display("A1_NETLIST_PASS_DEMO_NOT_OFFICIAL");$finish;
+    $display("A1_NETLIST_PASS_REFERENCE");$finish;
   end
 endmodule

@@ -1,0 +1,46 @@
+{
+  "scope": "regenerated",
+  "source": {
+    "path": "FIR-LMS-VLSI/data/inputs/common_regenerated/common_inputs.mat",
+    "scope": "regenerated",
+    "samples": 2000,
+    "sha256": "5fc2a461eacec71f957e8e15c7e5092baf1396b9a985f3d44f374147826a993b",
+    "reference_regenerated": true,
+    "generation": {
+      "status": "REGENERATED_FROM_COURSE_METHOD",
+      "seed": 1064,
+      "generator": "twister",
+      "samples": 2000,
+      "method_source": "FIR_LMS_EQ_2.m, Lab A2, Messaoud Ahmed Ouameur",
+      "desired_formula": "0.5*sign(2*randn(Ns,1)+1)",
+      "channel": [
+        0.5976,
+        0.02873,
+        -0.136,
+        0.0221,
+        0.00964
+      ],
+      "noise_formula": "randn(Ns,1)*10^(-10)",
+      "source_parameter_named_SNR": 10,
+      "noise_standard_deviation": 1E-10,
+      "measured_snr_db": 189.70828369004852,
+      "mu": 0.25,
+      "adaptation_samples": 2000,
+      "changes_from_old_lab": "Graine fixee ; export d complet ; adaptation A1 continue au lieu du gel ancien",
+      "teacher_supplied_file": false,
+      "same_data_required_A0_A3": true,
+      "csv_sha256": "cb3967797de584b88a32d930a547c530d8029124ba48bb6ad87854955f1aaa43"
+    }
+  },
+  "comparison": "Reference haute precision sur memes x/d deja quantifies",
+  "Emax_quantization_y": 0.0001987031900040348,
+  "MSE_quantization_y": 2.9407371791855209E-9,
+  "SNRq_dB": 79.138167785301,
+  "Ew_quantization_max": 0.0002774457543959219,
+  "input_saturations": 0,
+  "y_conversion_saturations": 0,
+  "error_saturations": 0,
+  "coefficient_saturations": 0,
+  "MSE_start_high_precision": 0.031262398864697942,
+  "MSE_ss_high_precision": 0.00012833172888921968
+}

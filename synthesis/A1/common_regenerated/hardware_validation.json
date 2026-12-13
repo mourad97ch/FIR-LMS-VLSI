@@ -1,0 +1,16 @@
+{
+  "dataset": "COMMON_REGENERATED_SEED_1064",
+  "dataset_csv_sha256": "cb3967797de584b88a32d930a547c530d8029124ba48bb6ad87854955f1aaa43",
+  "RTL": {
+    "samples": 2000,
+    "errors": 0,
+    "log_sha256": "b138292c27b096017294401710b6b2ed4c9e1fe75dd858bbbdddd1a534c48567"
+  },
+  "post_synthesis_functional_netlist": {
+    "samples": 2000,
+    "errors": 0,
+    "log_sha256": "badb52357d883350c7e97fdec03c78aae74a95a461885b4bb706f85c100cbef6"
+  },
+  "timing_pass": false,
+  "model_composer_executed": false
+}

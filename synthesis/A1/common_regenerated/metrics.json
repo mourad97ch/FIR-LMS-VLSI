@@ -1,0 +1,40 @@
+{
+  "dataset": "COMMON_REGENERATED_SEED_1064",
+  "samples": 2000,
+  "Emax_y": 0,
+  "MAE_y": 0,
+  "MSE_y": 0,
+  "Emax_e": 0,
+  "MSE_e": 0,
+  "Ewk_max": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "Ew_max": 0,
+  "MSE_start": 0.031266344990581271,
+  "MSE_ss": 0.00012834323570132256,
+  "weights_final_matlab": [
+    1.67144775390625,
+    -0.0821533203125,
+    0.38555908203125,
+    -0.09063720703125,
+    0.05206298828125
+  ],
+  "weights_final_simulink": [
+    1.67144775390625,
+    -0.0821533203125,
+    0.38555908203125,
+    -0.09063720703125,
+    0.05206298828125
+  ],
+  "latency_samples": 0,
+  "sample_period_ns": 50,
+  "matlab_release": "2025a",
+  "model_composer": false,
+  "teacher_supplied_dataset": false,
+  "dataset_regenerated": true,
+  "Ge_dB": 23.867041313238765
+}

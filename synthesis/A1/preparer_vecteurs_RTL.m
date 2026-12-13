@@ -1,7 +1,8 @@
-function preparer_vecteurs_RTL
+function preparer_vecteurs_RTL(dataset)
 here=fileparts(mfilename('fullpath'));root=fileparts(fileparts(here));
 addpath(fullfile(root,'matlab','A1'));
-load(fullfile(here,'demo_simulink','demo_inputs.mat'),'x','d','cfg');
+if nargin<1,dataset=fullfile(here,'demo_simulink','demo_inputs.mat');end
+load(dataset,'x','d','cfg');
 r=A1_FIR_LMS_reference(x,d,cfg);
 f=fopen(fullfile(here,'rtl','vectors.txt'),'w');assert(f~=-1);
 for n=1:cfg.Ns

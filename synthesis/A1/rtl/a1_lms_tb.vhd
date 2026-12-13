@@ -40,7 +40,7 @@ begin
     end loop;
     report "A1_RTL_CHECK samples=" & integer'image(count) & " errors=" & integer'image(errors);
     assert count=2000 and errors=0 report "A1 RTL validation failed" severity failure;
-    report "A1_RTL_PASS_DEMO_NOT_OFFICIAL";
+    report "A1_RTL_PASS_REFERENCE";
     stop;wait;
   end process;
 end;
