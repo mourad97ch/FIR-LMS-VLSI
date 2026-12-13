@@ -4,6 +4,7 @@
 *.fig binary
 *.png binary
 *.docx binary
+
 # Frozen numerical evidence and raw reports retain exact byte-level hashes.
 data/** -text
 synthesis/A0/*.rpt -text

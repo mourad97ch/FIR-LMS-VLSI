@@ -10,6 +10,7 @@ netlist*/
 *.dcp
 *.pb
 *.zip
+*.docx
 /A0_validation_finale/
 /synthesis/A0/diagnostic_initial/
 /synthesis/A0/generated_final/
