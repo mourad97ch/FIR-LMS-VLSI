@@ -1,0 +1,4 @@
+source_id,url,nature,information,limite
+S1,https://shanbhag.ece.illinois.edu/publications/shanbhag-ijwin1998.pdf,Synthese par un auteur RLA,Equation 29 explicite,Convergence a mesurer separement
+S2,https://shanbhag.ece.illinois.edu/publications/naresh-SPIESP1993.pdf,Communication scientifique originale,Dissociation des deux boucles,DFE et canal magnetique
+S3,https://docs.amd.com/r/en-US/ug903-vivado-using-constraints/Clock-Fall-Input-Delay-Command-Option,Documentation primaire AMD,Reference de phase pour la contrainte d'entree,Version en ligne plus recente

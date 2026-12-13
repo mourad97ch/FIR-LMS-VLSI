@@ -1,0 +1,4 @@
+source_id,candidate_id,impact,decision,preuve
+S1,A2-D1-5-D2-3,REFINED,Conserver les trois gradients et lire W(n-3) dans le FIR,Architecture_A2.md
+S2,A2-D1-5-D2-3,CONFIRMED,Evaluer les boucles de poids et de retour d'erreur separement,Architecture_A2.md
+S3,A2-D1-5-D2-3,REFINED,Calculer la projection de frequence avec le demi-cycle d'interface,A2_VHDL_timing_summary.rpt

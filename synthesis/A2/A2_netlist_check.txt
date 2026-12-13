@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Sun Dec 13 16:10:28 2026
+# Process ID: 34028
+# Current directory: C:/Users/USER/Downloads/lab4/FIR-LMS-VLSI/synthesis/A2
+# Command line: xsim.exe -log A2_netlist.log -mode tcl -source {xsim.dir/A2_netlist/xsim_script.tcl}
+# Log file: C:/Users/USER/Downloads/lab4/FIR-LMS-VLSI/synthesis/A2/A2_netlist.log
+# Journal file: C:/Users/USER/Downloads/lab4/FIR-LMS-VLSI/synthesis/A2\xsim.jou
+# Running On: DESKTOP-QILD18P, OS: Windows, CPU Frequency: 2918 MHz, CPU Physical cores: 10, Host memory: 16868 MB
+#-----------------------------------------------------------
+source xsim.dir/A2_netlist/xsim_script.tcl
+# xsim {A2_netlist} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+A2 PASS: 2000 common + 16 impulse + 64 limit vectors, zero mismatches
+$finish called at time : 104312500 ps : File "C:/Users/USER/Downloads/lab4/FIR-LMS-VLSI/synthesis/A2/a2_tb.sv" Line 46
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 13 16:10:34 2026...
