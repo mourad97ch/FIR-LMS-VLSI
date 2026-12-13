@@ -1,8 +1,16 @@
-function metrics=valider_A1_ModelComposer(dataset,scope)
+function metrics=valider_A1_ModelComposer(dataset,scope,rebuild)
 % Les CSV MC ne sont crees qu'apres simulation reelle et comparaison exacte.
 if nargin<2,scope='demo';end
+if nargin<3,rebuild=true;end
 [x,d,cfg,source]=A1_load_dataset(dataset,scope);
-model=creer_A1_ModelComposer(dataset,scope);[~,name]=fileparts(model);
+if rebuild
+    model=creer_A1_ModelComposer(dataset,scope);
+else
+    root=fileparts(fileparts(fileparts(mfilename('fullpath'))));
+    model=fullfile(root,'model_composer','A1_LMS','A1_LMS.slx');
+    load_system(model);
+end
+[~,name]=fileparts(model);
 r=A1_LMS_reference(x,d,cfg);simout=sim(name);
 time=(0:cfg.Ns-1)'*cfg.Ts;
 y=values(simout.y_mc,time);e=values(simout.e_mc,time);w=zeros(cfg.Ns,5);
@@ -32,7 +40,17 @@ end
 writetable(C,fullfile(folder,'A1_LMS_weights.csv'));
 fid=fopen(fullfile(folder,'metrics.json'),'w');fprintf(fid,'%s\n',jsonencode(metrics,'PrettyPrint',true));fclose(fid);
 assert(metrics.exact_match,'A1:MC_mismatch','Ecart MC : voir les fichiers de diagnostic, sans PASS');
-fprintf('A1_MC_MATCH: scope=%s, %d points. Synthese/timing non encore valides.\n',scope,cfg.Ns);
+f=figure('Visible','off','Position',[50 50 1000 650]);
+subplot(2,2,1);plot(0:79,d(1:80),'Color',[.6 .6 .6]);hold on;
+plot(0:79,y(1:80));grid on;xlabel('Echantillon');ylabel('Amplitude');legend('d','Model Composer');
+subplot(2,2,2);plot(0:cfg.Ns-1,e);grid on;xlabel('Echantillon');ylabel('Erreur LMS (MC)');
+subplot(2,2,3);plot(0:cfg.Ns-1,movmean(e.^2,[49 0]));grid on;
+xlabel('Echantillon');ylabel('Moyenne e^2 sur 50 points');
+subplot(2,2,4);plot(0:cfg.Ns-1,w);grid on;xlabel('Echantillon');ylabel('Poids apres mise a jour');
+legend('w0','w1','w2','w3','w4');
+sgtitle('A1 - Model Composer 2022.2 - Jeu commun regenere');
+exportgraphics(f,fullfile(folder,'A1_MC_validation.png'),'Resolution',160);close(f);
+fprintf('A1_MC_MATCH: scope=%s, %d points. Consulter hardware_metrics.json pour synthese/timing.\n',scope,cfg.Ns);
 end
 function v=values(ts,time)
 v=double(ts.Data(:));

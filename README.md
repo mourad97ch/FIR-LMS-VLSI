@@ -1,6 +1,6 @@
 # FIR-LMS-VLSI — GEI1064 — architecture A0
 
-## A1 de Haroun : simulation Model Composer validee
+## A1 de Haroun : simulation, synthese et timing Model Composer mesures
 
 Le modele natif `model_composer/A1_LMS/A1_LMS.slx` a ete genere et simule
 avec Model Composer 2022.2 et MATLAB R2021b Update 8. Sur les 2000 couples
@@ -8,10 +8,17 @@ x/d du jeu commun regenere, y, e et les cinq poids apres mise a jour sont
 exactement egaux a la reference MATLAB : Emax_y = Emax_e = Ew_max = 0.
 Les CSV et metriques sont dans `synthesis/A1/MC_regenerated`.
 MSE initiale = 0,031266345 ; MSE finale = 0,00012834324 ; Ge = 23,867 dB.
-La generation HDL MC a ete tentee : licence SysGen absente (journal dans
-`synthesis/A1/MC_regenerated/generation_error.log`). La synthese MC et son
-timing restent bloques par cette licence ; les chiffres VHDL directs
-ci-dessous ne constituent pas les mesures du modele MC.
+La generation HDL native et la synthese Vivado 2022.2.2 sont terminees :
+395 LUT, 150 registres, 16 DSP, 0 BRAM. La netlist MC reproduit exactement
+les 2000 sorties y/e/cinq poids. Timing post-synthese : WNS=-7,703 ns,
+WHS=+0,184 ns. Le setup global echoue au contrat d'interface de 12,5 ns ;
+le hold passe. Les chemins entre registres passent a 25 ns. Les rapports,
+le cross-probing et les empreintes sont dans `synthesis/A1/MC_regenerated`.
+Le probleme de licence initial et le crash du controleur historique sont
+resolus ; A1 utilise le Hub natif installe. Le journal generation_error.log
+conserve seulement l'ancien echec de licence. La verification croisee humaine
+reste a consigner par l'equipe. Les chiffres VHDL directs ci-dessous sont
+ceux de la variante historique, distincte du resultat MC.
 
 ### Essais anterieurs et variante VHDL directe
 
@@ -41,8 +48,8 @@ Depot public : https://github.com/mourad97ch/FIR-LMS-VLSI
 Equipe : Mourad Chrami (`mourad97ch`), Haroun (`harounazzabi`),
 Aziz (`medazizamiri5`) et Hatem (`ChaabaneHatem`).
 Mourad realise A0 ; Haroun reprend A1 ; Aziz prepare A2 (D1=5, D2=3) ;
-Hatem prepare A3 et l'integration finale. A0 est validee et A1 est validee
-en simulation MC ; sa synthese et son timing restent distincts.
+Hatem prepare A3 et l'integration finale. A1 est validee fonctionnellement
+dans MC et en netlist ; son timing setup global est mesure en FAIL.
 Les confirmations humaines de verification croisee restent a consigner.
 
 Pour Haroun : cloner ce depot, consulter `synthesis/A0/RESULTATS_A0.txt`,

@@ -1,0 +1,1020 @@
+Copyright 1986-2023 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2.2 (win64) Build 3788238 Tue Feb 21 20:00:34 MST 2023
+| Date         : Sun Dec 13 15:30:26 2026
+| Host         : LAPTOP-P1SR9LPD running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -report_unconstrained -file C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/MC_regenerated/A1_MC_timing_native.rpt
+| Design       : DUT_A1_bd_DUT_A1_1_0
+| Device       : 7k160t-fbg676
+| Speed File   : -3  PRODUCTION 1.12 2017-02-17
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (32)
+6. checking no_output_delay (132)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (32)
+-------------------------------
+ There are 32 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (132)
+---------------------------------
+ There are 132 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      5.091        0.000                      0                  278        0.184        0.000                      0                  278       12.150        0.000                       0                   150  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock  Waveform(ns)       Period(ns)      Frequency(MHz)
+-----  ------------       ----------      --------------
+clk    {0.000 12.500}     25.000          40.000          
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk                 5.091        0.000                      0                  278        0.184        0.000                      0                  278       12.150        0.000                       0                   150  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)                                    
+(none)        clk                         
+(none)                      clk           
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk
+  To Clock:  clk
+
+Setup :            0  Failing Endpoints,  Worst Slack        5.091ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.184ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack       12.150ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             5.091ns  (required time - arrival time)
+  Source:                 U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk rise@25.000ns - clk rise@0.000ns)
+  Data Path Delay:        19.889ns  (logic 12.552ns (63.111%)  route 7.337ns (36.889%))
+  Logic Levels:           43  (CARRY4=25 DSP48E1=4 LUT2=4 LUT3=1 LUT4=1 LUT5=5 LUT6=3)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 25.483 - 25.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=149, unset)          0.508     0.508    U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk
+                         FDRE                                         r  U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     0.734 r  U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=26, unplaced)        0.434     1.168    U0/dut_a1_struct/fir/p1/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     3.638 r  U0/dut_a1_struct/fir/p1/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=1, unplaced)         0.434     4.071    U0/dut_a1_struct/fir/p0/internal_s_69_5_addsub_carry__6[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     4.114 r  U0/dut_a1_struct/fir/p0/internal_s_69_5_addsub_carry_i_3__4/O
+                         net (fo=1, unplaced)         0.000     4.114    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry_0[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     4.360 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     4.367    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     4.417 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     4.417    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     4.467 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000     4.467    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     4.517 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__2/CO[3]
+                         net (fo=1, unplaced)         0.000     4.517    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__2_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     4.671 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__3/O[3]
+                         net (fo=2, unplaced)         0.467     5.138    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__3_n_4
+                         LUT2 (Prop_lut2_I0_O)        0.120     5.258 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_i_1/O
+                         net (fo=1, unplaced)         0.000     5.258    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     5.431 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3/CO[3]
+                         net (fo=1, unplaced)         0.000     5.431    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     5.585 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__4/O[3]
+                         net (fo=2, unplaced)         0.467     6.052    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__4_n_4
+                         LUT2 (Prop_lut2_I0_O)        0.120     6.172 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_i_1/O
+                         net (fo=1, unplaced)         0.000     6.172    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.345 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.345    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.499 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__5/O[3]
+                         net (fo=2, unplaced)         0.467     6.966    U0/dut_a1_struct/fir/somme4/a[27]
+                         LUT2 (Prop_lut2_I0_O)        0.120     7.086 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_i_1/O
+                         net (fo=1, unplaced)         0.000     7.086    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.259 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5/CO[3]
+                         net (fo=1, unplaced)         0.000     7.259    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     7.309 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__6/CO[3]
+                         net (fo=1, unplaced)         0.000     7.309    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__6_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     7.359 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__7/CO[3]
+                         net (fo=3, unplaced)         0.606     7.965    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__7_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.043     8.008 r  U0/dut_a1_struct/fir/somme4/inp_carry_i_1__4/O
+                         net (fo=1, unplaced)         0.000     8.008    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_4_0[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.238     8.246 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     8.253    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     8.303 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     8.303    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     8.353 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000     8.353    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     8.507 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__2/O[3]
+                         net (fo=3, unplaced)         0.437     8.944    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__2_n_4
+                         LUT5 (Prop_lut5_I2_O)        0.120     9.064 f  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_6/O
+                         net (fo=1, unplaced)         0.244     9.308    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_6_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.043     9.351 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_5/O
+                         net (fo=16, unplaced)        0.298     9.649    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_5_n_0
+                         LUT4 (Prop_lut4_I1_O)        0.043     9.692 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_3/O
+                         net (fo=1, unplaced)         0.000     9.692    U0/dut_a1_struct/soustraction_d_y/multOp[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     9.938 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     9.945    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     9.995 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     9.995    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    10.045 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000    10.045    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    10.161 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__2/O[2]
+                         net (fo=1, unplaced)         0.377    10.538    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub[14]
+                         LUT3 (Prop_lut3_I0_O)        0.126    10.664 r  U0/dut_a1_struct/soustraction_d_y/gw_out_e[14]_INST_0/O
+                         net (fo=1, unplaced)         0.434    11.098    U0/dut_a1_struct/mu_e/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/B[14]
+                         DSP48E1 (Prop_dsp48e1_B[14]_P[16])
+                                                      2.280    13.378 r  U0/dut_a1_struct/mu_e/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[16]
+                         net (fo=5, unplaced)         0.434    13.811    U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/B[16]
+                         DSP48E1 (Prop_dsp48e1_B[16]_PCOUT[47])
+                                                      2.406    16.217 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/use_prim.appDSP48[0].bppDSP48[0].use_dsp.use_dsp48e1.iDSP48E1/PCOUT[47]
+                         net (fo=1, unplaced)         0.050    16.267    U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/pcout[0,0][47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[10])
+                                                      0.938    17.205 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/use_prim.appDSP48[0].bppDSP48[1].use_dsp.use_dsp48e1.iDSP48E1/P[10]
+                         net (fo=1, unplaced)         0.434    17.639    U0/dut_a1_struct/mise_a_jour_lms/addition_w0/P[0]
+                         CARRY4 (Prop_carry4_S[0]_O[0])
+                                                      0.163    17.802 r  U0/dut_a1_struct/mise_a_jour_lms/addition_w0/internal_s_69_5_addsub_carry/O[0]
+                         net (fo=6, unplaced)         0.204    18.006    U0/dut_a1_struct/mise_a_jour_lms/correction0/O[0]
+                         LUT6 (Prop_lut6_I4_O)        0.119    18.125 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_6/O
+                         net (fo=1, unplaced)         0.377    18.502    U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_6_n_0
+                         LUT6 (Prop_lut6_I4_O)        0.043    18.545 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_2/O
+                         net (fo=1, unplaced)         0.244    18.789    U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_2_n_0
+                         LUT5 (Prop_lut5_I1_O)        0.043    18.832 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_1/O
+                         net (fo=1, unplaced)         0.000    18.832    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/reg_array[3].fde_used.u2[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.238    19.070 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry/CO[3]
+                         net (fo=1, unplaced)         0.007    19.077    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.127 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000    19.127    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.177 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.177    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.331 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__2/O[3]
+                         net (fo=16, unplaced)        0.473    19.804    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__2_n_4
+                         LUT5 (Prop_lut5_I2_O)        0.120    19.924 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[14]_INST_0_i_1/O
+                         net (fo=15, unplaced)        0.430    20.354    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[14]_INST_0_i_1_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.043    20.397 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[0]_INST_0/O
+                         net (fo=1, unplaced)         0.000    20.397    U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/gw_out_w0[0]
+                         FDRE                                         r  U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                                                      0.000    25.000 r  clk (IN)
+                         net (fo=149, unset)          0.483    25.483    U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk
+                         FDRE                                         r  U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/C
+                         clock pessimism              0.000    25.483    
+                         clock uncertainty           -0.035    25.447    
+                         FDRE (Setup_fdre_C_D)        0.041    25.488    U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2
+  -------------------------------------------------------------------
+                         required time                         25.488    
+                         arrival time                         -20.397    
+  -------------------------------------------------------------------
+                         slack                                  5.091    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.184ns  (arrival time - required time)
+  Source:                 U0/dut_a1_default_clock_driver/clockdriver/clk_num_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            U0/dut_a1_default_clock_driver/clockdriver/clk_num_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.268ns  (logic 0.168ns (62.605%)  route 0.100ns (37.395%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.296ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=149, unset)          0.296     0.296    U0/dut_a1_default_clock_driver/clockdriver/clk
+                         FDRE                                         r  U0/dut_a1_default_clock_driver/clockdriver/clk_num_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 f  U0/dut_a1_default_clock_driver/clockdriver/clk_num_reg[0]/Q
+                         net (fo=1, unplaced)         0.100     0.501    U0/dut_a1_default_clock_driver/clockdriver/pipelined_ce.ce_pipeline[5].ce_reg/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp_1
+                         LUT1 (Prop_lut1_I0_O)        0.064     0.565 r  U0/dut_a1_default_clock_driver/clockdriver/pipelined_ce.ce_pipeline[5].ce_reg/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp_i_1/O
+                         net (fo=2, unplaced)         0.000     0.565    U0/dut_a1_default_clock_driver/clockdriver/i
+                         FDRE                                         r  U0/dut_a1_default_clock_driver/clockdriver/clk_num_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=149, unset)          0.312     0.312    U0/dut_a1_default_clock_driver/clockdriver/clk
+                         FDRE                                         r  U0/dut_a1_default_clock_driver/clockdriver/clk_num_reg[0]/C
+                         clock pessimism              0.000     0.312    
+                         FDRE (Hold_fdre_C_D)         0.069     0.381    U0/dut_a1_default_clock_driver/clockdriver/clk_num_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -0.381    
+                         arrival time                           0.565    
+  -------------------------------------------------------------------
+                         slack                                  0.184    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk
+Waveform(ns):       { 0.000 12.500 }
+Period(ns):         25.000
+Sources:            { clk }
+
+Check Type        Corner  Lib Pin  Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location  Pin
+Min Period        n/a     FDRE/C   n/a            0.700         25.000      24.300               U0/dut_a1_default_clock_driver/clockdriver/clk_num_reg[0]/C
+Low Pulse Width   Slow    FDRE/C   n/a            0.350         12.500      12.150               U0/dut_a1_default_clock_driver/clockdriver/clk_num_reg[0]/C
+High Pulse Width  Slow    FDRE/C   n/a            0.350         12.500      12.150               U0/dut_a1_default_clock_driver/clockdriver/clk_num_reg[0]/C
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  
+
+Max Delay           132 Endpoints
+Min Delay           132 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 gw_x[15]
+                            (input port)
+  Destination:            gw_out_w0[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        20.167ns  (logic 12.248ns (60.732%)  route 7.919ns (39.268%))
+  Logic Levels:           43  (CARRY4=25 DSP48E1=4 LUT2=4 LUT3=1 LUT4=1 LUT5=5 LUT6=3)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  gw_x[15] (IN)
+                         net (fo=25, unset)           0.508     0.508    U0/dut_a1_struct/fir/p0/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392     2.900 r  U0/dut_a1_struct/fir/p0/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     3.334    U0/dut_a1_struct/fir/p0/P[1]
+                         LUT2 (Prop_lut2_I0_O)        0.043     3.377 r  U0/dut_a1_struct/fir/p0/internal_s_69_5_addsub_carry_i_3__4/O
+                         net (fo=1, unplaced)         0.000     3.377    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry_0[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     3.623 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     3.630    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     3.680 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     3.680    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     3.730 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.730    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     3.780 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__2/CO[3]
+                         net (fo=1, unplaced)         0.000     3.780    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__2_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     3.934 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__3/O[3]
+                         net (fo=2, unplaced)         0.467     4.401    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__3_n_4
+                         LUT2 (Prop_lut2_I0_O)        0.120     4.521 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_i_1/O
+                         net (fo=1, unplaced)         0.000     4.521    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     4.694 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3/CO[3]
+                         net (fo=1, unplaced)         0.000     4.694    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     4.848 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__4/O[3]
+                         net (fo=2, unplaced)         0.467     5.315    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__4_n_4
+                         LUT2 (Prop_lut2_I0_O)        0.120     5.435 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_i_1/O
+                         net (fo=1, unplaced)         0.000     5.435    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     5.608 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.608    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     5.762 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__5/O[3]
+                         net (fo=2, unplaced)         0.467     6.229    U0/dut_a1_struct/fir/somme4/a[27]
+                         LUT2 (Prop_lut2_I0_O)        0.120     6.349 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_i_1/O
+                         net (fo=1, unplaced)         0.000     6.349    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.522 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5/CO[3]
+                         net (fo=1, unplaced)         0.000     6.522    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     6.572 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__6/CO[3]
+                         net (fo=1, unplaced)         0.000     6.572    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__6_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     6.622 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__7/CO[3]
+                         net (fo=3, unplaced)         0.606     7.228    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__7_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.043     7.271 r  U0/dut_a1_struct/fir/somme4/inp_carry_i_1__4/O
+                         net (fo=1, unplaced)         0.000     7.271    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_4_0[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.238     7.509 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     7.516    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     7.566 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     7.566    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     7.616 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000     7.616    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.770 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__2/O[3]
+                         net (fo=3, unplaced)         0.437     8.207    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__2_n_4
+                         LUT5 (Prop_lut5_I2_O)        0.120     8.327 f  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_6/O
+                         net (fo=1, unplaced)         0.244     8.571    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_6_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.043     8.614 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_5/O
+                         net (fo=16, unplaced)        0.298     8.912    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_5_n_0
+                         LUT4 (Prop_lut4_I1_O)        0.043     8.955 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_3/O
+                         net (fo=1, unplaced)         0.000     8.955    U0/dut_a1_struct/soustraction_d_y/multOp[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     9.201 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     9.208    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     9.258 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     9.258    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     9.308 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.308    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116     9.424 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__2/O[2]
+                         net (fo=1, unplaced)         0.377     9.801    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub[14]
+                         LUT3 (Prop_lut3_I0_O)        0.126     9.927 r  U0/dut_a1_struct/soustraction_d_y/gw_out_e[14]_INST_0/O
+                         net (fo=1, unplaced)         0.434    10.360    U0/dut_a1_struct/mu_e/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/B[14]
+                         DSP48E1 (Prop_dsp48e1_B[14]_P[16])
+                                                      2.280    12.640 r  U0/dut_a1_struct/mu_e/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[16]
+                         net (fo=5, unplaced)         0.434    13.074    U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/B[16]
+                         DSP48E1 (Prop_dsp48e1_B[16]_PCOUT[47])
+                                                      2.406    15.480 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/use_prim.appDSP48[0].bppDSP48[0].use_dsp.use_dsp48e1.iDSP48E1/PCOUT[47]
+                         net (fo=1, unplaced)         0.050    15.530    U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/pcout[0,0][47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[10])
+                                                      0.938    16.468 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/use_prim.appDSP48[0].bppDSP48[1].use_dsp.use_dsp48e1.iDSP48E1/P[10]
+                         net (fo=1, unplaced)         0.434    16.901    U0/dut_a1_struct/mise_a_jour_lms/addition_w0/P[0]
+                         CARRY4 (Prop_carry4_S[0]_O[0])
+                                                      0.163    17.064 r  U0/dut_a1_struct/mise_a_jour_lms/addition_w0/internal_s_69_5_addsub_carry/O[0]
+                         net (fo=6, unplaced)         0.204    17.268    U0/dut_a1_struct/mise_a_jour_lms/correction0/O[0]
+                         LUT6 (Prop_lut6_I4_O)        0.119    17.387 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_6/O
+                         net (fo=1, unplaced)         0.377    17.764    U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_6_n_0
+                         LUT6 (Prop_lut6_I4_O)        0.043    17.807 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_2/O
+                         net (fo=1, unplaced)         0.244    18.051    U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_2_n_0
+                         LUT5 (Prop_lut5_I1_O)        0.043    18.094 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_1/O
+                         net (fo=1, unplaced)         0.000    18.094    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/reg_array[3].fde_used.u2[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.238    18.332 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry/CO[3]
+                         net (fo=1, unplaced)         0.007    18.339    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.389 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000    18.389    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.439 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000    18.439    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    18.593 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__2/O[3]
+                         net (fo=16, unplaced)        0.473    19.066    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__2_n_4
+                         LUT5 (Prop_lut5_I2_O)        0.120    19.186 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[14]_INST_0_i_1/O
+                         net (fo=15, unplaced)        0.430    19.616    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[14]_INST_0_i_1_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.043    19.659 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[0]_INST_0/O
+                         net (fo=1, unset)            0.508    20.167    gw_out_w0[0]
+                                                                      r  gw_out_w0[0] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 gw_d[14]
+                            (input port)
+  Destination:            gw_out_e[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.890ns  (logic 0.139ns (15.610%)  route 0.751ns (84.390%))
+  Logic Levels:           2  (CARRY4=1 LUT3=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  gw_d[14] (IN)
+                         net (fo=1, unset)            0.296     0.296    U0/dut_a1_struct/soustraction_d_y/gw_d[14]
+                         CARRY4 (Prop_carry4_DI[2]_O[3])
+                                                      0.071     0.367 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__2/O[3]
+                         net (fo=15, unplaced)        0.159     0.526    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub[15]
+                         LUT3 (Prop_lut3_I1_O)        0.068     0.594 r  U0/dut_a1_struct/soustraction_d_y/gw_out_e[0]_INST_0/O
+                         net (fo=1, unset)            0.296     0.890    gw_out_e[0]
+                                                                      r  gw_out_e[0] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  clk
+  To Clock:  
+
+Max Delay           132 Endpoints
+Min Delay           132 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            gw_out_w0[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        20.397ns  (logic 12.552ns (61.539%)  route 7.845ns (38.461%))
+  Logic Levels:           43  (CARRY4=25 DSP48E1=4 LUT2=4 LUT3=1 LUT4=1 LUT5=5 LUT6=3)
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=149, unset)          0.508     0.508    U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk
+                         FDRE                                         r  U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.226     0.734 r  U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=26, unplaced)        0.434     1.168    U0/dut_a1_struct/fir/p1/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.470     3.638 r  U0/dut_a1_struct/fir/p1/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=1, unplaced)         0.434     4.071    U0/dut_a1_struct/fir/p0/internal_s_69_5_addsub_carry__6[1]
+                         LUT2 (Prop_lut2_I1_O)        0.043     4.114 r  U0/dut_a1_struct/fir/p0/internal_s_69_5_addsub_carry_i_3__4/O
+                         net (fo=1, unplaced)         0.000     4.114    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry_0[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     4.360 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     4.367    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     4.417 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     4.417    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     4.467 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000     4.467    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     4.517 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__2/CO[3]
+                         net (fo=1, unplaced)         0.000     4.517    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__2_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     4.671 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__3/O[3]
+                         net (fo=2, unplaced)         0.467     5.138    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__3_n_4
+                         LUT2 (Prop_lut2_I0_O)        0.120     5.258 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_i_1/O
+                         net (fo=1, unplaced)         0.000     5.258    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     5.431 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3/CO[3]
+                         net (fo=1, unplaced)         0.000     5.431    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     5.585 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__4/O[3]
+                         net (fo=2, unplaced)         0.467     6.052    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__4_n_4
+                         LUT2 (Prop_lut2_I0_O)        0.120     6.172 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_i_1/O
+                         net (fo=1, unplaced)         0.000     6.172    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.345 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4/CO[3]
+                         net (fo=1, unplaced)         0.000     6.345    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     6.499 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__5/O[3]
+                         net (fo=2, unplaced)         0.467     6.966    U0/dut_a1_struct/fir/somme4/a[27]
+                         LUT2 (Prop_lut2_I0_O)        0.120     7.086 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_i_1/O
+                         net (fo=1, unplaced)         0.000     7.086    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     7.259 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5/CO[3]
+                         net (fo=1, unplaced)         0.000     7.259    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     7.309 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__6/CO[3]
+                         net (fo=1, unplaced)         0.000     7.309    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__6_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     7.359 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__7/CO[3]
+                         net (fo=3, unplaced)         0.606     7.965    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__7_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.043     8.008 r  U0/dut_a1_struct/fir/somme4/inp_carry_i_1__4/O
+                         net (fo=1, unplaced)         0.000     8.008    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_4_0[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.238     8.246 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     8.253    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     8.303 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     8.303    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     8.353 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000     8.353    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     8.507 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__2/O[3]
+                         net (fo=3, unplaced)         0.437     8.944    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__2_n_4
+                         LUT5 (Prop_lut5_I2_O)        0.120     9.064 f  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_6/O
+                         net (fo=1, unplaced)         0.244     9.308    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_6_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.043     9.351 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_5/O
+                         net (fo=16, unplaced)        0.298     9.649    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_5_n_0
+                         LUT4 (Prop_lut4_I1_O)        0.043     9.692 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_3/O
+                         net (fo=1, unplaced)         0.000     9.692    U0/dut_a1_struct/soustraction_d_y/multOp[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     9.938 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     9.945    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     9.995 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     9.995    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    10.045 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000    10.045    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    10.161 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__2/O[2]
+                         net (fo=1, unplaced)         0.377    10.538    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub[14]
+                         LUT3 (Prop_lut3_I0_O)        0.126    10.664 r  U0/dut_a1_struct/soustraction_d_y/gw_out_e[14]_INST_0/O
+                         net (fo=1, unplaced)         0.434    11.098    U0/dut_a1_struct/mu_e/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/B[14]
+                         DSP48E1 (Prop_dsp48e1_B[14]_P[16])
+                                                      2.280    13.378 r  U0/dut_a1_struct/mu_e/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[16]
+                         net (fo=5, unplaced)         0.434    13.811    U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/B[16]
+                         DSP48E1 (Prop_dsp48e1_B[16]_PCOUT[47])
+                                                      2.406    16.217 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/use_prim.appDSP48[0].bppDSP48[0].use_dsp.use_dsp48e1.iDSP48E1/PCOUT[47]
+                         net (fo=1, unplaced)         0.050    16.267    U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/pcout[0,0][47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[10])
+                                                      0.938    17.205 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/use_prim.appDSP48[0].bppDSP48[1].use_dsp.use_dsp48e1.iDSP48E1/P[10]
+                         net (fo=1, unplaced)         0.434    17.639    U0/dut_a1_struct/mise_a_jour_lms/addition_w0/P[0]
+                         CARRY4 (Prop_carry4_S[0]_O[0])
+                                                      0.163    17.802 r  U0/dut_a1_struct/mise_a_jour_lms/addition_w0/internal_s_69_5_addsub_carry/O[0]
+                         net (fo=6, unplaced)         0.204    18.006    U0/dut_a1_struct/mise_a_jour_lms/correction0/O[0]
+                         LUT6 (Prop_lut6_I4_O)        0.119    18.125 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_6/O
+                         net (fo=1, unplaced)         0.377    18.502    U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_6_n_0
+                         LUT6 (Prop_lut6_I4_O)        0.043    18.545 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_2/O
+                         net (fo=1, unplaced)         0.244    18.789    U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_2_n_0
+                         LUT5 (Prop_lut5_I1_O)        0.043    18.832 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_1/O
+                         net (fo=1, unplaced)         0.000    18.832    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/reg_array[3].fde_used.u2[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.238    19.070 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry/CO[3]
+                         net (fo=1, unplaced)         0.007    19.077    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.127 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000    19.127    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.177 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.177    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.331 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__2/O[3]
+                         net (fo=16, unplaced)        0.473    19.804    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__2_n_4
+                         LUT5 (Prop_lut5_I2_O)        0.120    19.924 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[14]_INST_0_i_1/O
+                         net (fo=15, unplaced)        0.430    20.354    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[14]_INST_0_i_1_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.043    20.397 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[0]_INST_0/O
+                         net (fo=1, unset)            0.508    20.905    gw_out_w0[0]
+                                                                      r  gw_out_w0[0] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            gw_out_w0[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        1.144ns  (logic 0.453ns (39.586%)  route 0.691ns (60.414%))
+  Logic Levels:           5  (CARRY4=3 LUT1=1 LUT5=1)
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=149, unset)          0.296     0.296    U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk
+                         FDRE                                         r  U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.104     0.400 r  U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[15].fde_used.u2/Q
+                         net (fo=7, unplaced)         0.120     0.520    U0/dut_a1_struct/mise_a_jour_lms/addition_w0/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.131     0.651 r  U0/dut_a1_struct/mise_a_jour_lms/addition_w0/internal_s_69_5_addsub_carry__3/CO[3]
+                         net (fo=1, unplaced)         0.000     0.651    U0/dut_a1_struct/mise_a_jour_lms/addition_w0/internal_s_69_5_addsub_carry__3_n_0
+                         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.035     0.686 f  U0/dut_a1_struct/mise_a_jour_lms/addition_w0/internal_s_69_5_addsub_carry__4/CO[1]
+                         net (fo=2, unplaced)         0.105     0.791    U0/dut_a1_struct/mise_a_jour_lms/addition_w0/CO[0]
+                         LUT1 (Prop_lut1_I0_O)        0.067     0.858 r  U0/dut_a1_struct/mise_a_jour_lms/addition_w0/inp_carry__4_i_1/O
+                         net (fo=1, unplaced)         0.000     0.858    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/std_logic_vector_to_signed0_in[20]
+                         CARRY4 (Prop_carry4_S[0]_O[0])
+                                                      0.050     0.908 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__4/O[0]
+                         net (fo=15, unplaced)        0.170     1.078    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/p_1_in6_in
+                         LUT5 (Prop_lut5_I2_O)        0.066     1.144 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[0]_INST_0/O
+                         net (fo=1, unset)            0.296     1.441    gw_out_w0[0]
+                                                                      r  gw_out_w0[0] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  clk
+
+Max Delay            96 Endpoints
+Min Delay            96 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 gw_x[15]
+                            (input port)
+  Destination:            U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        19.659ns  (logic 12.248ns (62.301%)  route 7.411ns (37.699%))
+  Logic Levels:           43  (CARRY4=25 DSP48E1=4 LUT2=4 LUT3=1 LUT4=1 LUT5=5 LUT6=3)
+  Clock Path Skew:        0.483ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  gw_x[15] (IN)
+                         net (fo=25, unset)           0.508     0.508    U0/dut_a1_struct/fir/p0/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/A[15]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392     2.900 r  U0/dut_a1_struct/fir/p0/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[1]
+                         net (fo=2, unplaced)         0.434     3.334    U0/dut_a1_struct/fir/p0/P[1]
+                         LUT2 (Prop_lut2_I0_O)        0.043     3.377 r  U0/dut_a1_struct/fir/p0/internal_s_69_5_addsub_carry_i_3__4/O
+                         net (fo=1, unplaced)         0.000     3.377    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry_0[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     3.623 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     3.630    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     3.680 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     3.680    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     3.730 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.730    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     3.780 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__2/CO[3]
+                         net (fo=1, unplaced)         0.000     3.780    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__2_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     3.934 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__3/O[3]
+                         net (fo=2, unplaced)         0.467     4.401    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub_carry__3_n_4
+                         LUT2 (Prop_lut2_I0_O)        0.120     4.521 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_i_1/O
+                         net (fo=1, unplaced)         0.000     4.521    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     4.694 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3/CO[3]
+                         net (fo=1, unplaced)         0.000     4.694    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__3_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     4.848 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__4/O[3]
+                         net (fo=2, unplaced)         0.467     5.315    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__95_carry__4_n_4
+                         LUT2 (Prop_lut2_I0_O)        0.120     5.435 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_i_1/O
+                         net (fo=1, unplaced)         0.000     5.435    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     5.608 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4/CO[3]
+                         net (fo=1, unplaced)         0.000     5.608    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__4_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     5.762 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__194_carry__5/O[3]
+                         net (fo=2, unplaced)         0.467     6.229    U0/dut_a1_struct/fir/somme4/a[27]
+                         LUT2 (Prop_lut2_I0_O)        0.120     6.349 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_i_1/O
+                         net (fo=1, unplaced)         0.000     6.349    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.173     6.522 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5/CO[3]
+                         net (fo=1, unplaced)         0.000     6.522    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__5_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     6.572 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__6/CO[3]
+                         net (fo=1, unplaced)         0.000     6.572    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__6_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     6.622 r  U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__7/CO[3]
+                         net (fo=3, unplaced)         0.606     7.228    U0/dut_a1_struct/fir/somme4/internal_s_69_5_addsub__296_carry__7_n_0
+                         LUT6 (Prop_lut6_I1_O)        0.043     7.271 r  U0/dut_a1_struct/fir/somme4/inp_carry_i_1__4/O
+                         net (fo=1, unplaced)         0.000     7.271    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_4_0[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.238     7.509 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     7.516    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     7.566 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     7.566    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     7.616 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000     7.616    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     7.770 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__2/O[3]
+                         net (fo=3, unplaced)         0.437     8.207    U0/dut_a1_struct/q_y/std_conversion_generate.convert/inp_carry__2_n_4
+                         LUT5 (Prop_lut5_I2_O)        0.120     8.327 f  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_6/O
+                         net (fo=1, unplaced)         0.244     8.571    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_6_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.043     8.614 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_5/O
+                         net (fo=16, unplaced)        0.298     8.912    U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_5_n_0
+                         LUT4 (Prop_lut4_I1_O)        0.043     8.955 r  U0/dut_a1_struct/q_y/std_conversion_generate.convert/internal_s_71_5_addsub_carry_i_3/O
+                         net (fo=1, unplaced)         0.000     8.955    U0/dut_a1_struct/soustraction_d_y/multOp[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     9.201 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry/CO[3]
+                         net (fo=1, unplaced)         0.007     9.208    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     9.258 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000     9.258    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     9.308 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.308    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116     9.424 r  U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub_carry__2/O[2]
+                         net (fo=1, unplaced)         0.377     9.801    U0/dut_a1_struct/soustraction_d_y/internal_s_71_5_addsub[14]
+                         LUT3 (Prop_lut3_I0_O)        0.126     9.927 r  U0/dut_a1_struct/soustraction_d_y/gw_out_e[14]_INST_0/O
+                         net (fo=1, unplaced)         0.434    10.360    U0/dut_a1_struct/mu_e/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/B[14]
+                         DSP48E1 (Prop_dsp48e1_B[14]_P[16])
+                                                      2.280    12.640 r  U0/dut_a1_struct/mu_e/comp0.core_instance0/U0/i_mult/gDSP.gDSP_only.iDSP/multOp/P[16]
+                         net (fo=5, unplaced)         0.434    13.074    U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/B[16]
+                         DSP48E1 (Prop_dsp48e1_B[16]_PCOUT[47])
+                                                      2.406    15.480 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/use_prim.appDSP48[0].bppDSP48[0].use_dsp.use_dsp48e1.iDSP48E1/PCOUT[47]
+                         net (fo=1, unplaced)         0.050    15.530    U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/pcout[0,0][47]
+                         DSP48E1 (Prop_dsp48e1_PCIN[47]_P[10])
+                                                      0.938    16.468 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/comp1.core_instance1/U0/i_mult/gDSP.gDSP_only.iDSP/use_prim.appDSP48[0].bppDSP48[1].use_dsp.use_dsp48e1.iDSP48E1/P[10]
+                         net (fo=1, unplaced)         0.434    16.901    U0/dut_a1_struct/mise_a_jour_lms/addition_w0/P[0]
+                         CARRY4 (Prop_carry4_S[0]_O[0])
+                                                      0.163    17.064 r  U0/dut_a1_struct/mise_a_jour_lms/addition_w0/internal_s_69_5_addsub_carry/O[0]
+                         net (fo=6, unplaced)         0.204    17.268    U0/dut_a1_struct/mise_a_jour_lms/correction0/O[0]
+                         LUT6 (Prop_lut6_I4_O)        0.119    17.387 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_6/O
+                         net (fo=1, unplaced)         0.377    17.764    U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_6_n_0
+                         LUT6 (Prop_lut6_I4_O)        0.043    17.807 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_2/O
+                         net (fo=1, unplaced)         0.244    18.051    U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_2_n_0
+                         LUT5 (Prop_lut5_I1_O)        0.043    18.094 r  U0/dut_a1_struct/mise_a_jour_lms/correction0/inp_carry_i_1/O
+                         net (fo=1, unplaced)         0.000    18.094    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/reg_array[3].fde_used.u2[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.238    18.332 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry/CO[3]
+                         net (fo=1, unplaced)         0.007    18.339    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.389 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__0/CO[3]
+                         net (fo=1, unplaced)         0.000    18.389    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__0_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.439 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__1/CO[3]
+                         net (fo=1, unplaced)         0.000    18.439    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__1_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    18.593 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__2/O[3]
+                         net (fo=16, unplaced)        0.473    19.066    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/inp_carry__2_n_4
+                         LUT5 (Prop_lut5_I2_O)        0.120    19.186 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[14]_INST_0_i_1/O
+                         net (fo=15, unplaced)        0.430    19.616    U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[14]_INST_0_i_1_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.043    19.659 r  U0/dut_a1_struct/mise_a_jour_lms/q_w0/std_conversion_generate.convert/gw_out_w0[0]_INST_0/O
+                         net (fo=1, unplaced)         0.000    19.659    U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/gw_out_w0[0]
+                         FDRE                                         r  U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=149, unset)          0.483     0.483    U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk
+                         FDRE                                         r  U0/dut_a1_struct/mise_a_jour_lms/etat_w0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/C
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 gw_x[0]
+                            (input port)
+  Destination:            U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.296ns  (logic 0.000ns (0.000%)  route 0.296ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.312ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.312ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  gw_x[0] (IN)
+                         net (fo=2, unset)            0.296     0.296    U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/gw_x[0]
+                         FDRE                                         r  U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=149, unset)          0.312     0.312    U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/clk
+                         FDRE                                         r  U0/dut_a1_struct/retard_x1/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/C
+
+
+
+
+

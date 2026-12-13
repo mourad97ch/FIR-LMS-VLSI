@@ -23,6 +23,9 @@ if {![llength [get_timing_paths -from $inputs -to $outputs -max_paths 1]]} {
 report_timing_summary -report_unconstrained -file $out/A1_MC_timing_summary.rpt
 report_timing -max_paths 10 -input_pins -file $out/A1_MC_critical_paths.rpt
 report_timing -from [all_registers] -to [all_registers] -max_paths 10 -input_pins -file $out/A1_MC_register_paths.rpt
+set weightRegs [filter [all_registers] {NAME =~ *etat_w*}]
+if {![llength $weightRegs]} {error "Registres de poids introuvables pour analyser la boucle"}
+report_timing -from $weightRegs -to $weightRegs -max_paths 5 -input_pins -file $out/A1_MC_weight_loops.rpt
 report_timing -from $inputs -to $outputs -max_paths 5 -input_pins -file $out/A1_MC_input_output.rpt
 report_utilization -file $out/A1_MC_utilization.rpt
 report_utilization -hierarchical -file $out/A1_MC_utilization_hierarchical.rpt

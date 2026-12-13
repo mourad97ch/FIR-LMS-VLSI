@@ -14,3 +14,5 @@ synthesis/A1/**/*.rpt -text
 synthesis/A1/**/*.log -text
 synthesis/A1/**/*.csv -text
 synthesis/A1/rtl/vectors.txt -text
+synthesis/A1/MC_generated/** -text
+synthesis/A1/MC_regenerated/** -text

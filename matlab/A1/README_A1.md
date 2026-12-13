@@ -67,7 +67,8 @@ Sur Model Composer 2022.2 avec MATLAB R2021a/b :
 ```matlab
 addpath('matlab/A1');
 dataset='data/inputs/common_regenerated/common_inputs.mat';
-valider_A1_ModelComposer(dataset,'regenerated');
+valider_A1_ModelComposer(dataset,'regenerated',false); % verifier le fichier livre
+% Omettre false pour reconstruire le modele depuis le generateur natif.
 ```
 
 Le générateur crée les blocs HDL natifs et le validateur calcule les CSV et
@@ -82,8 +83,18 @@ Ge=23.8670413 dB. Les horodatages ont aussi ete compares sans decalage libre.
 Le choix d'arrondi suit AMD UG1483 2022.2 :
 https://docs.amd.com/r/2022.2-English/ug1483-model-composer-sys-gen-user-guide/Convert
 
-Le jeu complet et la simulation MC sont valides. Restent la synthese/cross-probing
-du modèle MC et la vérification humaine
-prévue avec l'équipe. Les résultats Simulink/VHDL ne les remplacent pas.
-La generation HDL a ete tentee avec generer_A1_MC : echec de checkout de
-licence SysGen. Le journal brut est dans MC_regenerated/generation_error.log.
+La generation MC et la synthese sont terminees : 395 LUT, 150 FF, 16 DSP,
+0 BRAM. La netlist MC passe les 2000 vecteurs (y/e/cinq poids) sans erreur.
+WNS=-7.703 ns, WHS=+0.184 ns : setup global FAIL, hold PASS, sous le meme
+contrat demi-periode que A0. Les chemins registre-registre passent a 25 ns.
+Voir hardware_metrics.json, A1_MC_cross_probing.txt et les rapports bruts.
+Le Hub natif remplace le controleur historique qui plantait en generation.
+L'ancien journal d'echec de licence est historique ; ce blocage est resolu.
+
+Reproduction de la synthese dans l'environnement MC :
+addpath('synthesis/A1'); generer_A1_MC;
+Le generateur travaille sur une copie et remplace les repertoires du Hub par
+le chemin local de construction. Fournir le checkpoint natif a
+valider_timing_A1_MC.tcl, puis executer run_MC_netlist.ps1.
+Les sources generees sont dans synthesis/A1/MC_generated.
+La verification croisee humaine de Mourad reste a consigner par l'equipe.

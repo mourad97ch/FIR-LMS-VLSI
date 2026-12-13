@@ -2,8 +2,10 @@
 
 Reprise executee : le modele natif A1_LMS.slx a ete simule sous R2021b
 Update 8 / MC 2022.2. Les 2000 points du jeu commun donnent zero ecart sur
-y/e/les cinq poids. Preuves : synthesis/A1/MC_regenerated. La synthese et
-le timing MC restent a mesurer ; la procedure ci-dessous reste reproductible.
+y/e/les cinq poids. Generation HDL et synthese MC executees : 395 LUT,
+150 FF, 16 DSP. Netlist : 2000 points, zero erreur. WNS=-7.703 ns,
+WHS=+0.184 ns ; setup global FAIL, hold PASS. Les rapports et l'analyse
+de boucle sont dans synthesis/A1/MC_regenerated.
 
 Le fichier `A1_LMS_Simulink_R2025a.slx` est un modèle numérique exécuté, pas un
 modèle contenant des blocs HDL AMD. Ne pas le renommer simplement `A1_LMS.slx`
@@ -11,7 +13,8 @@ pour annoncer une conformité Model Composer.
 
 ## Datapath à reproduire
 
-1. Copier A0 sans le remplacer ; conserver son Hub et son contrat Ts/Tclk.
+1. Reprendre le datapath A0 et son contrat Ts/Tclk ; utiliser le Hub natif
+   vmcUtilities/Vitis Model Composer Hub pour eviter le crash du controleur historique.
 2. Garder les cinq produits FIR et la chaîne de sommes pleine précision.
 3. Remplacer les cinq constantes par les sorties des registres de poids.
 4. Les échantillons x et d passent par Gateway In signé Fix16,14.

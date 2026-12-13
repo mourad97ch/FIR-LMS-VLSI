@@ -1,11 +1,11 @@
-"rubric_id","requirement","status","evidence","remaining"
-"S4.1","Architecture FIR et LMS conventionnelle","MODEL_COMPOSER_EXECUTED","model_composer/A1_LMS/A1_LMS.slx","Aucun pour la simulation"
-"S4.2","Reference MATLAB independante","REGENERATED_DATA_EXECUTED","matlab/A1/A1_LMS_reference.m;matlab/A1/A1_FIR_LMS_reference.m","Reference disponible pour validation MC"
-"S4.3","CSV signaux et cinq poids","MODEL_COMPOSER_EXECUTED","synthesis/A1/MC_regenerated/A1_LMS_signals.csv;synthesis/A1/MC_regenerated/A1_LMS_weights.csv","Aucun"
-"S4.4","Validation quantitative y e poids","MODEL_COMPOSER_EXACT_MATCH","synthesis/A1/MC_regenerated/metrics.json","Aucun : Emax_y Emax_e Ew_max nuls sur 2000 points"
-"S4.5","Convergence fenetres 1-200 et 1801-2000","MODEL_COMPOSER_EXECUTED","synthesis/A1/MC_regenerated/metrics.json","Aucun : Ge=23.8670413 dB"
-"S4.6","Ressources FPGA","MC_GENERATION_BLOCKED_LICENSE","synthesis/A1/vivado_direct/A1_VHDL_utilization.rpt;synthesis/A1/MC_regenerated/generation_error.log","Activer licence SysGen puis generer et mesurer le modele MC"
-"S4.7","Timing et cross-probing","MC_GENERATION_BLOCKED_LICENSE","synthesis/A1/vivado_direct/A1_VHDL_timing_summary.rpt;synthesis/A1/vivado_direct/A1_VHDL_register_paths.rpt;synthesis/A1/MC_regenerated/generation_error.log","Activer licence SysGen puis generer et mesurer le modele MC"
-"S4.8","Boucle et motivation A2","ALTERNATIVE_ANALYSED","report/A1/Rapport_A1_Haroun_R2025a.pdf","Confirmer la boucle et les delais TM TA dans MC"
-"TEAM","Verification croisee de Mourad","HUMAN_PENDING","NON_REALISE","Verification humaine reelle et enregistrement de sa methode"
-"DATA","Deux vecteurs communs de 2000 points","REGENERATED_COMPLETE","data/inputs/common_regenerated/common_inputs.mat;data/inputs/common_regenerated/provenance.json","Reprendre ensemble x et d dans A0 A2 A3"
+rubric_id,requirement,status,evidence,remaining
+S4.1,Architecture FIR et LMS conventionnelle,MODEL_COMPOSER_EXECUTED,model_composer/A1_LMS/A1_LMS.slx,Aucun pour la simulation
+S4.2,Reference MATLAB independante,REGENERATED_DATA_EXECUTED,matlab/A1/A1_LMS_reference.m;matlab/A1/A1_FIR_LMS_reference.m,Aucun : comparaison MC et netlist executee
+S4.3,CSV signaux et cinq poids,MODEL_COMPOSER_EXECUTED,synthesis/A1/MC_regenerated/A1_LMS_signals.csv;synthesis/A1/MC_regenerated/A1_LMS_weights.csv,Aucun
+S4.4,Validation quantitative y e poids,MODEL_COMPOSER_EXACT_MATCH,synthesis/A1/MC_regenerated/metrics.json,Aucun : Emax_y Emax_e Ew_max nuls sur 2000 points
+S4.5,Convergence fenetres 1-200 et 1801-2000,MODEL_COMPOSER_EXECUTED,synthesis/A1/MC_regenerated/metrics.json,Aucun : Ge=23.8670413 dB
+S4.6,Ressources FPGA,MODEL_COMPOSER_SYNTHESIZED,synthesis/A1/MC_regenerated/hardware_metrics.json;synthesis/A1/MC_regenerated/A1_MC_cross_probing.txt,Aucun pour la mesure A1 ; fermeture temporelle a traiter dans A2/A3
+S4.7,Timing et cross-probing,MC_TIMING_MEASURED_SETUP_FAIL_HOLD_PASS,synthesis/A1/MC_regenerated/hardware_metrics.json;synthesis/A1/MC_regenerated/A1_MC_cross_probing.txt,Aucun pour la mesure A1 ; fermeture temporelle a traiter dans A2/A3
+S4.8,Boucle et motivation A2,MC_WEIGHT_LOOP_ANALYSED,synthesis/A1/MC_regenerated/hardware_metrics.json;synthesis/A1/MC_regenerated/A1_MC_cross_probing.txt,Aucun pour la mesure A1 ; fermeture temporelle a traiter dans A2/A3
+TEAM,Verification croisee de Mourad,HUMAN_PENDING,NON_REALISE,Verification humaine reelle et enregistrement de sa methode
+DATA,Deux vecteurs communs de 2000 points,REGENERATED_COMPLETE,data/inputs/common_regenerated/common_inputs.mat;data/inputs/common_regenerated/provenance.json,Reprendre ensemble x et d dans A0 A2 A3

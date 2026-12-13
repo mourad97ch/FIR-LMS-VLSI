@@ -12,8 +12,7 @@ here=fileparts(mfilename('fullpath'));root=fileparts(fileparts(here));
 folder=fullfile(root,'model_composer','A1_LMS');if ~isfolder(folder),mkdir(folder);end
 name='A1_LMS';assert(~bdIsLoaded(name),'A1:model_open','Fermer A1_LMS avant reconstruction');
 load_system('simulink');load_system('hdlBasic');load_system('vmcUtilities');
-template=fullfile(root,'model_composer','A0_FIR','support','A0_Hub_Template.slx');
-assert(isfile(template));load_system(template);new_system(name);
+new_system(name);
 set_param(name,'SolverType','Fixed-step','Solver','FixedStepDiscrete', ...
     'FixedStep','Tbase','StopTime','(Ns-1)*Ts','SaveOutput','off', ...
     'ReturnWorkspaceOutputs','on');
@@ -22,13 +21,8 @@ assignin(mw,'Ts',cfg.Ts);assignin(mw,'Tbase',cfg.Tbase);assignin(mw,'Ns',cfg.Ns)
 assignin(mw,'x_project',[(0:cfg.Ns-1)'*cfg.Ts,x]);
 assignin(mw,'d_project',[(0:cfg.Ns-1)'*cfg.Ts,des]);
 assignin(mw,'A1_source',source);
-add_block('A0_Hub_Template/Model_Composer_Hub',[name '/Model_Composer_Hub'], ...
+add_block('vmcUtilities/Vitis Model Composer Hub',[name '/Model_Composer_Hub'], ...
     'Position',[25 25 105 105]);hub=[name '/Model_Composer_Hub'];
-set_param(hub,'Tag','genX','ExportType','System Generator', ...
-    'xilinxfamily','kintex7','ProjDevice',cfg.target_fpga, ...
-    'ProjDevicePart',cfg.target_fpga,'part','xc7k160t','package','fbg676', ...
-    'speed','-3','sysclk_period','25','simulink_period','2.5e-8', ...
-    'directory','./netlist_A1');
 for id={'x','d'}
     key=id{1};yy=180+110*strcmp(key,'d');
     add_block('simulink/Sources/From Workspace',[name '/' key '_source'], ...
@@ -122,9 +116,11 @@ for k=1:7
 end
 set_param(name,'ShowPortDataTypes','on');
 modelFile=fullfile(folder,'A1_LMS.slx');save_system(name,modelFile);
+vmchub_set_param(hub,name,'SelectSubsystem',1);
+vmchub_set_param(hub,name,'SelectHardware',cfg.target_fpga);
+set_param(hub,'TargetDirectory','./netlist_A1');
 vmchub_set_param(hub,name,'SelectSubsystem',0);
 vmchub_set_param(hub,dut,'SelectSubsystem',1);
-vmchub_set_param(hub,name,'SelectHardware',cfg.target_fpga);
 vmchub_set_param(hub,dut,'FPGAClockPeriod','25');
 vmchub_set_param(hub,dut,'SimulinkSystemPeriod','2.5e-8');
 set_param(name,'SimulationCommand','update');save_system(name,modelFile);

@@ -22,7 +22,7 @@
       ],
       "noise_formula": "randn(Ns,1)*10^(-10)",
       "source_parameter_named_SNR": 10,
-      "noise_standard_deviation": 1E-10,
+      "noise_standard_deviation": 1e-10,
       "measured_snr_db": 189.70828369004852,
       "mu": 0.25,
       "adaptation_samples": 2000,
@@ -60,11 +60,13 @@
     -0.09063720703125,
     0.05206298828125
   ],
-  "MSE_start": 0.031266344990581271,
+  "MSE_start": 0.03126634499058127,
   "MSE_ss": 0.00012834323570132256,
   "model_composer_simulated": true,
-  "synthesis_done": false,
+  "synthesis_done": true,
   "timing_validated": false,
   "Ge_dB": 23.867041313238765,
-  "exact_match": true
+  "exact_match": true,
+  "timing_analysis_done": true,
+  "netlist_validated": true
 }

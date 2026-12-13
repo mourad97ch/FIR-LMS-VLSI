@@ -1,0 +1,189 @@
+Copyright 1986-2023 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2.2 (win64) Build 3788238 Tue Feb 21 20:00:34 MST 2023
+| Date         : Sun Dec 13 15:30:31 2026
+| Host         : LAPTOP-P1SR9LPD running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Users/azzab/Desktop/vlsi/syn_B1_B2_B3/FIR-LMS-VLSI/synthesis/A1/MC_regenerated/A1_MC_utilization_hierarchical.rpt
+| Design       : DUT_A1_bd_DUT_A1_1_0
+| Device       : xc7k160tfbg676-3
+| Speed File   : -3
+| Design State : Synthesized
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------------------------------------+-------------------------------------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+|                   Instance                  |                                  Module                                 | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++---------------------------------------------+-------------------------------------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+| DUT_A1_bd_DUT_A1_1_0                        |                                                                   (top) |        395 |        395 |       0 |    0 | 150 |      0 |      0 |         16 |
+|   U0                                        |                                             DUT_A1_bd_DUT_A1_1_0_dut_a1 |        395 |        395 |       0 |    0 | 150 |      0 |      0 |         16 |
+|     dut_a1_default_clock_driver             |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_default_clock_driver |          1 |          1 |       0 |    0 |   6 |      0 |      0 |          0 |
+|       clockdriver                           |                                      DUT_A1_bd_DUT_A1_1_0_xlclockdriver |          1 |          1 |       0 |    0 |   6 |      0 |      0 |          0 |
+|         (clockdriver)                       |                                      DUT_A1_bd_DUT_A1_1_0_xlclockdriver |          0 |          0 |       0 |    0 |   1 |      0 |      0 |          0 |
+|         pipelined_ce.ce_pipeline[1].ce_reg  |                                   DUT_A1_bd_DUT_A1_1_0_synth_reg_w_init |          0 |          0 |       0 |    0 |   1 |      0 |      0 |          0 |
+|           latency_gt_0.fd_array[1].reg_comp |                               DUT_A1_bd_DUT_A1_1_0_single_reg_w_init_50 |          0 |          0 |       0 |    0 |   1 |      0 |      0 |          0 |
+|         pipelined_ce.ce_pipeline[2].ce_reg  |                   DUT_A1_bd_DUT_A1_1_0_synth_reg_w_init__parameterized2 |          0 |          0 |       0 |    0 |   1 |      0 |      0 |          0 |
+|           latency_gt_0.fd_array[1].reg_comp |               DUT_A1_bd_DUT_A1_1_0_single_reg_w_init__parameterized1_49 |          0 |          0 |       0 |    0 |   1 |      0 |      0 |          0 |
+|         pipelined_ce.ce_pipeline[3].ce_reg  |                                DUT_A1_bd_DUT_A1_1_0_synth_reg_w_init_45 |          0 |          0 |       0 |    0 |   1 |      0 |      0 |          0 |
+|           latency_gt_0.fd_array[1].reg_comp |                               DUT_A1_bd_DUT_A1_1_0_single_reg_w_init_48 |          0 |          0 |       0 |    0 |   1 |      0 |      0 |          0 |
+|         pipelined_ce.ce_pipeline[4].ce_reg  |                DUT_A1_bd_DUT_A1_1_0_synth_reg_w_init__parameterized2_46 |          0 |          0 |       0 |    0 |   1 |      0 |      0 |          0 |
+|           latency_gt_0.fd_array[1].reg_comp |                  DUT_A1_bd_DUT_A1_1_0_single_reg_w_init__parameterized1 |          0 |          0 |       0 |    0 |   1 |      0 |      0 |          0 |
+|         pipelined_ce.ce_pipeline[5].ce_reg  |                                DUT_A1_bd_DUT_A1_1_0_synth_reg_w_init_47 |          1 |          1 |       0 |    0 |   1 |      0 |      0 |          0 |
+|           latency_gt_0.fd_array[1].reg_comp |                                  DUT_A1_bd_DUT_A1_1_0_single_reg_w_init |          1 |          1 |       0 |    0 |   1 |      0 |      0 |          0 |
+|     dut_a1_struct                           |                                      DUT_A1_bd_DUT_A1_1_0_dut_a1_struct |        394 |        394 |       0 |    0 | 144 |      0 |      0 |         16 |
+|       fir                                   |                                         DUT_A1_bd_DUT_A1_1_0_dut_a1_fir |        140 |        140 |       0 |    0 |   0 |      0 |      0 |          5 |
+|         p0                                  |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__xdcDup__1 |         32 |         32 |       0 |    0 |   0 |      0 |      0 |          1 |
+|           (p0)                              |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__xdcDup__1 |         32 |         32 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           comp0.core_instance0              |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|             (comp0.core_instance0)          |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|             U0                              |                               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|               (U0)                          |                               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|               i_mult                        |                           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|                 (i_mult)                    |                           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|                 gDSP.gDSP_only.iDSP         |                                             DUT_A1_bd_DUT_A1_1_0_dsp_44 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|         p1                                  |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__xdcDup__2 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|           comp0.core_instance0              |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|             (comp0.core_instance0)          |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|             U0                              |                               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|               (U0)                          |                               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|               i_mult                        |                           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|                 (i_mult)                    |                           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|                 gDSP.gDSP_only.iDSP         |                                             DUT_A1_bd_DUT_A1_1_0_dsp_43 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|         p2                                  |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__xdcDup__3 |          2 |          2 |       0 |    0 |   0 |      0 |      0 |          1 |
+|           (p2)                              |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__xdcDup__3 |          2 |          2 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           comp0.core_instance0              |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|             (comp0.core_instance0)          |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|             U0                              |                               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|               (U0)                          |                               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|               i_mult                        |                           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|                 (i_mult)                    |                           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|                 gDSP.gDSP_only.iDSP         |                                             DUT_A1_bd_DUT_A1_1_0_dsp_42 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|         p3                                  |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__xdcDup__4 |          2 |          2 |       0 |    0 |   0 |      0 |      0 |          1 |
+|           (p3)                              |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__xdcDup__4 |          2 |          2 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           comp0.core_instance0              |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0__9 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|             (comp0.core_instance0)          |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0__9 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|             U0                              |                               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__9 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|               (U0)                          |                               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__9 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|               i_mult                        |                           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__9 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|                 (i_mult)                    |                           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__9 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|                 gDSP.gDSP_only.iDSP         |                                             DUT_A1_bd_DUT_A1_1_0_dsp_41 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|         p4                                  |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__xdcDup__5 |          2 |          2 |       0 |    0 |   0 |      0 |      0 |          1 |
+|           (p4)                              |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__xdcDup__5 |          2 |          2 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           comp0.core_instance0              |                       DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0__10 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|             (comp0.core_instance0)          |                       DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0__10 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|             U0                              |                              DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__10 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|               (U0)                          |                              DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__10 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|               i_mult                        |                          DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__10 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|                 (i_mult)                    |                          DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__10 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|                 gDSP.gDSP_only.iDSP         |                                             DUT_A1_bd_DUT_A1_1_0_dsp_40 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|         somme4                              |                           DUT_A1_bd_DUT_A1_1_0_sysgen_addsub_3b2aa1e246 |        102 |        102 |       0 |    0 |   0 |      0 |      0 |          0 |
+|       mise_a_jour_lms                       |                             DUT_A1_bd_DUT_A1_1_0_dut_a1_mise_a_jour_lms |        220 |        220 |       0 |    0 |  80 |      0 |      0 |         10 |
+|         addition_w0                         |                           DUT_A1_bd_DUT_A1_1_0_sysgen_addsub_3a9c229a74 |          1 |          1 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         addition_w1                         |                         DUT_A1_bd_DUT_A1_1_0_sysgen_addsub_3a9c229a74_9 |          1 |          1 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         addition_w2                         |                        DUT_A1_bd_DUT_A1_1_0_sysgen_addsub_3a9c229a74_10 |          1 |          1 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         addition_w3                         |                        DUT_A1_bd_DUT_A1_1_0_sysgen_addsub_3a9c229a74_11 |          1 |          1 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         addition_w4                         |                        DUT_A1_bd_DUT_A1_1_0_sysgen_addsub_3a9c229a74_12 |          1 |          1 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         correction0                         |           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__parameterized0__xdcDup__1 |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          2 |
+|           (correction0)                     |           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__parameterized0__xdcDup__1 |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           comp1.core_instance1              |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i1__5 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|             (comp1.core_instance1)          |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i1__5 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|             U0                              |               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__parameterized1__5 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|               (U0)                          |               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__parameterized1__5 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|               i_mult                        |           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__parameterized1__5 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|                 (i_mult)                    |           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__parameterized1__5 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|                 gDSP.gDSP_only.iDSP         |                             DUT_A1_bd_DUT_A1_1_0_dsp__parameterized0_39 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|         correction1                         |           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__parameterized0__xdcDup__2 |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          2 |
+|           (correction1)                     |           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__parameterized0__xdcDup__2 |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           comp1.core_instance1              |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i1__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|             (comp1.core_instance1)          |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i1__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|             U0                              |               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__parameterized1__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|               (U0)                          |               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__parameterized1__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|               i_mult                        |           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__parameterized1__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|                 (i_mult)                    |           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__parameterized1__6 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|                 gDSP.gDSP_only.iDSP         |                             DUT_A1_bd_DUT_A1_1_0_dsp__parameterized0_38 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|         correction2                         |           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__parameterized0__xdcDup__3 |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          2 |
+|           (correction2)                     |           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__parameterized0__xdcDup__3 |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           comp1.core_instance1              |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i1__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|             (comp1.core_instance1)          |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i1__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|             U0                              |               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__parameterized1__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|               (U0)                          |               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__parameterized1__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|               i_mult                        |           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__parameterized1__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|                 (i_mult)                    |           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__parameterized1__7 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|                 gDSP.gDSP_only.iDSP         |                             DUT_A1_bd_DUT_A1_1_0_dsp__parameterized0_37 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|         correction3                         |           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__parameterized0__xdcDup__4 |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          2 |
+|           (correction3)                     |           DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__parameterized0__xdcDup__4 |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           comp1.core_instance1              |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i1__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|             (comp1.core_instance1)          |                        DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i1__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|             U0                              |               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__parameterized1__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|               (U0)                          |               DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__parameterized1__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|               i_mult                        |           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__parameterized1__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|                 (i_mult)                    |           DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__parameterized1__8 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|                 gDSP.gDSP_only.iDSP         |                             DUT_A1_bd_DUT_A1_1_0_dsp__parameterized0_36 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|         correction4                         |                      DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__parameterized0 |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          2 |
+|           (correction4)                     |                      DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult__parameterized0 |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           comp1.core_instance1              |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i1 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|             (comp1.core_instance1)          |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i1 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|             U0                              |                  DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__parameterized1 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|               (U0)                          |                  DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18__parameterized1 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|               i_mult                        |              DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__parameterized1 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|                 (i_mult)                    |              DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv__parameterized1 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|                 gDSP.gDSP_only.iDSP         |                                DUT_A1_bd_DUT_A1_1_0_dsp__parameterized0 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          2 |
+|         etat_w0                             |                                  DUT_A1_bd_DUT_A1_1_0_dut_a1_xldelay_13 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|           srl_delay.synth_reg_srl_inst      |                                       DUT_A1_bd_DUT_A1_1_0_synth_reg_34 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|             partial_one.last_srlc33e        |                                         DUT_A1_bd_DUT_A1_1_0_srlc33e_35 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|         etat_w1                             |                                  DUT_A1_bd_DUT_A1_1_0_dut_a1_xldelay_14 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|           srl_delay.synth_reg_srl_inst      |                                       DUT_A1_bd_DUT_A1_1_0_synth_reg_32 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|             partial_one.last_srlc33e        |                                         DUT_A1_bd_DUT_A1_1_0_srlc33e_33 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|         etat_w2                             |                                  DUT_A1_bd_DUT_A1_1_0_dut_a1_xldelay_15 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|           srl_delay.synth_reg_srl_inst      |                                       DUT_A1_bd_DUT_A1_1_0_synth_reg_30 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|             partial_one.last_srlc33e        |                                         DUT_A1_bd_DUT_A1_1_0_srlc33e_31 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|         etat_w3                             |                                  DUT_A1_bd_DUT_A1_1_0_dut_a1_xldelay_16 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|           srl_delay.synth_reg_srl_inst      |                                       DUT_A1_bd_DUT_A1_1_0_synth_reg_28 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|             partial_one.last_srlc33e        |                                         DUT_A1_bd_DUT_A1_1_0_srlc33e_29 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|         etat_w4                             |                                  DUT_A1_bd_DUT_A1_1_0_dut_a1_xldelay_17 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|           srl_delay.synth_reg_srl_inst      |                                       DUT_A1_bd_DUT_A1_1_0_synth_reg_26 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|             partial_one.last_srlc33e        |                                         DUT_A1_bd_DUT_A1_1_0_srlc33e_27 |          2 |          2 |       0 |    0 |  16 |      0 |      0 |          0 |
+|         q_w0                                |                                   DUT_A1_bd_DUT_A1_1_0_dut_a1_xlconvert |         16 |         16 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           std_conversion_generate.convert   |              DUT_A1_bd_DUT_A1_1_0_convert_func_call_dut_a1_xlconvert_25 |         16 |         16 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         q_w1                                |                                DUT_A1_bd_DUT_A1_1_0_dut_a1_xlconvert_18 |         16 |         16 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           std_conversion_generate.convert   |              DUT_A1_bd_DUT_A1_1_0_convert_func_call_dut_a1_xlconvert_24 |         16 |         16 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         q_w2                                |                                DUT_A1_bd_DUT_A1_1_0_dut_a1_xlconvert_19 |         16 |         16 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           std_conversion_generate.convert   |              DUT_A1_bd_DUT_A1_1_0_convert_func_call_dut_a1_xlconvert_23 |         16 |         16 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         q_w3                                |                                DUT_A1_bd_DUT_A1_1_0_dut_a1_xlconvert_20 |         16 |         16 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           std_conversion_generate.convert   |              DUT_A1_bd_DUT_A1_1_0_convert_func_call_dut_a1_xlconvert_22 |         16 |         16 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         q_w4                                |                                DUT_A1_bd_DUT_A1_1_0_dut_a1_xlconvert_21 |         16 |         16 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           std_conversion_generate.convert   |                 DUT_A1_bd_DUT_A1_1_0_convert_func_call_dut_a1_xlconvert |         16 |         16 |       0 |    0 |   0 |      0 |      0 |          0 |
+|       mu_e                                  |                                      DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult |          1 |          1 |       0 |    0 |   0 |      0 |      0 |          1 |
+|         (mu_e)                              |                                      DUT_A1_bd_DUT_A1_1_0_dut_a1_xlmult |          1 |          1 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         comp0.core_instance0                |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|           (comp0.core_instance0)            |                           DUT_A1_bd_DUT_A1_1_0_dut_a1_mult_gen_v12_0_i0 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|           U0                                |                                  DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|             (U0)                            |                                  DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18 |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|             i_mult                          |                              DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|               (i_mult)                      |                              DUT_A1_bd_DUT_A1_1_0_mult_gen_v12_0_18_viv |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|               gDSP.gDSP_only.iDSP           |                                                DUT_A1_bd_DUT_A1_1_0_dsp |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          1 |
+|       q_y                                   |                   DUT_A1_bd_DUT_A1_1_0_dut_a1_xlconvert__parameterized1 |         18 |         18 |       0 |    0 |   0 |      0 |      0 |          0 |
+|         std_conversion_generate.convert     | DUT_A1_bd_DUT_A1_1_0_convert_func_call_dut_a1_xlconvert__parameterized3 |         18 |         18 |       0 |    0 |   0 |      0 |      0 |          0 |
+|       retard_x1                             |                                     DUT_A1_bd_DUT_A1_1_0_dut_a1_xldelay |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|         srl_delay.synth_reg_srl_inst        |                                        DUT_A1_bd_DUT_A1_1_0_synth_reg_7 |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|           partial_one.last_srlc33e          |                                          DUT_A1_bd_DUT_A1_1_0_srlc33e_8 |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|       retard_x2                             |                                   DUT_A1_bd_DUT_A1_1_0_dut_a1_xldelay_0 |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|         srl_delay.synth_reg_srl_inst        |                                        DUT_A1_bd_DUT_A1_1_0_synth_reg_5 |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|           partial_one.last_srlc33e          |                                          DUT_A1_bd_DUT_A1_1_0_srlc33e_6 |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|       retard_x3                             |                                   DUT_A1_bd_DUT_A1_1_0_dut_a1_xldelay_1 |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|         srl_delay.synth_reg_srl_inst        |                                        DUT_A1_bd_DUT_A1_1_0_synth_reg_3 |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|           partial_one.last_srlc33e          |                                          DUT_A1_bd_DUT_A1_1_0_srlc33e_4 |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|       retard_x4                             |                                   DUT_A1_bd_DUT_A1_1_0_dut_a1_xldelay_2 |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|         srl_delay.synth_reg_srl_inst        |                                          DUT_A1_bd_DUT_A1_1_0_synth_reg |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|           partial_one.last_srlc33e          |                                            DUT_A1_bd_DUT_A1_1_0_srlc33e |          0 |          0 |       0 |    0 |  16 |      0 |      0 |          0 |
+|       soustraction_d_y                      |                           DUT_A1_bd_DUT_A1_1_0_sysgen_addsub_7eb09de310 |         16 |         16 |       0 |    0 |   0 |      0 |      0 |          0 |
++---------------------------------------------+-------------------------------------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+
+
