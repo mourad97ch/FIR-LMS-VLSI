@@ -1,0 +1,12 @@
+{
+  "input_source": "Lab A2/yn.txt",
+  "input_copy": "data/inputs/yn_Lab_A2_source.txt",
+  "sha256": "d179eb5a9c65843a8fa9920b69ed2680fbc4c0e77cb058ff28cf90662c47031a",
+  "samples": 2000,
+  "coefficients_source": "Lab A2/FIR_LMS_EQ_2.m : h",
+  "reuse_confirmation": "Mourad confirme la reutilisation des donnees et coefficients des Labs A1/A2 pour A0.",
+  "reference_recomputed": true,
+  "old_outputs_used_as_reference": false,
+  "desired_reference_count": 300,
+  "desired_reference_complete": false
+}

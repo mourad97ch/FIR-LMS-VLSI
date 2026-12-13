@@ -1,0 +1,11 @@
+{
+  "samples": 2000,
+  "Emax": 0,
+  "MAE": 0,
+  "MSE": 0,
+  "different_samples": 0,
+  "latency_base_cycles": 0,
+  "input_saturations": 0,
+  "reference_samples_available": 300,
+  "max_quantization_effect": 3.0068877600458732e-05
+}

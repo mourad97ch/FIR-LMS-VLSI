@@ -1,0 +1,73 @@
+A0 FIR — VALIDATION POST-SYNTHESE TERMINEE
+
+Responsable : Mourad. Cible : xc7k160tfbg676-3.
+MATLAB R2021b, Model Composer 2022.2, Vivado 2022.2.2.
+
+Validation MATLAB / Model Composer : 2000 echantillons officiels Lab A2,
+Emax=MAE=MSE=0 et aucune sortie differente. Historique initial nul.
+Netlist fonctionnelle finale : 2000 vecteurs officiels + 64 cas limites,
+0 ecart. Cette simulation a ete refaite sur l'export final.
+Entrees et coefficients signes Fix16,14 ; sortie Fix36,28.
+Latence arithmetique ajoutee : 0 cycle ; quatre retards conserves.
+Ressources post-synthese : 135 LUT, 70 FF, 5 DSP, 0 BRAM.
+
+CONTRAT TEMPOREL DU BANC
+Ts=50 ns ; Tclk=25 ns ; un echantillon toutes les deux periodes de base.
+Entrees appliquees au front descendant precedant le front montant actif
+de CE ; sortie disponible avant ce front montant, qui avance l'historique.
+STA : entrees lancees sur front descendant et sortie capturee sur front
+montant suivant, delais externes min/max supposes nuls. Le budget de calcul
+entree-sortie est de 12,5 ns. Ce sont des hypotheses d'interface du banc,
+pas des delais de carte mesures. Ce contrat doit etre conserve pour A1-A3.
+Aucun registre arithmetique ajoute, aucun false path ni controle hold supprime.
+
+RESULTATS TEMPORELS COMPLETS
+Setup : WNS +5,226 ns, TNS 0 ns, aucun endpoint en violation.
+Hold : WHS +0,184 ns, THS 0 ns, aucun endpoint en violation.
+Le rapport brut indique que toutes les contraintes utilisateur sont satisfaites.
+check_timing ne signale ni horloge manquante, ni endpoint interne non
+contraint, ni delai d'entree/sortie manquant, ni boucle combinatoire.
+Le PASS est post-synthese dans ce contrat, sans validation physique sur carte.
+
+CHEMIN CRITIQUE
+gateway_in_fix16_14[15] -> gateway_out[33], via Produit_0 (DSP48E1) et la
+logique additive regroupee sous Somme_4 par la synthese.
+Delai 7,239 ns : logique 4,381 ns + connexions estimees 2,858 ns.
+17 niveaux : 1 DSP48E1, 12 CARRY4, 4 LUT2.
+Les quatre sommes existent dans le modele ; la hierarchie physique peut
+etre simplifiee par le compilateur. Voir A0_cross_probing.txt et la capture
+figures/A0/A0_chemin_critique.png.
+Fmax estimee : Tmin=2*(12,5-5,226)=14,548 ns, soit environ 68,74 MHz.
+Le facteur 2 correspond au chemin sur une demi-periode. La formule
+1000/(25-WNS) serait incorrecte ici. Cette frequence est une estimation,
+avec la meme forme d'horloge, le meme rapport CE et les memes hypotheses.
+
+CORRECTION
+Les quatre AddSub utilisent maintenant l'option officielle Use behavioral
+HDL, en precision Full et latency=0. Cette configuration evite le mapping
+incomplet des XORCY observe avec l'ancien core dans cette installation.
+Aucune modification manuelle d'un core proprietaire n'est utilisee.
+Les formats, la chaine de sommes et les retards d'A0 restent identiques.
+Les anciennes mesures et essais de routage sont des diagnostics, exclus
+des resultats finaux. Aucun routage complet ni fonctionnement sur carte revendique.
+
+REPRODUCTION
+1. Dans Model Composer / MATLAB R2021b, ajouter synthesis/A0 au chemin,
+   puis executer valider_et_generer_A0 : simulation et generation native.
+2. Dans Vivado batch, executer synthesis/A0/valider_timing_A0.tcl.
+   Ce script lit le checkpoint A0_native_synth.dcp conserve dans le projet,
+   contraint les interfaces et exporte les rapports et la netlist fonctionnelle.
+3. Dans MATLAB, executer preparer_validation_netlist_A0 : le dossier indique
+   contient input.hex, expected.hex, A0_netlist_tb.sv et la netlist.
+4. Dans ce dossier : xvlog --sv A0_netlist_tb.sv A0_corrected_funcsim.v
+   avec le glbl.v fourni par Vivado ; xelab A0_netlist_tb glbl
+   -L unisims_ver -L unimacro_ver -L secureip -s A0_netlist_check ;
+   xsim A0_netlist_check -runall. Verifier errors=0 et le message PASS.
+
+TRANSMISSION
+A0 est pret pour la verification croisee et la reprise par Haroun.
+La reference desiree pour A1 reste a completer : inp_Lab_A2_source.txt
+contient 300 valeurs. Cela ne bloque pas le FIR fixe, mais ne valide pas
+une boucle adaptative sur 2000 echantillons.
+Les optimisations theoriques (arbre d'addition, pipeline DSP, retiming)
+ne sont pas appliquees a la reference A0.

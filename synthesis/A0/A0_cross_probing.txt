@@ -1,0 +1,13 @@
+Projection du rapport A0_critical_paths.rpt sur le modele A0_FIR.
+Source : Gateway_In_Fix16_14, bit 15 (echantillon courant).
+Operateur : Produit_0, multiplicateur DSP48E1.
+Logique additive : cellules regroupees sous Somme_4 par la synthese HDL.
+Destination : Gateway_Out, bit 33.
+Les quatre sommes existent dans le modele ; leur hierarchie physique
+est simplifiee par la synthese. Pas de correspondance cellule-a-bloc
+inventee pour Somme_1 a Somme_3.
+17 niveaux : 12 CARRY4, 1 DSP48E1, 4 LUT2.
+Les valeurs mesurees exactes figurent dans A0_critical_paths.rpt.
+Tclk=25 ns ; entrees sur front descendant, sortie sur front montant.
+Budget entree-sortie de 12,5 ns, delais externes supposes nuls.
+La capture met en evidence les blocs verifies dans cette hierarchie.

@@ -1,0 +1,10 @@
+MATLAB 9.11.0.2911900 (R2021b) Update 8
+Model Composer 2022.2 : blocs HDL reels.
+Jeu local, non officiel. 2000 sorties par essai.
+Impulsions : Emax=0 ; bornes : Emax=0.
+Aucun pipeline ajoute ; latences Mult et AddSub = 0.
+Ts=50 ns ; Tclk,target=25 ns ; cible xc7k160tfbg676-3.
+Aucune synthese ni validation officielle revendiquee.
+Reouverture A0_FIR.slx : OK ; comparaison avec A0_FIR_reference : Emax=0.
+Latence observee sur impulsion : 0 cycle de base (simulation sans delais physiques).
+Avertissement periode systeme plus petite que necessaire : intentionnel, 2 cycles par echantillon.
