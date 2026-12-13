@@ -1,9 +1,9 @@
-# GEI1064 — Projet de session — architecture A0
+# FIR-LMS-VLSI — GEI1064 — architecture A0
 
 Responsable : Mourad Chrami. A0 fournit le FIR a coefficients fixes de
 reference. Haroun reprend ensuite cette base pour A1 (FIR-LMS).
 
-Depot public : https://github.com/mourad97ch/GEI1064-Projet-Session
+Depot public : https://github.com/mourad97ch/FIR-LMS-VLSI
 
 Equipe : Mourad Chrami (`mourad97ch`), Haroun (`harounazzabi`),
 Aziz (`medazizamiri5`) et Hatem (`ChaabaneHatem`).
