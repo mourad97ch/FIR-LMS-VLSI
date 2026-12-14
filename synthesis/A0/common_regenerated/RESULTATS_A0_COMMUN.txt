@@ -1,0 +1,14 @@
+A0 - REVALIDATION SUR LE JEU COMMUN DE HAROUN
+MATLAB R2021b / Model Composer 2022.2 : 2000 sorties, Emax=MAE=MSE=0.
+Netlist XSIM : 2000 points communs + 64 cas limites, zero ecart.
+Modele A0 inchange, cinq coefficients fixes Fix16,14, sortie Fix36,28.
+Dataset regenere depuis la methode du cours, graine 1064 ; pas un fichier fourni par le professeur.
+Ts=50 ns ; Tclk=25 ns. Reference desiree complete : 2000 valeurs.
+Horodatages reconstruits : n*Ts ; les decimales du CSV ne pilotent pas directement From Workspace.
+Diagnostic initial conserve dans diagnostic_csv_timestamps_metrics.json et le journal MATLAB.
+Synthese et STA non relances : hashes du modele, de la netlist et des preuves verifies inchanges.
+Ressources conservees : 135 LUT, 70 FF, 5 DSP. WNS +5.226 ns, WHS +0.184 ns.
+Anciennes validations et ancien jeu preserves.
+Reproduction MC : matlab/A0/Valider_A0_Jeu_Commun.bat.
+Reproduction vecteurs : preparer_validation_netlist.py DESTINATION synthesis/A0/common_regenerated
+Compiler A0_corrected_funcsim.v et A0_netlist_tb.sv avec xvlog, elaborer avec glbl et unisims_ver, puis xsim -runall.

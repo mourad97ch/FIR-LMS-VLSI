@@ -1,5 +1,32 @@
 # FIR-LMS-VLSI — GEI1064 — architecture A0
 
+## Revalidation A0 sur le jeu commun regenere de Haroun
+
+La nouvelle validation est dans `synthesis/A0/common_regenerated/`.
+Elle complete les preuves historiques ci-dessous sans les remplacer.
+Le jeu de 2000 couples x/d est repris exactement de la branche A1-LMS,
+commit `488785dac6e52b0c26991a8f214ada46b1c50609`, avec le CSV SHA-256
+`cb3967797de584b88a32d930a547c530d8029124ba48bb6ad87854955f1aaa43`.
+Il est regenere depuis la methode du cours (graine 1064), et ne constitue
+pas un fichier original fourni par le professeur.
+
+- Simulation reelle MATLAB R2021b / Model Composer 2022.2 :
+  2000 sorties, Emax = MAE = MSE = 0, aucune saturation d'entree.
+- Netlist A0 existante : 2000 nouveaux points + 64 cas limites,
+  zero ecart. Les CSV MATLAB/MC et les mots de la netlist ont ete compares.
+- Modele A0 non sauvegarde ni modifie. Empreintes du modele, de la netlist,
+  des contraintes et des rapports de synthese/timing verifiees identiques.
+  Les mesures conservees sont 135 LUT, 70 FF, 5 DSP, WNS +5,226 ns et
+  WHS +0,184 ns. Aucune nouvelle synthese ni analyse STA n'est revendiquee.
+- Les instants Simulink sont reconstruits par n*Ts afin d'eviter les
+  effets d'arrondi des horodatages CSV sur From Workspace. Le diagnostic
+  initial et le journal sont conserves avec les preuves.
+
+Reproduire avec `matlab/A0/Valider_A0_Jeu_Commun.bat`.
+Voir `validation_finale.json` et `RESULTATS_A0_COMMUN.txt` dans le dossier
+de validation. Les anciennes mentions de d partiel ci-dessous concernent
+uniquement le jeu historique : le nouveau jeu possede 2000 references finies.
+
 Responsable : Mourad Chrami. A0 fournit le FIR a coefficients fixes de
 reference. Haroun reprend ensuite cette base pour A1 (FIR-LMS).
 

@@ -10,3 +10,6 @@ data/** -text
 synthesis/A0/*.rpt -text
 synthesis/A0/*.xdc -text
 synthesis/A0/simulation/*.csv -text
+synthesis/A0/common_regenerated/*.csv -text
+synthesis/A0/common_regenerated/*.json -text
+synthesis/A0/common_regenerated/*.txt -text

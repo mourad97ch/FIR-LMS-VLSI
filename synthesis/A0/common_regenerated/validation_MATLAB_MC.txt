@@ -1,0 +1,72 @@
+Vitis Model Composer: <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/kgj1621942240422.html">Block Reference</a> <a href="https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1483-model-composer-sys-gen-user-guide.pdf">User Guide</a> <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/examples/examples.html">Examples and Tutorials</a>
+<a href="matlab:xmcUserConnect(gcbh)">Provide feedback</a> for Vitis Model Composer.
+AI Engine development is not supported on Windows.
+Error using readtable (line 498)
+Unable to find or open 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\data\inputs\common_regenerated\common_inputs.csv'. Check the
+path and filename or file permissions.
+
+Error in valider_A0_jeu_commun (line 7)
+T=readtable(input); Ns=2000; Ts=50e-9;
+
+Error in lancer_validation_commune (line 7)
+ valider_A0_jeu_commun;
+Vitis Model Composer: <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/kgj1621942240422.html">Block Reference</a> <a href="https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1483-model-composer-sys-gen-user-guide.pdf">User Guide</a> <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/examples/examples.html">Examples and Tutorials</a>
+<a href="matlab:xmcUserConnect(gcbh)">Provide feedback</a> for Vitis Model Composer.
+AI Engine development is not supported on Windows.
+[Warning: P-file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.p is older than MATLAB file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.m.
+C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.p may be obsolete and may need to be regenerated.
+Type "help pcode" for information about generating P-files.] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/doAction')" style="font-weight:bold">XmcUpdateGUI/doAction</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/execute')" style="font-weight:bold">XmcUpdateGUI/execute</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/updateGUI')" style="font-weight:bold">XmcUpdateGUI/updateGUI</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('valider_A0_jeu_commun', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\valider_A0_jeu_commun.m', 29)" style="font-weight:bold">valider_A0_jeu_commun</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\valider_A0_jeu_commun.m',29,0)">line 29</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('lancer_validation_commune', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\lancer_validation_commune.m', 7)" style="font-weight:bold">lancer_validation_commune</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\lancer_validation_commune.m',7,0)">line 7</a>)] 
+[Warning: The "Simulink system period" setting on this System Generator token is *smaller* than required for the rates used in the design.
+
+The current setting is:  1/4e+07
+A more efficient setting would be:  1/2e+07] 
+[> In sldiagviewer.reportWarning
+In xlPushErrorToDiagViewer
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('valider_A0_jeu_commun', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\valider_A0_jeu_commun.m', 29)" style="font-weight:bold">valider_A0_jeu_commun</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\valider_A0_jeu_commun.m',29,0)">line 29</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('lancer_validation_commune', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\lancer_validation_commune.m', 7)" style="font-weight:bold">lancer_validation_commune</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\lancer_validation_commune.m',7,0)">line 7</a>)] 
+Error using valider_A0_jeu_commun (line 54)
+Ecart MATLAB/Model Composer
+
+Error in lancer_validation_commune (line 7)
+ valider_A0_jeu_commun;
+Vitis Model Composer: <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/kgj1621942240422.html">Block Reference</a> <a href="https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1483-model-composer-sys-gen-user-guide.pdf">User Guide</a> <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/examples/examples.html">Examples and Tutorials</a>
+<a href="matlab:xmcUserConnect(gcbh)">Provide feedback</a> for Vitis Model Composer.
+AI Engine development is not supported on Windows.
+[Warning: P-file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.p is older than MATLAB file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.m.
+C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.p may be obsolete and may need to be regenerated.
+Type "help pcode" for information about generating P-files.] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/doAction')" style="font-weight:bold">XmcUpdateGUI/doAction</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/execute')" style="font-weight:bold">XmcUpdateGUI/execute</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/updateGUI')" style="font-weight:bold">XmcUpdateGUI/updateGUI</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('valider_A0_jeu_commun', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\valider_A0_jeu_commun.m', 32)" style="font-weight:bold">valider_A0_jeu_commun</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\valider_A0_jeu_commun.m',32,0)">line 32</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('lancer_validation_commune', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\lancer_validation_commune.m', 7)" style="font-weight:bold">lancer_validation_commune</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\lancer_validation_commune.m',7,0)">line 7</a>)] 
+[Warning: The "Simulink system period" setting on this System Generator token is *smaller* than required for the rates used in the design.
+
+The current setting is:  1/4e+07
+A more efficient setting would be:  1/2e+07] 
+[> In sldiagviewer.reportWarning
+In xlPushErrorToDiagViewer
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('valider_A0_jeu_commun', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\valider_A0_jeu_commun.m', 32)" style="font-weight:bold">valider_A0_jeu_commun</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\valider_A0_jeu_commun.m',32,0)">line 32</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('lancer_validation_commune', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\lancer_validation_commune.m', 7)" style="font-weight:bold">lancer_validation_commune</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A0\lancer_validation_commune.m',7,0)">line 7</a>)] 
+                   architecture: 'A0_FIR'
+                  dataset_scope: 'regenerated_from_course_method'
+                        samples: 2000
+    reference_samples_available: 2000
+                           Emax: 0
+                            MAE: 0
+                            MSE: 0
+              different_samples: 0
+              input_saturations: 0
+       model_composer_simulated: 1
+                 matlab_release: '2021b'
+               sample_period_ns: 50
+                clock_target_ns: 25
+        model_saved_or_modified: 0
+                    exact_match: 1
+
+A0_COMMON_MODEL_COMPOSER_PASS

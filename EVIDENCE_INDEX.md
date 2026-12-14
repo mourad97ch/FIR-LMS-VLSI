@@ -19,6 +19,21 @@ Les chemins ci-dessous sont ceux du dépôt de travail, distincts du ZIP canoniq
 | Figures | `figures/A0/` |
 | Rapport individuel A0 | `report/Rapport_A0_FIR_Mourad.docx` |
 
+## Nouveau jeu commun de Haroun
+
+| Preuve | Fichier |
+|---|---|
+| Source exacte du jeu et commit A1 | `synthesis/A0/common_regenerated/source.json` |
+| Simulation MATLAB / Model Composer, 2000 sorties | `synthesis/A0/common_regenerated/A0_FIR_signals.csv` |
+| Coefficients fixes | `synthesis/A0/common_regenerated/A0_FIR_coefficients.csv` |
+| Metriques et empreintes des preuves | `synthesis/A0/common_regenerated/validation_finale.json` |
+| Netlist, 2064 tests sans ecart | `synthesis/A0/common_regenerated/A0_netlist_results.csv`, `A0_common_xsim.log` |
+| Graphiques MATLAB et fichier FIG editable | `synthesis/A0/common_regenerated/A0_comparaison_MATLAB_MC.png`, `.fig` |
+| Reproduction MC | `matlab/A0/Valider_A0_Jeu_Commun.bat` |
+
+Synthese et STA conserves, non relances ; empreintes du modele, de la
+netlist, des contraintes et rapports verifiees identiques aux preuves A0.
+
 Les empreintes des éléments validés figurent dans le JSON de validation.
 Certaines désignent des binaires présents localement dans le dossier de preuves,
 exclus du dépôt public. Une vérification croisée humaine reste à effectuer

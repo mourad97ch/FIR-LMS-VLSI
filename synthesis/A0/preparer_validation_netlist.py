@@ -7,7 +7,8 @@ import sys
 root = Path(__file__).resolve().parents[2]
 dest = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name('simulation')
 dest.mkdir(parents=True, exist_ok=True)
-rows = list(csv.DictReader((root/'data/csv/A0_FIR_signals.csv').open()))
+source = Path(sys.argv[2]) if len(sys.argv) > 2 else root/'data/csv'
+rows = list(csv.DictReader((source/'A0_FIR_signals.csv').open()))
 assert len(rows) == 2000
 def word(text, frac, bits):
     scaled = Decimal(text) * (1 << frac)
@@ -18,7 +19,7 @@ def word(text, frac, bits):
 for name, col, frac, bits in [('input.hex','x',14,16), ('expected.hex','y_matlab',28,36)]:
     (dest/name).write_text('\n'.join(word(r[col], frac, bits) for r in rows)+'\n')
 samples=[int((Decimal(r['x'])*(1<<14)).to_integral_value()) for r in rows]
-coefs=list(csv.DictReader((root/'data/csv/A0_FIR_coefficients.csv').open()))
+coefs=list(csv.DictReader((source/'A0_FIR_coefficients.csv').open()))
 w=[int((Decimal(coefs[0][f'w{k}_matlab'])*(1<<14)).to_integral_value()) for k in range(5)]
 samples += [0]*8 + [-32768,32767,0,1,-1,16384,-16384,32766]*7
 expected=[sum(w[k]*samples[n-k] for k in range(5) if n>=k) for n in range(len(samples))]

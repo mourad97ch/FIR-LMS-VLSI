@@ -1,0 +1,73 @@
+{
+  "architecture": "A0_FIR",
+  "dataset_scope": "regenerated_from_course_method",
+  "samples": 2000,
+  "reference_samples_available": 2000,
+  "Emax": 0,
+  "MAE": 0,
+  "MSE": 0,
+  "different_samples": 0,
+  "input_saturations": 0,
+  "model_composer_simulated": true,
+  "matlab_release": "2021b",
+  "sample_period_ns": 50,
+  "clock_target_ns": 25,
+  "model_saved_or_modified": false,
+  "exact_match": true,
+  "functional_netlist": {
+    "samples_common": 2000,
+    "additional_boundary_samples": 64,
+    "errors": 0,
+    "PASS": true
+  },
+  "source": {
+    "branch": "A1-LMS",
+    "commit": "488785dac6e52b0c26991a8f214ada46b1c50609",
+    "csv_sha256": "cb3967797de584b88a32d930a547c530d8029124ba48bb6ad87854955f1aaa43",
+    "scope": "regenerated_from_course_method"
+  },
+  "unchanged_artifacts_sha256": {
+    "model_composer\\A0_FIR\\A0_FIR.slx": "aa65902a128e02f44bb291d9d9c3537bc34ddf8700b00a55284122801cac07c9",
+    "synthesis\\A0\\A0_corrected_funcsim.v": "1174fa85f7f08454e9f07b3cda8a4aa983bd5b8c652f474e709472b7807ed3c9",
+    "synthesis\\A0\\A0_analysis_constraints.xdc": "6dc275416ed545caeda937bb1e622f93618d7f5ced2289f19ba2d7219b4d42cf",
+    "synthesis\\A0\\A0_timing_summary.rpt": "f8dfe680c478e10cfca1a7608ec22c7ab3b2dee3b46b71a161c14eb5454c5a6a",
+    "synthesis\\A0\\A0_utilization.rpt": "271d83f8d3f71f591ccfab6aa8e6fefbd64e966792f2b32b62c9e52225b5fe70"
+  },
+  "timing_post_synthesis_inherited_unchanged": {
+    "WNS_ns": 5.226,
+    "TNS_ns": 0.0,
+    "WHS_ns": 0.184,
+    "THS_ns": 0.0,
+    "setup_failing_endpoints": 0,
+    "hold_failing_endpoints": 0,
+    "critical_path_ns": 7.239,
+    "critical_requirement_ns": 12.5,
+    "logic_levels": 17,
+    "logic_ns": 4.381,
+    "estimated_net_ns": 2.858,
+    "startpoint": "gateway_in_fix16_14[15]",
+    "endpoint": "gateway_out[33]",
+    "setup_PASS": true,
+    "hold_PASS": true,
+    "Fmax_estimated_MHz": 68.73797085510036,
+    "Fmax_method": "Tmin_est=2*(12.5-WNS), half-cycle path; estimate with unchanged geometry, clock waveform and CE ratio",
+    "Fmax_is_measured": false
+  },
+  "resources_post_synthesis_inherited_unchanged": {
+    "LUT": 135,
+    "FF": 70,
+    "DSP": 5,
+    "BRAM": 0
+  },
+  "synthesis_or_sta_rerun": false,
+  "note": "Existing synthesis and STA evidence retained; model/netlist/constraints/report hashes unchanged. No physical validation.",
+  "proof_sha256": {
+    "A0_comparaison_MATLAB_MC.fig": "5bddea14dfd0ab97ef673313db71c8a6604fdbdffaeda986a9d1d322bed23191",
+    "A0_comparaison_MATLAB_MC.png": "ff1dd2ff0844a8f4e66eb3b966b054d32fe0757f601faed083e7b95c58d35ef7",
+    "A0_erreur_absolue.fig": "e48d8f95a371874aff2d4015032164000f738ae5424736b2ce727527bbaec7b8",
+    "A0_erreur_absolue.png": "e92b34f3bb800a03c52772fddce20dae2074cb12368da84888491426fb6ee0c4",
+    "A0_FIR_coefficients.csv": "09640118235cd5cf0791db845b6c2edc1b1940f82aad7c3538eab77dd6c42c5a",
+    "A0_FIR_signals.csv": "32dfb22ff1fd1a88d228612dc77e170e572ccc30ee9fbb5181eed1939ee48698",
+    "A0_netlist_results.csv": "65703615438ae923bf5abcd482e649a445937c49850eb201a7b2e2e7f7be03c7"
+  }
+}

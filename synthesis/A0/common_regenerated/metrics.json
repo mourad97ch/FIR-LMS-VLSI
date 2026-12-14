@@ -1,0 +1,17 @@
+{
+  "architecture": "A0_FIR",
+  "dataset_scope": "regenerated_from_course_method",
+  "samples": 2000,
+  "reference_samples_available": 2000,
+  "Emax": 0,
+  "MAE": 0,
+  "MSE": 0,
+  "different_samples": 0,
+  "input_saturations": 0,
+  "model_composer_simulated": true,
+  "matlab_release": "2021b",
+  "sample_period_ns": 50,
+  "clock_target_ns": 25,
+  "model_saved_or_modified": false,
+  "exact_match": true
+}

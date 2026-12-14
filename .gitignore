@@ -7,6 +7,7 @@ netlist*/
 *.jou
 *.log
 !synthesis/A0/simulation/A0_xsim.log
+!synthesis/A0/common_regenerated/A0_common_xsim.log
 *.dcp
 *.pb
 *.zip
