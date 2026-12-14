@@ -10,6 +10,11 @@ data/** -text
 synthesis/A0/*.rpt -text
 synthesis/A0/*.xdc -text
 synthesis/A0/simulation/*.csv -text
+synthesis/A2/MC_regenerated/*.csv -text
+synthesis/A2/MC_regenerated/*.json -text
+synthesis/A2/MC_regenerated/*.rpt -text
+synthesis/A2/MC_regenerated/*.xdc -text
+synthesis/A2/MC_regenerated/*.sv -text
 synthesis/A1/**/*.rpt -text
 synthesis/A1/**/*.log -text
 synthesis/A1/**/*.csv -text

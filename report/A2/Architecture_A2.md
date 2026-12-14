@@ -2,6 +2,50 @@
 
 ## Base de travail
 
+### Complement : validation native Model Composer executee
+
+Le modele `model_composer/A2_RLA/A2_RLA_D1_5_D2_3.slx` est maintenant
+genere et simule sous MATLAB R2021b Update 8 / Model Composer 2022.2.
+Sur les 2000 couples communs, Emax_y = MAE_y = MSE_y = Emax_e = MSE_e = 0,
+les cinq E_wk,max = 0 et E_w,max = 0. Une reference entiere independante
+(`synthesis/A2/preparer_validation_MC.py`) reproduit les memes trajectoires.
+La netlist native post-synthese passe 2000 comparaisons y/e/cinq poids
+sans ecart (`A2_MC_NETLIST_PASS_REFERENCE`). Le modele conserve les
+equations documentees ci-dessous, les conversions et les etats initiaux.
+
+| Mesure native Model Composer | Resultat |
+|---|---:|
+| LUT / FF / DSP / BRAM | 853 / 1216 / 16 / 0 |
+| Tclk / Ts | 25 ns / 50 ns |
+| WNS / WHS | +2,030 ns / +0,184 ns |
+| TNS / THS | 0 ns / 0 ns |
+| Chemin critique | 10,435 ns |
+| Debut / fin | gw_x[15] / gw_out_e[14] |
+| MSE debut / fin de l'erreur LMS | 0,035530008 / 0,00012577945 |
+| Gain de convergence G_e | 24,509856 dB |
+
+Le STA conserve le meme contrat que le flot MC A1 : entrees au front
+descendant, sorties capturees au front montant suivant, delais externes
+nuls et budget de 12,5 ns. Les controles no_clock, no_input_delay,
+no_output_delay, unconstrained_internal_endpoints et loops valent zero.
+Il s'agit de timing post-synthese, avec routage estime, sans fermeture
+physique apres routage ni essai sur carte. Le port d'horloge OOC ne porte
+pas HD.CLK_SRC : le delai d'horloge d'une integration physique n'est pas
+valide ici. Les noms de wrapper DUT_A1_bd proviennent du Hub A1 clone ;
+le circuit interne genere est a2_rla_dut et sa netlist a ete comparee.
+
+Ces preuves completent les essais VHDL directs historiques ci-dessous,
+qui restent inchanges. Le WNS negatif du VHDL direct n'est pas celui du
+modele MC natif. Pour comparer A1 et A2 dans le meme flot MC, utiliser
+les dossiers MC_regenerated des deux architectures. Une revue humaine
+de l'equipe et l'equivalence avec le futur A3 restent a realiser.
+
+Les scripts de validation, de generation, de STA, de simulation netlist
+et de consolidation accompagnent les preuves. Les graphiques et leurs
+FIG editables sont dans `synthesis/A2/MC_regenerated/`. Cette validation
+executee avec l'assistance de Codex ne remplace pas une attestation de
+verification croisee personnelle d'un membre.
+
 A1 de Haroun, commit `afe2be9824207ce77e2e2171bd43b70852fc7268`. Le jeu commun de cette version contient 2 000 couples finis et provient de la méthode du Lab A2 régénérée avec la graine 1064. Empreinte SHA-256 du CSV vérifiée : `cb3967797de584b88a32d930a547c530d8029124ba48bb6ad87854955f1aaa43`. Échantillonnage de 50 ns, horloge de 25 ns, cible xc7k160tfbg676-3.
 
 ## Dérivation et dépendances

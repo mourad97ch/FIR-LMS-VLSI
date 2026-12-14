@@ -1,0 +1,65 @@
+Vitis Model Composer: <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/kgj1621942240422.html">Block Reference</a> <a href="https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1483-model-composer-sys-gen-user-guide.pdf">User Guide</a> <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/examples/examples.html">Examples and Tutorials</a>
+<a href="matlab:xmcUserConnect(gcbh)">Provide feedback</a> for Vitis Model Composer.
+AI Engine development is not supported on Windows.
+[Warning: P-file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.p is older than MATLAB file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.m.
+C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.p may be obsolete and may need to be regenerated.
+Type "help pcode" for information about generating P-files.] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/doAction')" style="font-weight:bold">XmcUpdateGUI/doAction</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/execute')" style="font-weight:bold">XmcUpdateGUI/execute</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/updateGUI')" style="font-weight:bold">XmcUpdateGUI/updateGUI</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('creer_A2_ModelComposer>build', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\creer_A2_ModelComposer.m', 77)" style="font-weight:bold">creer_A2_ModelComposer>build</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\creer_A2_ModelComposer.m',77,0)">line 77</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('creer_A2_ModelComposer', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\creer_A2_ModelComposer.m', 15)" style="font-weight:bold">creer_A2_ModelComposer</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\creer_A2_ModelComposer.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('lancer_validation_A2_MC', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_validation_A2_MC.m', 8)" style="font-weight:bold">lancer_validation_A2_MC</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_validation_A2_MC.m',8,0)">line 8</a>)] 
+[Warning: The "Simulink system period" setting on this System Generator token is
+*smaller* than required for the rates used in the design.
+
+The current setting is:  1/4e+07
+A more efficient setting would be:  1/2e+07] 
+[> In sldiagviewer.reportWarning
+In xlPushErrorToDiagViewer
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('valider_A2_ModelComposer', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\valider_A2_ModelComposer.m', 11)" style="font-weight:bold">valider_A2_ModelComposer</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\valider_A2_ModelComposer.m',11,0)">line 11</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('lancer_validation_A2_MC', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_validation_A2_MC.m', 9)" style="font-weight:bold">lancer_validation_A2_MC</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_validation_A2_MC.m',9,0)">line 9</a>)] 
+    samples: 2000
+     Emax_y: 0
+      MAE_y: 0
+      MSE_y: 0
+     Emax_e: 0
+      MSE_e: 0
+    Ewk_max: [0 0 0 0 0]
+     Ew_max: 0
+
+Error using lancer_validation_A2_MC (line 32)
+Invalid Simulink object name: C:\Users\achra\Documents\Session\Session 8 Automne
+2026\Conception en VLSI\GEI1064_Project\model_composer\A2_RLA\A2_RLA_D1_5_D2_3.slx.
+Caused by:
+    Error using lancer_validation_A2_MC (line 32)
+    The block diagram 'C' is not loaded.
+Vitis Model Composer: <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/kgj1621942240422.html">Block Reference</a> <a href="https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1483-model-composer-sys-gen-user-guide.pdf">User Guide</a> <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/examples/examples.html">Examples and Tutorials</a>
+<a href="matlab:xmcUserConnect(gcbh)">Provide feedback</a> for Vitis Model Composer.
+AI Engine development is not supported on Windows.
+[Warning: P-file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.p is older than MATLAB file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.m.
+C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.p may be obsolete and may need to be regenerated.
+Type "help pcode" for information about generating P-files.] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/doAction')" style="font-weight:bold">XmcUpdateGUI/doAction</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/execute')" style="font-weight:bold">XmcUpdateGUI/execute</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/updateGUI')" style="font-weight:bold">XmcUpdateGUI/updateGUI</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('valider_A2_ModelComposer', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\valider_A2_ModelComposer.m', 11)" style="font-weight:bold">valider_A2_ModelComposer</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\valider_A2_ModelComposer.m',11,0)">line 11</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('lancer_validation_A2_MC', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_validation_A2_MC.m', 10)" style="font-weight:bold">lancer_validation_A2_MC</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_validation_A2_MC.m',10,0)">line 10</a>)] 
+[Warning: The "Simulink system period" setting on this System Generator token is *smaller* than required for the rates used in the design.
+
+The current setting is:  1/4e+07
+A more efficient setting would be:  1/2e+07] 
+[> In sldiagviewer.reportWarning
+In xlPushErrorToDiagViewer
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('valider_A2_ModelComposer', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\valider_A2_ModelComposer.m', 11)" style="font-weight:bold">valider_A2_ModelComposer</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\valider_A2_ModelComposer.m',11,0)">line 11</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('lancer_validation_A2_MC', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_validation_A2_MC.m', 10)" style="font-weight:bold">lancer_validation_A2_MC</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_validation_A2_MC.m',10,0)">line 10</a>)] 
+    samples: 2000
+     Emax_y: 0
+      MAE_y: 0
+      MSE_y: 0
+     Emax_e: 0
+      MSE_e: 0
+    Ewk_max: [0 0 0 0 0]
+     Ew_max: 0
+
+A2_MODEL_COMPOSER_VALIDATION_PASS

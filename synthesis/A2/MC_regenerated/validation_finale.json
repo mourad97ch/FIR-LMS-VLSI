@@ -1,0 +1,14 @@
+{
+  "architecture": "A2_RLA_D1_5_D2_3",
+  "base_commit": "5e4822cb4ceb282d9cf085143f43fc17cdb1888e",
+  "dataset_sha256": "cb3967797de584b88a32d930a547c530d8029124ba48bb6ad87854955f1aaa43",
+  "simulation_pass": true,
+  "netlist_pass": true,
+  "setup_pass": true,
+  "hold_pass": true,
+  "model_sha256": "e56eb1652b88a559a08d2c79570f8b395ea7fd5fcac6b6af07fd7339cab50b52",
+  "samples": 2000,
+  "stage": "native Model Composer post-synthesis; routing estimated",
+  "human_cross_review_performed": false,
+  "physical_validation_performed": false
+}

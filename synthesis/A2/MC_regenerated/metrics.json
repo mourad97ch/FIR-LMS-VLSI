@@ -1,0 +1,28 @@
+{
+  "samples": 2000,
+  "Emax_y": 0,
+  "MAE_y": 0,
+  "MSE_y": 0,
+  "Emax_e": 0,
+  "MSE_e": 0,
+  "Ewk_max": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "Ew_max": 0,
+  "model_composer_simulated": true,
+  "exact_match": true,
+  "matlab_release": "2021b",
+  "model_composer": "2022.2",
+  "dataset_scope": "regenerated_from_course_method",
+  "MSE_start": 0.03553000796586275,
+  "MSE_ss": 0.00012577945366501808,
+  "Ge_dB": 24.5098560086122,
+  "synthesis_done": true,
+  "timing_analysis_done": true,
+  "timing_validated": true,
+  "netlist_validated": true
+}

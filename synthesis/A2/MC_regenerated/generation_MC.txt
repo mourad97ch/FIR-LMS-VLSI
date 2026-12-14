@@ -1,0 +1,32 @@
+Vitis Model Composer: <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/kgj1621942240422.html">Block Reference</a> <a href="https://www.xilinx.com/cgi-bin/docs/rdoc?v=latest;d=ug1483-model-composer-sys-gen-user-guide.pdf">User Guide</a> <a href="C:/Xilinx/Model_Composer/2022.2/doc/help/xmc/html/examples/examples.html">Examples and Tutorials</a>
+<a href="matlab:xmcUserConnect(gcbh)">Provide feedback</a> for Vitis Model Composer.
+AI Engine development is not supported on Windows.
+[Warning: P-file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.p is older than MATLAB file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.m.
+C:\Xilinx\Model_Composer\2022.2\simulink\hdl\constantaction.p may be obsolete and may need to be regenerated.
+Type "help pcode" for information about generating P-files.] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/doAction')" style="font-weight:bold">XmcUpdateGUI/doAction</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/execute')" style="font-weight:bold">XmcUpdateGUI/execute</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('XmcUpdateGUI/updateGUI')" style="font-weight:bold">XmcUpdateGUI/updateGUI</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('generer_A2_MC', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\synthesis\A2\generer_A2_MC.m', 21)" style="font-weight:bold">generer_A2_MC</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\synthesis\A2\generer_A2_MC.m',21,0)">line 21</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('lancer_generation_A2_MC', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_generation_A2_MC.m', 5)" style="font-weight:bold">lancer_generation_A2_MC</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_generation_A2_MC.m',5,0)">line 5</a>)] 
+[Warning: The "Simulink system period" setting on this System Generator token is *smaller* than required for the rates used in the design.
+
+The current setting is:  1/4e+07
+A more efficient setting would be:  1/2e+07] 
+[> In sldiagviewer.reportWarning
+In xlPushErrorToDiagViewer
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('generer_A2_MC', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\synthesis\A2\generer_A2_MC.m', 21)" style="font-weight:bold">generer_A2_MC</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\synthesis\A2\generer_A2_MC.m',21,0)">line 21</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('lancer_generation_A2_MC', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_generation_A2_MC.m', 5)" style="font-weight:bold">lancer_generation_A2_MC</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_generation_A2_MC.m',5,0)">line 5</a>)] 
+[Warning: P-file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\TimingAnalyzer.p is older
+than MATLAB file C:\Xilinx\Model_Composer\2022.2\simulink\hdl\TimingAnalyzer.m.
+C:\Xilinx\Model_Composer\2022.2\simulink\hdl\TimingAnalyzer.p may be obsolete and may
+need to be regenerated.
+Type "help pcode" for information about generating P-files.] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('xlAnalyzeTiming')" style="font-weight:bold">xlAnalyzeTiming</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('xmcGenerateHDLCode')" style="font-weight:bold">xmcGenerateHDLCode</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('vmcGenerateCode/generateHDLCode')" style="font-weight:bold">vmcGenerateCode/generateHDLCode</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('vmcGenerateCode/generateCode')" style="font-weight:bold">vmcGenerateCode/generateCode</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('vmcGenerate')" style="font-weight:bold">vmcGenerate</a>
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('generer_A2_MC', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\synthesis\A2\generer_A2_MC.m', 22)" style="font-weight:bold">generer_A2_MC</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\synthesis\A2\generer_A2_MC.m',22,0)">line 22</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('lancer_generation_A2_MC', 'C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_generation_A2_MC.m', 5)" style="font-weight:bold">lancer_generation_A2_MC</a> (<a href="matlab: opentoline('C:\Users\achra\Documents\Session\Session 8 Automne 2026\Conception en VLSI\GEI1064_Project\matlab\A2\lancer_generation_A2_MC.m',5,0)">line 5</a>)] 
+A2_MC_GENERATION_COMPLETE

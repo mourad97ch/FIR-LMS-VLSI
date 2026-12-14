@@ -21,6 +21,9 @@ netlist*/
 /report/verification/
 __pycache__/
 ~$*
+*.slx.autosave
+/synthesis/A2/MC_regenerated/A2_MC_funcsim.v
+!/synthesis/A2/MC_regenerated/A2_MC_netlist_check.log
 
 # A1: keep sources and selected evidence, not generated simulator workspaces.
 xsim.dir/

@@ -1,0 +1,18 @@
+A2 RLA D1=5 D2=3 - VALIDATION NATIVE MODEL COMPOSER
+MATLAB R2021b Update 8 / Model Composer 2022.2 / Vivado 2022.2.2
+2000 couples communs de Haroun, jeu regenere graine 1064.
+MATLAB/MC : Emax_y=MAE_y=MSE_y=Emax_e=MSE_e=Ew_max=0.
+Reference entiere independante : 2000 y/e et cinq poids exacts.
+Netlist native MC : 2000 y/e et cinq poids, zero ecart.
+853 LUT, 1216 FF, 16 DSP, 0 BRAM.
+Tclk=25 ns, Ts=50 ns ; contrat E/S demi-cycle 12.5 ns, delais externes nuls.
+WNS=+2.030 ns, TNS=0 ; WHS=+0.184 ns, THS=0.
+Chemin global gw_x[15] -> gw_out_e[14], 10.435 ns.
+MSE debut=0.035530007965862753, MSE fin=0.00012577945366501808 ; Ge=24.5098560086122 dB.
+Synthese et STA natifs termines ; aucun resultat apres routage ni sur carte.
+Anciens resultats VHDL direct preserves et distincts du modele MC.
+Revue humaine et equivalence A2-A3 a realiser par equipe.
+Reproduction : Valider_A2_Model_Composer.bat, Generer_A2_Model_Composer.bat ;
+Vivado -mode batch -source synthesis/A2/valider_timing_A2_MC.tcl -tclargs CHECKPOINT_NATIF ;
+python synthesis/A2/preparer_validation_MC.py puis synthesis/A2/run_MC_netlist.ps1 ;
+python synthesis/A2/finaliser_MC_results.py.

@@ -1,0 +1,4 @@
+C:\Users\achra\AppData\Local\Temp\GEI1064_A2_MC\netlist\ip_catalog\a2_rla_dut.cache\ip\2022.2.2\9\1\9198b7e8f47c1c27\DUT_A1_bd_DUT_A1_1_0.dcp
+C:\Users\achra\AppData\Local\Temp\GEI1064_A2_MC\netlist\ip_catalog\a2_rla_dut.gen\sources_1\bd\DUT_A1_bd\ip\DUT_A1_bd_DUT_A1_1_0\DUT_A1_bd_DUT_A1_1_0.dcp
+C:\Users\achra\AppData\Local\Temp\GEI1064_A2_MC\netlist\ip_catalog\a2_rla_dut.runs\DUT_A1_bd_DUT_A1_1_0_synth_1\DUT_A1_bd_DUT_A1_1_0.dcp
+C:\Users\achra\AppData\Local\Temp\GEI1064_A2_MC\netlist\ip_catalog\a2_rla_dut.runs\synth_1\DUT_A1_bd_wrapper.dcp

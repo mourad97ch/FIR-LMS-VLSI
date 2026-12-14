@@ -19,6 +19,18 @@ Les chemins ci-dessous sont ceux du dépôt de travail, distincts du ZIP canoniq
 | Figures | `figures/A0/` |
 | Rapport individuel A0 | `report/Rapport_A0_FIR_Mourad.docx` |
 
+## A2 natif Model Composer
+
+| Preuve | Fichier |
+|---|---|
+| Modele A2 | `model_composer/A2_RLA/A2_RLA_D1_5_D2_3.slx` |
+| Comparaison y/e et poids sur 2000 points | `synthesis/A2/MC_regenerated/A2_signals.csv`, `A2_weights.csv` |
+| Metriques de simulation | `synthesis/A2/MC_regenerated/metrics.json` |
+| Netlist native, 2000 comparaisons sans ecart | `synthesis/A2/MC_regenerated/A2_MC_netlist_results.csv`, `A2_MC_netlist_check.log` |
+| Synthese, timing et empreintes | `synthesis/A2/MC_regenerated/hardware_metrics.json` |
+| Graphique MATLAB et schema | `synthesis/A2/MC_regenerated/A2_comparaison_MC.png`, `A2_datapath.png` |
+| Ressources et STA bruts | `synthesis/A2/MC_regenerated/A2_MC_utilization.rpt`, `A2_MC_timing_summary.rpt` |
+
 Les empreintes des éléments validés figurent dans le JSON de validation.
 Certaines désignent des binaires présents localement dans le dossier de preuves,
 exclus du dépôt public. Une vérification croisée humaine reste à effectuer

@@ -1,5 +1,26 @@
 # FIR-LMS-VLSI — GEI1064 — architecture A0
 
+## A2 : validation native Model Composer terminee
+
+Le modele `model_composer/A2_RLA/A2_RLA_D1_5_D2_3.slx` a ete construit
+et simule sous MATLAB R2021b / Model Composer 2022.2 sur les 2000 couples
+du jeu commun regenere de Haroun. Sorties y, erreurs e et cinq poids :
+aucun ecart avec MATLAB ni avec la reference entiere independante.
+La netlist issue de la synthese native reproduit aussi les 2000 points.
+
+Mesures natives post-synthese : 853 LUT, 1216 FF, 16 DSP, 0 BRAM.
+A 25 ns, WNS +2,030 ns, WHS +0,184 ns : setup et hold satisfaits
+avec le contrat commun entre fronts descendant et montant (12,5 ns).
+Le chemin critique dure 10,435 ns, de gw_x[15] a gw_out_e[14].
+Il ne s'agit pas d'un resultat apres routage ou d'une mesure sur carte.
+Les anciens rapports VHDL direct d'Aziz restent distincts ; ils ne sont
+pas remplaces par ces mesures natives Model Composer.
+
+Preuves, graphiques, CSV et metriques : `synthesis/A2/MC_regenerated/`.
+Simulation reproductible : `matlab/A2/Valider_A2_Model_Composer.bat`.
+Generation native : `matlab/A2/Generer_A2_Model_Composer.bat`.
+Voir `report/A2/Architecture_A2.md` pour la derivation et les limites.
+
 ## A1 de Haroun : simulation, synthese et timing Model Composer mesures
 
 Le modele natif `model_composer/A1_LMS/A1_LMS.slx` a ete genere et simule

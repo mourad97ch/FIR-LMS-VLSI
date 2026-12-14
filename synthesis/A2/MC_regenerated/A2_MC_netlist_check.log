@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# xsim v2022.2.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3783773 on Tue Feb 21 23:41:56 MST 2023
+# Start of session at: Mon Dec 14 15:02:31 2026
+# Process ID: 21620
+# Current directory: C:/Users/achra/AppData/Local/Temp/GEI1064_A2_MC_netlist
+# Command line: xsim.exe -log A2_MC_netlist_check.log -mode tcl -source {xsim.dir/a2_mc_netlist_check/xsim_script.tcl}
+# Log file: C:/Users/achra/AppData/Local/Temp/GEI1064_A2_MC_netlist/A2_MC_netlist_check.log
+# Journal file: C:/Users/achra/AppData/Local/Temp/GEI1064_A2_MC_netlist\xsim.jou
+# Running On: Mourad, OS: Windows, CPU Frequency: 2918 MHz, CPU Physical cores: 10, Host memory: 16786 MB
+#-----------------------------------------------------------
+source xsim.dir/a2_mc_netlist_check/xsim_script.tcl
+# xsim {a2_mc_netlist_check} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+A2_MC_NETLIST_CHECK samples=2000 errors=0
+A2_MC_NETLIST_PASS_REFERENCE
+$finish called at time : 100180 ns : File "C:/Users/achra/AppData/Local/Temp/GEI1064_A2_MC_netlist/A2_MC_netlist_tb.sv" Line 36
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:14 . Memory (MB): peak = 258.387 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 27436 KB (Peak: 27436 KB), Simulation CPU Usage: 13109 ms
+INFO: [Common 17-206] Exiting xsim at Mon Dec 14 15:02:47 2026...
