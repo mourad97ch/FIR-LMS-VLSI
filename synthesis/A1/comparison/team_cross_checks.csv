@@ -1,0 +1,4 @@
+scope,reviewer,status,evidence,remaining_action
+A1 human independent review,,UNRESOLVED,native MC/netlist/timing reports supplied,another member performs and signs review
+HA candidate collective selection,,UNRESOLVED,candidate discussion recorded in report appendix,team evaluates and records actual decision
+HA personal research attestation,,UNRESOLVED,,author documents actual sources and personal conclusions

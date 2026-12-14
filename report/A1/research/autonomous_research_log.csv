@@ -1,0 +1,4 @@
+date,source_id,query,url,scope,author_attestation
+2026-12-14,HA-S1,LMS critical path; minimal adaptation delay; Vivado timing requirement,https://doi.org/10.1109/TCSI.2013.2284173,public abstract/documentation and bibliographic verification,pending author review
+2026-12-14,HA-S2,LMS critical path; minimal adaptation delay; Vivado timing requirement,https://www.sciencedirect.com/science/article/pii/S0167926098000133,public abstract/documentation and bibliographic verification,pending author review
+2026-12-14,HA-S3,LMS critical path; minimal adaptation delay; Vivado timing requirement,https://docs.amd.com/r/2022.2-English/ug906-vivado-design-analysis/Reading-a-Timing-Path-Report,public abstract/documentation and bibliographic verification,pending author review

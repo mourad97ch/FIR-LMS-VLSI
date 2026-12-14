@@ -1,0 +1,3 @@
+architecture,lut,ff,dsp,bram,latency_cycles,estimated_fmax_mhz,latency_definition
+A0_FIR,135,70,5,0,0,68.73797085510036,additional arithmetic registers
+A1_LMS,395,150,16,0,0,24.748799683215363,y/e/new weights combinational; state delay one sample = two base cycles

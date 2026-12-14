@@ -1,0 +1,5 @@
+operator,delay_ns,method,source,limitation
+TM_DSP_arc,2.392,first FIR DSP A-to-P intrinsic arc,A1_MC_critical_paths.rpt,one mapped primitive; wide correction uses multiple primitives
+TA_logic_equivalent,0.47,sum intrinsic logic arcs under fused FIR somme4 divided by four logical additions,A1_MC_critical_paths.rpt,equivalent average; excludes route; not standalone adder measurement
+3TM_plus_6TA,9.996,algorithmic loop model using above representatives,A1_MC_critical_paths.rpt,ignores conversions and mapped width/routing effects
+actual_weight_loop,19.777,weight register to weight register data delay,A1_MC_weight_loops.rpt,post-synthesis routing estimate

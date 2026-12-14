@@ -8,4 +8,8 @@ S4.6,Ressources FPGA,MODEL_COMPOSER_SYNTHESIZED,synthesis/A1/MC_regenerated/hard
 S4.7,Timing et cross-probing,MC_TIMING_MEASURED_SETUP_FAIL_HOLD_PASS,synthesis/A1/MC_regenerated/hardware_metrics.json;synthesis/A1/MC_regenerated/A1_MC_cross_probing.txt,Aucun pour la mesure A1 ; fermeture temporelle a traiter dans A2/A3
 S4.8,Boucle et motivation A2,MC_WEIGHT_LOOP_ANALYSED,synthesis/A1/MC_regenerated/hardware_metrics.json;synthesis/A1/MC_regenerated/A1_MC_cross_probing.txt,Aucun pour la mesure A1 ; fermeture temporelle a traiter dans A2/A3
 TEAM,Verification croisee de Mourad,HUMAN_PENDING,NON_REALISE,Verification humaine reelle et enregistrement de sa methode
+S4.9,Comparaison A0 A1 et Fmax,MEASURED_WITH_LIMITATIONS,synthesis/A1/comparison/timing_comparison.csv;synthesis/A1/comparison/resource_comparison.csv,A0 donnees historiques; meme cible et contrat temporel
+S4.8_NUMERIC,TM TA equivalents et graphe annote,ESTIMATED_FROM_RAW_TIMING,synthesis/A1/comparison/operator_estimates.csv;report/A1/Rapport_A1_JeuCommun.pdf,TA equivalent moyen hors routage; pas une mesure isolee
+DIRECTED,Tests diriges natifs signes et bornes,MODEL_COMPOSER_EXACT_MATCH,synthesis/A1/MC_regenerated/directed_MC_tests.csv,6000 vecteurs et sept sorties exactes
+PACKAGING,Noms canoniques A1,COMPLETE,output/A1_Haroun_JeuCommun.zip,Contribution A1 a integrer au ZIP collectif A0 A3
 DATA,Deux vecteurs communs de 2000 points,REGENERATED_COMPLETE,data/inputs/common_regenerated/common_inputs.mat;data/inputs/common_regenerated/provenance.json,Reprendre ensemble x et d dans A0 A2 A3

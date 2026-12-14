@@ -1,0 +1,3 @@
+architecture,sample_period_ns,clock_period_ns,sample_initiation_interval_cycles,output_latency_samples,setup_pass,functional_comparison,comparability
+A0_FIR,50,25,2,0,True,historical Model Composer data; MATLAB rerun on common input,fixed coefficients; no adaptive convergence comparison
+A1_LMS,50,25,2,0,False,native MC and netlist exact on 2000 common samples,same FPGA/interface contract; clock estimate is not measured throughput

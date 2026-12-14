@@ -50,6 +50,7 @@ subplot(2,2,4);plot(0:cfg.Ns-1,w);grid on;xlabel('Echantillon');ylabel('Poids ap
 legend('w0','w1','w2','w3','w4');
 sgtitle('A1 - Model Composer 2022.2 - Jeu commun regenere');
 exportgraphics(f,fullfile(folder,'A1_MC_validation.png'),'Resolution',160);close(f);
+if strcmp(scope,'regenerated'),A1_export_MC_figures;end
 fprintf('A1_MC_MATCH: scope=%s, %d points. Consulter hardware_metrics.json pour synthese/timing.\n',scope,cfg.Ns);
 end
 function v=values(ts,time)

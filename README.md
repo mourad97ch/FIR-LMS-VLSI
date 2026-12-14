@@ -192,3 +192,14 @@ depot public ; ils peuvent etre regeneres avec les outils sous licence.
 Le dossier local `A0_validation_finale` suit les chemins canoniques du ZIP.
 Le depot conserve la structure de travail ci-dessus ; `EVIDENCE_INDEX.md`
 relie les resultats A0 aux fichiers disponibles.
+
+Audit A1 du 14 decembre 2026 : `tests_A1_MC` compare le vrai modele natif
+a la reference sur 6000 vecteurs diriges (entree nulle, impulsions signees,
+bornes et demi-LSB), avec zero ecart sur les sept sorties.
+`A1_export_MC_figures` superpose les quatre familles MATLAB/MC.
+`synthesis/A1/comparison/` contient les comparaisons A0/A1, la methode
+Fmax demi-periode et les estimations TM/TA tracees aux rapports bruts.
+Le rapport A1 contient le graphe annote et les limites des estimations.
+Le ZIP local A1 dispose des noms canoniques pour integration collective.
+La revue humaine, les attestations personnelles et la decision collective
+restent a enregistrer par les personnes concernees ; voir `team_cross_checks.csv`.
