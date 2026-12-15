@@ -1,0 +1,3 @@
+architecture,LUT,FF,DSP,BRAM,WNS_ns,WHS_ns,latency_samples,latency_base_cycles,Fmax_estimated_MHz,stage
+A2,853,1216,16,0,2.03,0.184,0,0,47.75549188156638,post-synthesis estimated routing
+A3,860,1456,16,0,9.609,0.184,1,2,69.51202558042542,post-synthesis estimated routing

@@ -1,0 +1,17 @@
+{
+  "architecture": "A3_RLA_Retimed",
+  "base_A2_commit": "fb5e19641e95cb82cca564c8e2bfd17a2b565646",
+  "samples": 2000,
+  "raw_observations": 2001,
+  "latency_samples": 1,
+  "latency_base_cycles": 2,
+  "MATLAB_A2_vs_MC_A3_PASS": true,
+  "MC_A2_vs_MC_A3_PASS": true,
+  "native_netlist_PASS": true,
+  "setup_PASS": true,
+  "hold_PASS": true,
+  "model_sha256": "800924de49207ef93d7b780ec3ae66aba5208d22c5462d1c212adf5bf7b859a0",
+  "publication_requested": false,
+  "human_cross_review_performed": false,
+  "physical_validation_performed": false
+}

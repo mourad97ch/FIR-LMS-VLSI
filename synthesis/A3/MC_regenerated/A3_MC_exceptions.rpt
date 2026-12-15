@@ -1,0 +1,15 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Mon Dec 14 15:28:16 2026
+| Host         : Mourad running 64-bit major release  (build 9200)
+| Command      : report_exceptions -file {C:/Users/achra/Documents/Session/Session 8 Automne 2026/Conception en VLSI/GEI1064_Project/synthesis/A3/MC_regenerated/A3_MC_exceptions.rpt}
+| Design       : DUT_A1_bd_DUT_A1_1_0
+| Device       : 7k160t-fbg676
+| Speed File   : -3  PRODUCTION 1.12 2017-02-17
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Exceptions Report
+
+No valid timing exceptions found.
+

@@ -1,0 +1,24 @@
+source,destination,w_A2_boundary_aligned,r_source,r_destination,w_A3,note
+P0,S1,0,0,1,1,"produit Fix32,28"
+P1,S1,0,0,1,1,"produit Fix32,28"
+P2,S2,0,0,1,1,"produit Fix32,28"
+P3,S3,0,0,1,1,"produit Fix32,28"
+P4,S4,0,0,1,1,"produit Fix32,28"
+S1,S2,0,1,1,0,somme pleine precision
+S2,S3,0,1,1,0,somme pleine precision
+S3,S4,0,1,1,0,somme pleine precision
+S4,Qy,0,1,1,0,quantification inchangee
+Qy,Sub,0,1,1,0,quantification inchangee
+d,Sub,0,0,1,1,"reference Fix16,14"
+Sub,Qe,0,1,1,0,quantification inchangee
+Qe,mu_gradient,1,1,0,0,ancien D1_erreur_age1
+S4,out_y,1,1,0,0,retard de frontiere choisi pour alignement
+Qe,out_e,1,1,0,0,retard de frontiere choisi pour alignement
+weights_new,out_w,1,0,0,1,retard observation poids seulement
+x,x_age1,1,0,0,1,D1_x conserve
+mu_gradient,g_age4,3,0,0,3,historiques gradients conserves
+g_age4,g_age5,1,0,0,1,conserve
+g_age5,g_age6,1,0,0,1,conserve
+gradient_sums,weights_new,1,0,0,1,D1_somme conserve
+weights_new,weights_old,3,0,0,3,D2 conserve
+weights_old,P0,0,0,0,0,feedback sans changement

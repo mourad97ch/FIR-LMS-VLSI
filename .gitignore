@@ -31,3 +31,7 @@ xsim.dir/
 /synthesis/A1/vivado_direct/A1_VHDL_funcsim.v
 !/synthesis/A1/rtl/a1_rtl_check.log
 !/synthesis/A1/rtl/a1_netlist_check.log
+
+# A3: artefacts locaux regenerables, non publies.
+/synthesis/A3/MC_regenerated/A3_MC_funcsim.v
+!/synthesis/A3/MC_regenerated/A3_MC_netlist_check.log

@@ -1,0 +1,33 @@
+{
+  "samples": 2000,
+  "raw_samples": 2001,
+  "latency_samples": 1,
+  "latency_base_cycles": 2,
+  "Emax_y": 0,
+  "MAE_y": 0,
+  "MSE_y": 0,
+  "Emax_e": 0,
+  "MSE_e": 0,
+  "Ewk_max": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "Ew_max": 0,
+  "Emax_y_A2_A3": 0,
+  "MSE_y_A2_A3": 0,
+  "Emax_e_A2_A3": 0,
+  "Ew_max_A2_A3": 0,
+  "A2_resimulated": true,
+  "model_composer_simulated": true,
+  "exact_match": true,
+  "MSE_start": 0.03553000796586275,
+  "MSE_ss": 0.00012577945366501808,
+  "Ge_dB": 24.5098560086122,
+  "synthesis_done": true,
+  "timing_analysis_done": true,
+  "timing_validated": true,
+  "netlist_validated": true
+}
