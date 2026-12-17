@@ -1,0 +1,2 @@
+implementation_id,wns_ns,whs_ns,critical_path_ns,min_period_projected_ns,fmax_projected_mhz,probe_period_ns,stage
+HLS_BASE,9.570,0.145,3.103,6.8453216552734375,146.08517325546404,6.847,post-synthesis estimated routing

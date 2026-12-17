@@ -1,0 +1,130 @@
+rubric_id,report_location,evidence_path,note
+S1.1,"Section 1, page numérotée 2",01_CSV/A0_A3_comparison.csv;README.md,Consulter la section et les preuves associées.
+S1.2,"Section 1, page numérotée 2",01_CSV/A0_A3_comparison.csv;README.md,Consulter la section et les preuves associées.
+S1.3,"Section 1, page numérotée 2",01_CSV/A0_A3_comparison.csv;README.md,Consulter la section et les preuves associées.
+S1.4,"Section 1, page numérotée 2",01_CSV/A0_A3_comparison.csv;README.md,Consulter la section et les preuves associées.
+S1.5,"Section 1, page numérotée 2",01_CSV/A0_A3_comparison.csv;README.md,Consulter la section et les preuves associées.
+S2.1,"Section 2, page numérotée 3",02_MATLAB_VALIDATION/compute_project_metrics.m;01_CSV/A0_A3_metrics_recomputed.csv,Consulter la section et les preuves associées.
+S2.2,"Section 2, page numérotée 3",02_MATLAB_VALIDATION/compute_project_metrics.m;01_CSV/A0_A3_metrics_recomputed.csv,Consulter la section et les preuves associées.
+S2.3,"Section 2, page numérotée 3",02_MATLAB_VALIDATION/compute_project_metrics.m;01_CSV/A0_A3_metrics_recomputed.csv,Consulter la section et les preuves associées.
+S2.4,"Section 2, page numérotée 3",02_MATLAB_VALIDATION/compute_project_metrics.m;01_CSV/A0_A3_metrics_recomputed.csv,Consulter la section et les preuves associées.
+S2.5,"Section 2, page numérotée 3",02_MATLAB_VALIDATION/compute_project_metrics.m;01_CSV/A0_A3_metrics_recomputed.csv,Consulter la section et les preuves associées.
+S2.6,"Section 2, page numérotée 3",02_MATLAB_VALIDATION/compute_project_metrics.m;01_CSV/A0_A3_metrics_recomputed.csv,Consulter la section et les preuves associées.
+S3.1,"Section 3, page numérotée 4",00_MODELS/A0_FIR.slx;01_CSV/A0_FIR_signals.csv;03_TIMING_RESOURCES/A0_timing_summary.rpt,Consulter la section et les preuves associées.
+S3.2,"Section 3, page numérotée 4",00_MODELS/A0_FIR.slx;01_CSV/A0_FIR_signals.csv;03_TIMING_RESOURCES/A0_timing_summary.rpt,Consulter la section et les preuves associées.
+S3.3,"Section 3, page numérotée 4",00_MODELS/A0_FIR.slx;01_CSV/A0_FIR_signals.csv;03_TIMING_RESOURCES/A0_timing_summary.rpt,Consulter la section et les preuves associées.
+S3.4,"Section 3, page numérotée 4",00_MODELS/A0_FIR.slx;01_CSV/A0_FIR_signals.csv;03_TIMING_RESOURCES/A0_timing_summary.rpt,Consulter la section et les preuves associées.
+S3.5,"Section 3, page numérotée 4",00_MODELS/A0_FIR.slx;01_CSV/A0_FIR_signals.csv;03_TIMING_RESOURCES/A0_timing_summary.rpt,Consulter la section et les preuves associées.
+S3.6,"Section 3, page numérotée 4",00_MODELS/A0_FIR.slx;01_CSV/A0_FIR_signals.csv;03_TIMING_RESOURCES/A0_timing_summary.rpt,Consulter la section et les preuves associées.
+S3.7,"Section 3, page numérotée 4",00_MODELS/A0_FIR.slx;01_CSV/A0_FIR_signals.csv;03_TIMING_RESOURCES/A0_timing_summary.rpt,Consulter la section et les preuves associées.
+S4.1,"Section 4, page numérotée 5",00_MODELS/A1_LMS.slx;01_CSV/A1_LMS_signals.csv;03_TIMING_RESOURCES/A1_timing_summary.rpt,Consulter la section et les preuves associées.
+S4.2,"Section 4, page numérotée 5",00_MODELS/A1_LMS.slx;01_CSV/A1_LMS_signals.csv;03_TIMING_RESOURCES/A1_timing_summary.rpt,Consulter la section et les preuves associées.
+S4.3,"Section 4, page numérotée 5",00_MODELS/A1_LMS.slx;01_CSV/A1_LMS_signals.csv;03_TIMING_RESOURCES/A1_timing_summary.rpt,Consulter la section et les preuves associées.
+S4.4,"Section 4, page numérotée 5",00_MODELS/A1_LMS.slx;01_CSV/A1_LMS_signals.csv;03_TIMING_RESOURCES/A1_timing_summary.rpt,Consulter la section et les preuves associées.
+S4.5,"Section 4, page numérotée 5",00_MODELS/A1_LMS.slx;01_CSV/A1_LMS_signals.csv;03_TIMING_RESOURCES/A1_timing_summary.rpt,Consulter la section et les preuves associées.
+S4.6,"Section 4, page numérotée 5",00_MODELS/A1_LMS.slx;01_CSV/A1_LMS_signals.csv;03_TIMING_RESOURCES/A1_timing_summary.rpt,Consulter la section et les preuves associées.
+S4.7,"Section 4, page numérotée 5",00_MODELS/A1_LMS.slx;01_CSV/A1_LMS_signals.csv;03_TIMING_RESOURCES/A1_timing_summary.rpt,Consulter la section et les preuves associées.
+S4.8,"Section 4, page numérotée 5",00_MODELS/A1_LMS.slx;01_CSV/A1_LMS_signals.csv;03_TIMING_RESOURCES/A1_timing_summary.rpt,Consulter la section et les preuves associées.
+S5.1,"Section 5, page numérotée 6",REPORT_ONLY,Dépendance A1 et modification RLA décrites
+S5.2,"Section 5, page numérotée 6",REPORT_ONLY,Dérivation de la récurrence RLA.
+S5.3,"Section 5, page numérotée 6",00_MODELS/A2_RLA_D1_5_D2_3.slx,"D1=5, D2=3 et états retardés"
+S5.4,"Section 5, page numérotée 6",REPORT_ONLY,Graphe A2 et comparaison avec A1.
+S5.5,"Section 5, page numérotée 6",REPORT_ONLY,Borne symbolique ; exemple normalisé distingué des mesures
+S5.6,"Section 5, page numérotée 6",02_MATLAB_VALIDATION/A2_RLA_reference.m,Référence exacte copiée du commit validé
+S5.7,"Section 5, page numérotée 6",00_MODELS/A2_RLA_D1_5_D2_3.slx,Modèle natif et correspondance des états
+S5.8,"Section 5, page numérotée 6",01_CSV/A2_RLA_D1_5_D2_3_signals.csv,2 000 sorties et erreurs identiques.
+S5.9,"Section 5, page numérotée 6",01_CSV/A2_RLA_D1_5_D2_3_weights.csv,Poids exacts ; MSE/Ge recalculés à partir du CSV signaux
+S5.10,"Section 5, page numérotée 6",03_TIMING_RESOURCES/A2_timing_summary.rpt,Chemin réel et rapports supplémentaires indexés
+S5.11,"Section 5, page numérotée 6",03_TIMING_RESOURCES/A2_utilization.rpt,"853 LUT, 1216 FF, 16 DSP ; latence sortie supplémentaire nulle"
+S5.12,"Section 5, page numérotée 6",01_CSV/architecture_summary.csv,Compromis A1 et A2.
+S6.1,"Section 6, page numérotée 9",03_TIMING_RESOURCES/A2_timing_summary.rpt,Diagnostic A2 avant coupure
+S6.2,"Section 6, page numérotée 9",REPORT_ONLY,Cut-set après les produits et registre de référence
+S6.3,"Section 6, page numérotée 9",01_CSV/A3_retiming_edges.csv,Convention et fonction r
+S6.4,"Section 6, page numérotée 9",01_CSV/A3_retiming_edges.csv,Arêtes non négatives vérifiées ; précision conservée
+S6.5,"Section 6, page numérotée 9",00_MODELS/A3_RLA_Retimed.slx,Modèle de la version publiée
+S6.6,"Section 6, page numérotée 9",01_CSV/A3_RLA_Retimed_signals.csv,Données alignées et brutes conservées
+S6.7,"Section 6, page numérotée 9",01_CSV/A3_RLA_Retimed_signals.csv,MATLAB A2 vs A3 : écarts nuls
+S6.8,"Section 6, page numérotée 9",01_CSV/A3_RLA_Retimed_weights.csv,A2 vs A3 y/e/poids exacts après une période
+S6.9,"Section 6, page numérotée 9",03_TIMING_RESOURCES/A3_timing_summary.rpt,Distinguer chemin min-slack et limite interne
+S6.10,"Section 6, page numérotée 9",03_TIMING_RESOURCES/A3_utilization.rpt,Coût en FF et latence explicité
+S6.11,"Section 6, page numérotée 9",01_CSV/architecture_gains.csv,Gains RLA/RET/TOTAL ; bases différentes
+S6.12,"Section 6, page numérotée 9",REPORT_ONLY,Compromis du retiming et limites.
+S7.1,"Section 7, page numérotée 12",01_CSV/A0_A3_comparison.csv,Quatre architectures natives
+S7.2,"Section 7, page numérotée 12",01_CSV/architecture_variations.csv,Variations absolues/relatives ; N/A explicites
+S7.3,"Section 7, page numérotée 12",01_CSV/architecture_variations.csv,A0->A1 : fonction adaptative ajoutée
+S7.4,"Section 7, page numérotée 12",01_CSV/architecture_gains.csv,A1->A2 : relaxation
+S7.5,"Section 7, page numérotée 12",01_CSV/architecture_gains.csv,A2->A3 : retiming équivalent aligné
+S7.6,"Section 7, page numérotée 12",01_CSV/architecture_gains.csv,Composition multiplicative des gains
+S7.7,"Section 7, page numérotée 12",01_CSV/critical_path_migration.csv,"End-points complets, niveaux et budgets"
+S7.8,"Section 7, page numérotée 12",01_CSV/resource_normalized.csv,Ressources séparées et latence
+S7.9,"Section 7, page numérotée 12",01_CSV/A0_A3_comparison.csv,Mêmes fenêtres de convergence
+S7.10,"Section 7, page numérotée 12",REPORT_ONLY,Bilan de la comparaison A0 à A3.
+S8.1,"Section 8, page numérotée 16",01_CSV/cross_flow_comparison.csv;01_CSV/cross_flow_validation.csv;01_CSV/cross_flow_recomputed.csv;04_CROSS_FLOW/SOURCE_MAP.md,Essais sur 2 000 points et comparaison post-synthèse.
+S8.2,"Section 8, page numérotée 16",01_CSV/cross_flow_comparison.csv;01_CSV/cross_flow_validation.csv;01_CSV/cross_flow_recomputed.csv;04_CROSS_FLOW/SOURCE_MAP.md,Essais sur 2 000 points et comparaison post-synthèse.
+S8.3,"Section 8, page numérotée 16",01_CSV/cross_flow_comparison.csv;01_CSV/cross_flow_validation.csv;01_CSV/cross_flow_recomputed.csv;04_CROSS_FLOW/SOURCE_MAP.md,Essais sur 2 000 points et comparaison post-synthèse.
+S8.4,"Section 8, page numérotée 16",01_CSV/cross_flow_comparison.csv;01_CSV/cross_flow_validation.csv;01_CSV/cross_flow_recomputed.csv;04_CROSS_FLOW/SOURCE_MAP.md,Essais sur 2 000 points et comparaison post-synthèse.
+S8.5,"Section 8, page numérotée 16",01_CSV/cross_flow_comparison.csv;01_CSV/cross_flow_validation.csv;01_CSV/cross_flow_recomputed.csv;04_CROSS_FLOW/SOURCE_MAP.md,Essais sur 2 000 points et comparaison post-synthèse.
+S8.6,"Section 8, page numérotée 16",01_CSV/cross_flow_comparison.csv;01_CSV/cross_flow_validation.csv;01_CSV/cross_flow_recomputed.csv;04_CROSS_FLOW/SOURCE_MAP.md,Essais sur 2 000 points et comparaison post-synthèse.
+S8.7,"Section 8, page numérotée 16",01_CSV/cross_flow_comparison.csv;01_CSV/cross_flow_validation.csv;01_CSV/cross_flow_recomputed.csv;04_CROSS_FLOW/SOURCE_MAP.md,Essais sur 2 000 points et comparaison post-synthèse.
+S8.8,"Section 8, page numérotée 16",01_CSV/cross_flow_comparison.csv;01_CSV/cross_flow_validation.csv;01_CSV/cross_flow_recomputed.csv;04_CROSS_FLOW/SOURCE_MAP.md,Essais sur 2 000 points et comparaison post-synthèse.
+S8.9,"Section 8, page numérotée 16",01_CSV/cross_flow_comparison.csv;01_CSV/cross_flow_validation.csv;01_CSV/cross_flow_recomputed.csv;04_CROSS_FLOW/SOURCE_MAP.md,Essais sur 2 000 points et comparaison post-synthèse.
+S8.10,"Section 8, page numérotée 16",01_CSV/cross_flow_comparison.csv;01_CSV/cross_flow_validation.csv;01_CSV/cross_flow_recomputed.csv;04_CROSS_FLOW/SOURCE_MAP.md,Essais sur 2 000 points et comparaison post-synthèse.
+S9.1,"Section 9, page numérotée 22",01_CSV/chapter11_statistics.csv;01_CSV/chapter11_covariance.csv,"Formats, résultats de précision et synthèses."
+S9.2,"Section 9, page numérotée 22",01_CSV/chapter11_wordlength_decision.csv;01_CSV/chapter11_signal_ranges.csv;01_CSV/chapter11_signal_formats.csv,"Formats, résultats de précision et synthèses."
+S9.3,"Section 9, page numérotée 22",01_CSV/chapter11_precision.csv;01_CSV/chapter11_MC_validation.csv,"Formats, résultats de précision et synthèses."
+S9.4,"Section 9, page numérotée 22",01_CSV/chapter11_precision.csv;01_CSV/chapter11_overflow_by_node.csv;01_CSV/chapter11_overflow_stress.csv,"Formats, résultats de précision et synthèses."
+S9.5,"Section 9, page numérotée 22",01_CSV/chapter11_precision.csv,"Formats, résultats de précision et synthèses."
+S9.6,"Section 9, page numérotée 22",01_CSV/chapter11_precision.csv;01_CSV/Chapter11_P0_ROUND_SAT_signals.csv;01_CSV/Chapter11_P1_ROUND_SAT_signals.csv;01_CSV/Chapter11_P2_ROUND_SAT_signals.csv,"Formats, résultats de précision et synthèses."
+S9.7,"Section 9, page numérotée 22",01_CSV/chapter11_hardware.csv;01_CSV/chapter11_precision.csv;03_TIMING_RESOURCES/Chapter11_P0_timing_summary.rpt;03_TIMING_RESOURCES/Chapter11_P1_timing_summary.rpt;03_TIMING_RESOURCES/Chapter11_P2_timing_summary.rpt,"Formats, résultats de précision et synthèses."
+S9.8,"Section 9, page numérotée 22",01_CSV/chapter11_precision_decision.csv;01_CSV/chapter11_wordlength_decision.csv;01_CSV/chapter11_signal_formats.csv,"Formats, résultats de précision et synthèses."
+S10.1,"Section 10, page numérotée 28",01_CSV/final_decision.csv;01_CSV/chapter11_precision.csv;01_CSV/chapter11_hardware.csv;01_CSV/cross_flow_comparison.csv,Recommandation A3/P1 et scénarios d’utilisation.
+S10.2,"Section 10, page numérotée 28",01_CSV/final_decision.csv;01_CSV/chapter11_precision.csv;01_CSV/chapter11_hardware.csv;01_CSV/cross_flow_comparison.csv,Recommandation A3/P1 et scénarios d’utilisation.
+S10.3,"Section 10, page numérotée 28",01_CSV/final_decision.csv;01_CSV/chapter11_precision.csv;01_CSV/chapter11_hardware.csv;01_CSV/cross_flow_comparison.csv,Recommandation A3/P1 et scénarios d’utilisation.
+S10.4,"Section 10, page numérotée 28",01_CSV/final_decision.csv;01_CSV/chapter11_precision.csv;01_CSV/chapter11_hardware.csv;01_CSV/cross_flow_comparison.csv,Recommandation A3/P1 et scénarios d’utilisation.
+S10.5,"Section 10, page numérotée 28",01_CSV/final_decision.csv;01_CSV/chapter11_precision.csv;01_CSV/chapter11_hardware.csv;01_CSV/cross_flow_comparison.csv,Recommandation A3/P1 et scénarios d’utilisation.
+S10.6,"Section 10, page numérotée 28",01_CSV/final_decision.csv;01_CSV/chapter11_precision.csv;01_CSV/chapter11_hardware.csv;01_CSV/cross_flow_comparison.csv,Recommandation A3/P1 et scénarios d’utilisation.
+S10.7,"Section 10, page numérotée 28",01_CSV/final_decision.csv;01_CSV/chapter11_precision.csv;01_CSV/chapter11_hardware.csv;01_CSV/cross_flow_comparison.csv,Recommandation A3/P1 et scénarios d’utilisation.
+S11.1,"Section 11, page numérotée 29",05_TEAM_BCAPG/team_design_candidates.csv;05_TEAM_BCAPG/team_cross_checks.csv;05_TEAM_BCAPG/team_decisions.csv;05_TEAM_BCAPG/recalcul_controles.py,Comparaison des architectures et contrôles techniques.
+S11.2,"Section 11, page numérotée 29",05_TEAM_BCAPG/team_design_candidates.csv;05_TEAM_BCAPG/team_cross_checks.csv;05_TEAM_BCAPG/team_decisions.csv;05_TEAM_BCAPG/recalcul_controles.py,Comparaison des architectures et contrôles techniques.
+S11.3,"Section 11, page numérotée 29",05_TEAM_BCAPG/team_design_candidates.csv;05_TEAM_BCAPG/team_cross_checks.csv;05_TEAM_BCAPG/team_decisions.csv;05_TEAM_BCAPG/recalcul_controles.py,Comparaison des architectures et contrôles techniques.
+S11.4,"Section 11, page numérotée 29",05_TEAM_BCAPG/team_design_candidates.csv;05_TEAM_BCAPG/team_cross_checks.csv;05_TEAM_BCAPG/team_decisions.csv;05_TEAM_BCAPG/recalcul_controles.py,Comparaison des architectures et contrôles techniques.
+S11.5,"Section 11, page numérotée 29",05_TEAM_BCAPG/team_design_candidates.csv;05_TEAM_BCAPG/team_cross_checks.csv;05_TEAM_BCAPG/team_decisions.csv;05_TEAM_BCAPG/recalcul_controles.py,Comparaison des architectures et contrôles techniques.
+S11.6,"Section 11, page numérotée 29",05_TEAM_BCAPG/team_design_candidates.csv;05_TEAM_BCAPG/team_cross_checks.csv;05_TEAM_BCAPG/team_decisions.csv;05_TEAM_BCAPG/recalcul_controles.py,Comparaison des architectures et contrôles techniques.
+S11.7,"Section 11, page numérotée 29",05_TEAM_BCAPG/team_design_candidates.csv;05_TEAM_BCAPG/team_cross_checks.csv;05_TEAM_BCAPG/team_decisions.csv;05_TEAM_BCAPG/recalcul_controles.py,Comparaison des architectures et contrôles techniques.
+S11.8,"Section 11, page numérotée 29",05_TEAM_BCAPG/team_design_candidates.csv;05_TEAM_BCAPG/team_cross_checks.csv;05_TEAM_BCAPG/team_decisions.csv;05_TEAM_BCAPG/recalcul_controles.py,Comparaison des architectures et contrôles techniques.
+S12.1,"Section 12, page numérotée 30",README.md;EVIDENCE_INDEX.md;PUBLIC_GITHUB,Consulter la section et les preuves associées.
+S12.2,"Section 12, page numérotée 30",README.md;EVIDENCE_INDEX.md;PUBLIC_GITHUB,Consulter la section et les preuves associées.
+S12.3,"Section 12, page numérotée 30",README.md;EVIDENCE_INDEX.md;PUBLIC_GITHUB,Consulter la section et les preuves associées.
+S12.4,"Section 12, page numérotée 30",README.md;EVIDENCE_INDEX.md;PUBLIC_GITHUB,Consulter la section et les preuves associées.
+S12.5,"Section 12, page numérotée 30",README.md;EVIDENCE_INDEX.md;PUBLIC_GITHUB,Consulter la section et les preuves associées.
+S12.6,"Section 12, page numérotée 30",README.md;EVIDENCE_INDEX.md;PUBLIC_GITHUB,Consulter la section et les preuves associées.
+S12.7,"Section 12, page numérotée 30",README.md;EVIDENCE_INDEX.md;PUBLIC_GITHUB,Consulter la section et les preuves associées.
+S13.1,"Section 13, page numérotée 31",06_PROFESSIONAL_BCAPG/engineering_status.csv;06_PROFESSIONAL_BCAPG/engineering_limitations.csv;06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv,Limites mesurées et traitement des défauts.
+S13.2,"Section 13, page numérotée 31",06_PROFESSIONAL_BCAPG/engineering_status.csv;06_PROFESSIONAL_BCAPG/engineering_limitations.csv;06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv,Limites mesurées et traitement des défauts.
+S13.3,"Section 13, page numérotée 31",06_PROFESSIONAL_BCAPG/engineering_status.csv;06_PROFESSIONAL_BCAPG/engineering_limitations.csv;06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv,Limites mesurées et traitement des défauts.
+S13.4,"Section 13, page numérotée 31",06_PROFESSIONAL_BCAPG/engineering_status.csv;06_PROFESSIONAL_BCAPG/engineering_limitations.csv;06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv,Limites mesurées et traitement des défauts.
+S13.5,"Section 13, page numérotée 31",06_PROFESSIONAL_BCAPG/engineering_status.csv;06_PROFESSIONAL_BCAPG/engineering_limitations.csv;06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv,Limites mesurées et traitement des défauts.
+S13.6,"Section 13, page numérotée 31",06_PROFESSIONAL_BCAPG/engineering_status.csv;06_PROFESSIONAL_BCAPG/engineering_limitations.csv;06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv,Limites mesurées et traitement des défauts.
+S13.7,"Section 13, page numérotée 31",06_PROFESSIONAL_BCAPG/engineering_status.csv;06_PROFESSIONAL_BCAPG/engineering_limitations.csv;06_PROFESSIONAL_BCAPG/DEFECT_REGISTER.csv,Limites mesurées et traitement des défauts.
+S14.1,"Section 14, page numérotée 33",PROVENANCE.md;LICENSE;06_PROFESSIONAL_BCAPG/results_provenance.csv;06_PROFESSIONAL_BCAPG/design_manifest.csv;06_PROFESSIONAL_BCAPG/EXTERNAL_TOOL_USE.md,Consulter la section et les preuves associées.
+S14.2,"Section 14, page numérotée 33",PROVENANCE.md;LICENSE;06_PROFESSIONAL_BCAPG/results_provenance.csv;06_PROFESSIONAL_BCAPG/design_manifest.csv;06_PROFESSIONAL_BCAPG/EXTERNAL_TOOL_USE.md,Consulter la section et les preuves associées.
+S14.3,"Section 14, page numérotée 33",PROVENANCE.md;LICENSE;06_PROFESSIONAL_BCAPG/results_provenance.csv;06_PROFESSIONAL_BCAPG/design_manifest.csv;06_PROFESSIONAL_BCAPG/EXTERNAL_TOOL_USE.md,Consulter la section et les preuves associées.
+S14.4,"Section 14, page numérotée 33",PROVENANCE.md;LICENSE;06_PROFESSIONAL_BCAPG/results_provenance.csv;06_PROFESSIONAL_BCAPG/design_manifest.csv;06_PROFESSIONAL_BCAPG/EXTERNAL_TOOL_USE.md,Consulter la section et les preuves associées.
+S14.5,"Section 14, page numérotée 33",PROVENANCE.md;LICENSE;06_PROFESSIONAL_BCAPG/results_provenance.csv;06_PROFESSIONAL_BCAPG/design_manifest.csv;06_PROFESSIONAL_BCAPG/EXTERNAL_TOOL_USE.md,Consulter la section et les preuves associées.
+S14.6,"Section 14, page numérotée 33",PROVENANCE.md;LICENSE;06_PROFESSIONAL_BCAPG/results_provenance.csv;06_PROFESSIONAL_BCAPG/design_manifest.csv;06_PROFESSIONAL_BCAPG/EXTERNAL_TOOL_USE.md,Consulter la section et les preuves associées.
+S14.7,"Section 14, page numérotée 33",PROVENANCE.md;LICENSE;06_PROFESSIONAL_BCAPG/results_provenance.csv;06_PROFESSIONAL_BCAPG/design_manifest.csv;06_PROFESSIONAL_BCAPG/EXTERNAL_TOOL_USE.md,Consulter la section et les preuves associées.
+S15.1,"Section 15, page numérotée 34",07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx;07_ECONOMICS_RESEARCH/NRE_R1.csv;07_ECONOMICS_RESEARCH/NRE_R2.csv;07_ECONOMICS_RESEARCH/NRE_change_log.csv;07_ECONOMICS_RESEARCH/economic_assumptions.csv,"Estimations R1 et R2, hypothèses et coûts."
+S15.2,"Section 15, page numérotée 34",07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx;07_ECONOMICS_RESEARCH/NRE_R1.csv;07_ECONOMICS_RESEARCH/NRE_R2.csv;07_ECONOMICS_RESEARCH/NRE_change_log.csv;07_ECONOMICS_RESEARCH/economic_assumptions.csv,"Estimations R1 et R2, hypothèses et coûts."
+S15.3,"Section 15, page numérotée 34",07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx;07_ECONOMICS_RESEARCH/NRE_R1.csv;07_ECONOMICS_RESEARCH/NRE_R2.csv;07_ECONOMICS_RESEARCH/NRE_change_log.csv;07_ECONOMICS_RESEARCH/economic_assumptions.csv,"Estimations R1 et R2, hypothèses et coûts."
+S15.4,"Section 15, page numérotée 34",07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx;07_ECONOMICS_RESEARCH/NRE_R1.csv;07_ECONOMICS_RESEARCH/NRE_R2.csv;07_ECONOMICS_RESEARCH/NRE_change_log.csv;07_ECONOMICS_RESEARCH/economic_assumptions.csv,"Estimations R1 et R2, hypothèses et coûts."
+S15.5,"Section 15, page numérotée 34",07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx;07_ECONOMICS_RESEARCH/NRE_R1.csv;07_ECONOMICS_RESEARCH/NRE_R2.csv;07_ECONOMICS_RESEARCH/NRE_change_log.csv;07_ECONOMICS_RESEARCH/economic_assumptions.csv,"Estimations R1 et R2, hypothèses et coûts."
+S15.6,"Section 15, page numérotée 34",07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx;07_ECONOMICS_RESEARCH/NRE_R1.csv;07_ECONOMICS_RESEARCH/NRE_R2.csv;07_ECONOMICS_RESEARCH/NRE_change_log.csv;07_ECONOMICS_RESEARCH/economic_assumptions.csv,"Estimations R1 et R2, hypothèses et coûts."
+S15.7,"Section 15, page numérotée 34",07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx;07_ECONOMICS_RESEARCH/NRE_R1.csv;07_ECONOMICS_RESEARCH/NRE_R2.csv;07_ECONOMICS_RESEARCH/NRE_change_log.csv;07_ECONOMICS_RESEARCH/economic_assumptions.csv,"Estimations R1 et R2, hypothèses et coûts."
+S16.1,"Section 16, page numérotée 36",07_ECONOMICS_RESEARCH/autonomous_research_log.csv;07_ECONOMICS_RESEARCH/source_assessment.csv;07_ECONOMICS_RESEARCH/research_to_decision.csv;07_ECONOMICS_RESEARCH/research_MC.pdf;07_ECONOMICS_RESEARCH/research_HA.pdf;07_ECONOMICS_RESEARCH/research_MAA.pdf;07_ECONOMICS_RESEARCH/research_HC.pdf,Sources et fiches de recherche des quatre architectures.
+S16.2,"Section 16, page numérotée 36",07_ECONOMICS_RESEARCH/autonomous_research_log.csv;07_ECONOMICS_RESEARCH/source_assessment.csv;07_ECONOMICS_RESEARCH/research_to_decision.csv;07_ECONOMICS_RESEARCH/research_MC.pdf;07_ECONOMICS_RESEARCH/research_HA.pdf;07_ECONOMICS_RESEARCH/research_MAA.pdf;07_ECONOMICS_RESEARCH/research_HC.pdf,Sources et fiches de recherche des quatre architectures.
+S16.3,"Section 16, page numérotée 36",07_ECONOMICS_RESEARCH/autonomous_research_log.csv;07_ECONOMICS_RESEARCH/source_assessment.csv;07_ECONOMICS_RESEARCH/research_to_decision.csv;07_ECONOMICS_RESEARCH/research_MC.pdf;07_ECONOMICS_RESEARCH/research_HA.pdf;07_ECONOMICS_RESEARCH/research_MAA.pdf;07_ECONOMICS_RESEARCH/research_HC.pdf,Sources et fiches de recherche des quatre architectures.
+S16.4,"Section 16, page numérotée 36",07_ECONOMICS_RESEARCH/autonomous_research_log.csv;07_ECONOMICS_RESEARCH/source_assessment.csv;07_ECONOMICS_RESEARCH/research_to_decision.csv;07_ECONOMICS_RESEARCH/research_MC.pdf;07_ECONOMICS_RESEARCH/research_HA.pdf;07_ECONOMICS_RESEARCH/research_MAA.pdf;07_ECONOMICS_RESEARCH/research_HC.pdf,Sources et fiches de recherche des quatre architectures.
+S16.5,"Section 16, page numérotée 36",07_ECONOMICS_RESEARCH/autonomous_research_log.csv;07_ECONOMICS_RESEARCH/source_assessment.csv;07_ECONOMICS_RESEARCH/research_to_decision.csv;07_ECONOMICS_RESEARCH/research_MC.pdf;07_ECONOMICS_RESEARCH/research_HA.pdf;07_ECONOMICS_RESEARCH/research_MAA.pdf;07_ECONOMICS_RESEARCH/research_HC.pdf,Sources et fiches de recherche des quatre architectures.
+S16.6,"Section 16, page numérotée 36",07_ECONOMICS_RESEARCH/autonomous_research_log.csv;07_ECONOMICS_RESEARCH/source_assessment.csv;07_ECONOMICS_RESEARCH/research_to_decision.csv;07_ECONOMICS_RESEARCH/research_MC.pdf;07_ECONOMICS_RESEARCH/research_HA.pdf;07_ECONOMICS_RESEARCH/research_MAA.pdf;07_ECONOMICS_RESEARCH/research_HC.pdf,Sources et fiches de recherche des quatre architectures.
+S16.7,"Section 16, page numérotée 36",07_ECONOMICS_RESEARCH/autonomous_research_log.csv;07_ECONOMICS_RESEARCH/source_assessment.csv;07_ECONOMICS_RESEARCH/research_to_decision.csv;07_ECONOMICS_RESEARCH/research_MC.pdf;07_ECONOMICS_RESEARCH/research_HA.pdf;07_ECONOMICS_RESEARCH/research_MAA.pdf;07_ECONOMICS_RESEARCH/research_HC.pdf,Sources et fiches de recherche des quatre architectures.
+S16.8,"Section 16, page numérotée 36",07_ECONOMICS_RESEARCH/autonomous_research_log.csv;07_ECONOMICS_RESEARCH/source_assessment.csv;07_ECONOMICS_RESEARCH/research_to_decision.csv;07_ECONOMICS_RESEARCH/research_MC.pdf;07_ECONOMICS_RESEARCH/research_HA.pdf;07_ECONOMICS_RESEARCH/research_MAA.pdf;07_ECONOMICS_RESEARCH/research_HC.pdf,Sources et fiches de recherche des quatre architectures.

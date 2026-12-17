@@ -1,0 +1,9 @@
+limitation_id,limitation,possible_consequence,required_action,proposed_owner,status
+L01,Un jeu de 2000 points et états nuls,Convergence hors jeu non établie,Jeux indépendants et changements de canal,Validation,OPEN / limite déclarée
+L02,"μ=0,25 et D1=5/D2=3 fixes",Autre pas ou délais modifient les récurrences,Revalider toute modification des paramètres,Architecture,OPEN / limite déclarée
+L03,"STA OOC post-synthèse, délais externes nuls",Marge peut disparaître après intégration/routage,Contraintes système et STA après routage,Timing,OPEN / limite déclarée
+L04,Carte et puissance non mesurées,Ni débit matériel ni bilan thermique garantis,Essais instrumentés et puissance,Validation,OPEN / limite déclarée
+L05,"P1 quantifie : SNRq 57,848 dB et Emax 0,002515",Erreur inacceptable si besoin plus strict,Retour P0 ou nouvelle allocation mesurée,Numérique,OPEN / limite déclarée
+L06,50 ns de latence ajoutée,Échantillons/référence peuvent être mal alignés,Transport des indices et validation reset/back-pressure,Intégration,OPEN / limite déclarée
+L07,Stress x8 divergent en haute précision,Saturation ne prouve pas stabilité adaptative,Borner le domaine et vérifier nouveaux signaux,Numérique,OPEN / limite déclarée
+L08,"Cible -3 unique, classe S non qualifiée",Économie FPGA et portabilité non établies,Synthèse/routage sur autre cible avant chiffrage reconnu,Intégration,OPEN / limite déclarée

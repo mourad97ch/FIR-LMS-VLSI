@@ -1,0 +1,25 @@
+﻿transition,metric,baseline,candidate,absolute_change,relative_change_percent,note
+A0->A1,LUT,135,395,260,192.59259259259258,A0 is fixed FIR; A1 introduces adaptation
+A0->A1,FF,70,150,80,114.28571428571429,A0 is fixed FIR; A1 introduces adaptation
+A0->A1,DSP,5,16,11,220.0,A0 is fixed FIR; A1 introduces adaptation
+A0->A1,BRAM,0,0,0,N/A,relative WNS changes omitted because sign changes invalidate a simple percentage; latency and zero baselines N/A
+A0->A1,critical_path_ns,7.239,20.167,12.928,178.5882027904407,A0 is fixed FIR; A1 introduces adaptation
+A0->A1,wns_ns,5.226,-7.703,-12.929,N/A,relative WNS changes omitted because sign changes invalidate a simple percentage; latency and zero baselines N/A
+A0->A1,estimated_fmax_mhz,68.73797085510036,24.748799683215363,-43.98917117188499,-63.995446220858284,A0 is fixed FIR; A1 introduces adaptation
+A0->A1,latency_samples,0,0,0,N/A,relative WNS changes omitted because sign changes invalidate a simple percentage; latency and zero baselines N/A
+A1->A2,LUT,395,853,458,115.9493670886076,same native flow and contract
+A1->A2,FF,150,1216,1066,710.6666666666666,same native flow and contract
+A1->A2,DSP,16,16,0,0.0,same native flow and contract
+A1->A2,BRAM,0,0,0,N/A,relative WNS changes omitted because sign changes invalidate a simple percentage; latency and zero baselines N/A
+A1->A2,critical_path_ns,20.167,10.435,-9.732000000000001,-48.2570536024198,same native flow and contract
+A1->A2,wns_ns,-7.703,2.03,9.733,N/A,relative WNS changes omitted because sign changes invalidate a simple percentage; latency and zero baselines N/A
+A1->A2,estimated_fmax_mhz,24.748799683215363,47.75549188156638,23.006692198351015,92.96084049665711,same native flow and contract
+A1->A2,latency_samples,0,0,0,N/A,relative WNS changes omitted because sign changes invalidate a simple percentage; latency and zero baselines N/A
+A2->A3,LUT,853,860,7,0.82063305978898,same native flow and contract
+A2->A3,FF,1216,1456,240,19.736842105263158,same native flow and contract
+A2->A3,DSP,16,16,0,0.0,same native flow and contract
+A2->A3,BRAM,0,0,0,N/A,relative WNS changes omitted because sign changes invalidate a simple percentage; latency and zero baselines N/A
+A2->A3,critical_path_ns,10.435,3.334,-7.101000000000001,-68.04983229516053,same native flow and contract
+A2->A3,wns_ns,2.03,9.609,7.579000000000001,N/A,relative WNS changes omitted because sign changes invalidate a simple percentage; latency and zero baselines N/A
+A2->A3,estimated_fmax_mhz,47.75549188156638,69.51202558042542,21.756533698859037,45.55818156541083,same native flow and contract
+A2->A3,latency_samples,0,1,1,N/A,relative WNS changes omitted because sign changes invalidate a simple percentage; latency and zero baselines N/A

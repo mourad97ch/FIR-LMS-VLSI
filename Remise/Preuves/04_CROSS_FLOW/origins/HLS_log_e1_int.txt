@@ -1,0 +1,115 @@
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2022.2.2 (64-bit)
+  **** SW Build 3779808 on Feb 17 2023
+  **** IP Build 3783773 on Tue Feb 21 23:41:56 MST 2023
+    ** Copyright 1986-2023 Xilinx, Inc. All Rights Reserved.
+
+source C:/Xilinx/Vitis_HLS/2022.2/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] Running 'C:/Xilinx/Vitis_HLS/2022.2/bin/unwrapped/win64.o/vitis_hls.exe'
+INFO: [HLS 200-10] For user 'achra' on host 'mourad' (Windows NT_amd64 version 6.2) on Tue Nov 03 03:03:30 -0500 2026
+INFO: [HLS 200-10] In directory 'C:/hls_team'
+Sourcing Tcl script 'run_e1_int.tcl'
+INFO: [HLS 200-1510] Running: open_project -reset prj_e1_int 
+INFO: [HLS 200-10] Creating and opening project 'C:/hls_team/prj_e1_int'.
+INFO: [HLS 200-1510] Running: set_top fir_LMS 
+INFO: [HLS 200-1510] Running: add_files src_e1_int/LMS.cpp 
+INFO: [HLS 200-10] Adding design file 'src_e1_int/LMS.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files src_e1_int/LMS.h 
+INFO: [HLS 200-10] Adding design file 'src_e1_int/LMS.h' to the project
+INFO: [HLS 200-1510] Running: add_files -tb src_e1_int/LMS_TB_14bits.cpp 
+INFO: [HLS 200-10] Adding test bench file 'src_e1_int/LMS_TB_14bits.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb src_e1_int/yn.txt 
+INFO: [HLS 200-10] Adding test bench file 'src_e1_int/yn.txt' to the project
+INFO: [HLS 200-1510] Running: add_files -tb src_e1_int/inp.txt 
+INFO: [HLS 200-10] Adding test bench file 'src_e1_int/inp.txt' to the project
+INFO: [HLS 200-1510] Running: add_files -tb src_e1_int/inpest.txt 
+INFO: [HLS 200-10] Adding test bench file 'src_e1_int/inpest.txt' to the project
+INFO: [HLS 200-1510] Running: open_solution sol -flow_target vivado 
+INFO: [HLS 200-10] Creating and opening solution 'C:/hls_team/prj_e1_int/sol'.
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see www.xilinx.com/cgi-bin/docs/rdoc?v=2022.2;t=hls+guidance;d=200-1505.html
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vivado' configuration: config_interface -m_axi_latency=0
+INFO: [HLS 200-1510] Running: set_part xc7k160tffv676-1 
+INFO: [HLS 200-1611] Setting target device to 'xc7k160t-ffv676-1'
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: set_clock_uncertainty 2.7 
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 2.7ns.
+INFO: [HLS 200-1510] Running: config_compile -pipeline_loops 0 
+INFO: [HLS 200-1510] Running: set_directive_unroll fir/Shift_Accum_Loop 
+INFO: [HLS 200-1510] Running: set_directive_unroll LMS/LMS_Loop 
+INFO: [HLS 200-1510] Running: set_directive_array_partition -dim 1 -type complete fir shift_reg 
+INFO: [HLS 200-1510] Running: set_directive_array_partition -dim 1 -type complete LMS c 
+INFO: [HLS 200-1510] Running: set_directive_array_partition -dim 1 -type complete fir_LMS input 
+INFO: [HLS 200-1510] Running: set_directive_array_partition -dim 1 -type complete fir_LMS updated_c 
+INFO: [HLS 200-1510] Running: csynth_design 
+Running Dispatch Server on port: 58681
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 10.073 seconds; current allocated memory: 91.840 MB.
+INFO: [HLS 200-10] Analyzing design file 'src_e1_int/LMS.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 3.166 seconds; current allocated memory: 94.469 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 214-186] Unrolling loop 'LMS_Loop' (src_e1_int/LMS.cpp:42:11) in function 'LMS' completely with a factor of 5 (src_e1_int/LMS.cpp:36:0)
+INFO: [HLS 214-186] Unrolling loop 'Shift_Accum_Loop' (src_e1_int/LMS.cpp:15:20) in function 'fir' completely with a factor of 4 (src_e1_int/LMS.cpp:8:0)
+INFO: [HLS 214-178] Inlining function 'fir(int*, int*, int*, int*)' into 'fir_LMS(int*, int*, int, int, int)' (src_e1_int/LMS.cpp:54:0)
+INFO: [HLS 214-178] Inlining function 'LMS(int, int, int, int*, int*)' into 'fir_LMS(int*, int*, int, int, int)' (src_e1_int/LMS.cpp:54:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ3LMSiiiPiS_E1c': Complete partitioning on dimension 1. (src_e1_int/LMS.cpp:38:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ3firPiS_S_S_E9shift_reg': Complete partitioning on dimension 1. (src_e1_int/LMS.cpp:9:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ7fir_LMSPiS_iiiE9updated_c': Complete partitioning on dimension 1. (src_e1_int/LMS.cpp:56:0)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 2.962 seconds; current allocated memory: 94.949 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.002 seconds; current allocated memory: 94.949 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.031 seconds; current allocated memory: 100.000 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 101.105 MB.
+INFO: [XFORM 203-11] Balancing expressions in function 'fir_LMS' (src_e1_int/LMS.cpp:49)...7 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 121.742 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 121.762 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'fir_LMS' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fir_LMS' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.222 seconds; current allocated memory: 121.762 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.102 seconds; current allocated memory: 121.762 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fir_LMS' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_LMS/x' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_LMS/y' to 'ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_LMS/mhu' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_LMS/ref' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_LMS/nbTrain' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'fir_LMS' to 'ap_ctrl_hs'.
+WARNING: [RTGEN 206-101] Register 'fir_int_int_int_int_shift_reg_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_LMS_int_int_int_int_int_updated_c_12' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_int_int_int_int_shift_reg_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_LMS_int_int_int_int_int_updated_c_11' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_int_int_int_int_shift_reg_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_LMS_int_int_int_int_int_updated_c_10' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_int_int_int_int_shift_reg' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_LMS_int_int_int_int_int_updated_c_9' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'fir_LMS_int_int_int_int_int_updated_c' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'train_count' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'LMS_int_int_int_int_int_c' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'LMS_int_int_int_int_int_c_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'LMS_int_int_int_int_int_c_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'LMS_int_int_int_int_int_c_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'LMS_int_int_int_int_int_c_8' is power-on initialization.
+INFO: [RTGEN 206-100] Generating core module 'mul_32s_32s_32_1_1': 11 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fir_LMS'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.448 seconds; current allocated memory: 122.238 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.398 seconds; current allocated memory: 128.199 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.302 seconds; current allocated memory: 128.754 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for fir_LMS.
+INFO: [VLOG 209-307] Generating Verilog RTL for fir_LMS.
+INFO: [HLS 200-789] **** Estimated Fmax: 151.98 MHz
+INFO: [HLS 200-111] Finished Command csynth_design CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 7.898 seconds; current allocated memory: 37.105 MB.
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 19.408 seconds; peak allocated memory: 128.887 MB.
+INFO: [Common 17-206] Exiting vitis_hls at Tue Nov  3 03:03:49 2026...

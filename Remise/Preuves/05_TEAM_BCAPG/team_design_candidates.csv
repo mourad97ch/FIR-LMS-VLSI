@@ -1,0 +1,4 @@
+candidate_id,authors,independent_date,design_idea,expected_benefit,expected_cost,evidence,source_ids,provenance,selected
+C-A2,Mohamed Aziz Amiri,,A2 RLA sans coupure supplémentaire,"0 ns ajoutée et WNS +2,030 ns","853 LUT, 1216 FF et 16 DSP",01_CSV/A0_A3_comparison.csv,MAA-S1,Alternative mesurée,Non
+C-A3,Hatem Chaabane,,A3 avec coupure après les produits FIR,"WNS +9,609 ns","860 LUT, 1456 FF, 16 DSP et 50 ns ajoutées",01_CSV/A3_retiming_edges.csv,HC-S1,Dérivé de A2,Architecture
+C-P1,Étude de précision,,A3 avec P1 ROUND/SAT,"809 LUT et 57,848 dB","1316 FF, 16 DSP et quantification supplémentaire",01_CSV/chapter11_precision.csv,HC-S3,Dérivé de A3,Oui

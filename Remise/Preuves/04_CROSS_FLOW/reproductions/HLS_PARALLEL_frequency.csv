@@ -1,0 +1,2 @@
+implementation_id,wns_ns,whs_ns,critical_path_ns,min_period_projected_ns,fmax_projected_mhz,probe_period_ns,stage
+HLS_PARALLEL,3.439,0.211,9.026,18.122177124023438,55.18100795264618,18.124000000000002,post-synthesis estimated routing

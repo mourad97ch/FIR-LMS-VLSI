@@ -1,0 +1,4 @@
+implementation_id,samples,Emax_y_MC_decimal,Emax_e_MC_decimal,Ew_max_MC_decimal,integer_differences,scope
+HLS_BASE,2000,5.551115123125783e-16,0.0,0.0,0,actual native simulation outputs; tolerance only CSV decimal serialization
+HLS_PARALLEL,2000,5.551115123125783e-16,0.0,0.0,0,actual native simulation outputs; tolerance only CSV decimal serialization
+VHDL,2000,5.551115123125783e-16,0.0,0.0,0,actual native simulation outputs; tolerance only CSV decimal serialization

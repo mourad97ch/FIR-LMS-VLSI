@@ -1,0 +1,60 @@
+A1 - FIR-LMS conventionnel - cross-probing Model Composer 2022.2
+
+Modele : model_composer/A1_LMS/A1_LMS.slx, DUT_A1.
+Cible xc7k160tfbg676-3 ; Ts=50 ns ; horloge=25 ns.
+Hub natif vmcUtilities/Vitis Model Composer Hub. Le controleur historique
+copie depuis A0 a ete remplace ; aucun pipeline du datapath n'a ete ajoute.
+Les deux verifications finales (simulation MC et netlist) comparent les
+2000 points y/e/cinq poids apres mise a jour a la reference independante.
+
+1. Pire chemin global (A1_MC_critical_paths.rpt)
+gw_x[15] -> gw_out_w0[0], exigence 12.500 ns, propagation 20.167 ns.
+Logique 12.248 ns, interconnexions estimees 7.919 ns, 43 niveaux.
+Le chemin traverse 4 DSP48E1, 25 CARRY4 et les LUT de conversion/arrondi.
+Correspondance fonctionnelle : FIR/p0 -> chaine de sommes -> Q_y ->
+soustraction_d_y -> Q_e -> mu_e -> Mise_a_jour_LMS/correction0 ->
+addition_w0 -> Q_w0 -> GW_out_w0. Les chemins bruts donnent chaque broche.
+WNS=-7.703 ns ; TNS=-1143.023 ns ; 160/426 endpoints setup en echec.
+WHS=+0.184 ns, THS=0 : hold PASS. Le setup global reste FAIL.
+
+2. Pire chemin registre-registre (A1_MC_register_paths.rpt)
+retard_x1[15] -> etat_w0[0] : propagation 19.889 ns, exigence 25 ns,
+slack +5.091 ns. Le pire chemin global ne doit donc pas etre presente
+comme un chemin exclusivement entre registres.
+
+3. Recurrence des poids (A1_MC_weight_loops.rpt)
+etat_w1[15] -> etat_w0[0] : 19.777 ns, exigence 25 ns, slack +5.203 ns.
+Le FIR emploie w(n-1), puis calcule e(n) et w(n). Les cinq registres
+de coefficients ferment la recurrence ; leur retard est un echantillon.
+Pour le graphe arithmetique non pipeline, le chemin maximal comporte
+3 multiplications (dont mu constant), 4 sommes FIR, 1 soustraction et
+1 addition de coefficient : 3 TM + 6 TA, hors conversions et routage.
+Si mu=1/4 est absorbe par un decalage exact, l'expression ideale devient
+2 TM + 6 TA. Cela ne remplace pas le delai physique mesure ci-dessus.
+Les quatre DSP physiques traverses ne sont pas quatre multiplications
+algorithmiques : la multiplication de correction large utilise plusieurs DSP.
+Ajouter un registre arbitraire dans cette boucle changerait la recurrence.
+Le relaxed look-ahead A2 doit d'abord augmenter les retards de dependance,
+puis A3 pourra repartir legalement la logique par retiming.
+
+4. Contrat et limites
+Entrees appliquees au front descendant, lecture au front montant suivant,
+delais externes nuls : budget d'interface de 12.5 ns, identique a A0.
+A1_MC_constraints.xdc conserve exactement les contraintes analysees.
+A1_MC_exceptions.rpt : aucune exception valide dans le checkpoint analyse.
+Aucune fausse route ou relaxation manuelle n'a ete ajoutee pour masquer
+l'echec. check_timing : ni horloge absente, ni endpoint interne non contraint,
+ni delai d'entree/sortie manquant, ni boucle combinatoire.
+Mesures post-synthese seulement ; aucun routage ni essai sur carte.
+La netlist fonctionnelle sans SDF ne prouve pas la fermeture temporelle.
+
+5. Reproduction
+Dans MATLAB lance par Model Composer : addpath('matlab/A1');
+valider_A1_ModelComposer('data/inputs/common_regenerated/common_inputs.mat', ...
+                       'regenerated',false);
+addpath('synthesis/A1'); generer_A1_MC;
+Dans Vivado, valider_timing_A1_MC.tcl exige le checkpoint natif de cette
+generation. Puis run_MC_netlist.ps1 compare les 2000 vecteurs sur la netlist.
+finaliser_MC_results.py consolide les rapports, sans changer un FAIL en PASS.
+
+La verification croisee humaine de Mourad reste a consigner par l'equipe.

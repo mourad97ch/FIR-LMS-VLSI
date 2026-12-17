@@ -1,0 +1,14 @@
+assumption_id,value,unit,basis,status
+engineer_rate,100,$/h,Énoncé §15.2,Pédagogique / estimatif
+technician_rate,60,$/h,Énoncé §15.2,Pédagogique / estimatif
+maintenance_years,3,ans,Énoncé §15.3,Pédagogique / estimatif
+reuse_alpha,0.3,fraction,Énoncé §15.6,Pédagogique / estimatif
+class_M_unit,120,$/unité,Énoncé §15.5,Pédagogique / estimatif
+class_S_unit,85,$/unité,Énoncé §15.5,Pédagogique / estimatif
+class_S_qualified,0,0/1,Aucune synthèse/routage cible S ; économie reconnue nulle,Pédagogique / estimatif
+A1_maintenance_E_hours_year,16,h/an,Hypothèse de planification,Pédagogique / estimatif
+A1_maintenance_T_hours_year,8,h/an,Hypothèse de planification,Pédagogique / estimatif
+A3_maintenance_E_hours_year,20,h/an,Hypothèse de planification,Pédagogique / estimatif
+A3_maintenance_T_hours_year,12,h/an,Hypothèse de planification,Pédagogique / estimatif
+redesign_E_hours,72,h,Hypothèse de reprise tardive,Pédagogique / estimatif
+redesign_T_hours,24,h,Hypothèse de reprise tardive,Pédagogique / estimatif

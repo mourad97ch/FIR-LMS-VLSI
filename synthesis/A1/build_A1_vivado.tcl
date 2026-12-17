@@ -3,7 +3,7 @@ set here [file dirname [file normalize [info script]]]
 set out $here/vivado_direct
 file mkdir $out
 create_project -in_memory -part xc7k160tfbg676-3
-read_vhdl -vhdl2008 $here/rtl/a1_lms.vhd
+read_vhdl -vhdl2008 [list $here/rtl/a1_lms.vhd]
 synth_design -top a1_lms -part xc7k160tfbg676-3
 create_clock -name clk -period 25 [get_ports clk]
 set inputs [get_ports -filter {DIRECTION == IN && NAME != clk}]
@@ -20,6 +20,6 @@ report_timing -max_paths 10 -input_pins -file $out/A1_VHDL_critical_paths.rpt
 report_utilization -hierarchical -file $out/A1_VHDL_hierarchy.rpt
 check_timing -verbose -file $out/A1_VHDL_check_timing.rpt
 write_checkpoint -force $out/A1_VHDL_synth.dcp
-write_verilog -force -mode funcsim -rename_top a1_lms_netlist $out/A1_VHDL_funcsim.v
+write_vhdl -force -mode funcsim -rename_top a1_lms_netlist $out/A1_VHDL_funcsim.vhd
 puts "A1_VHDL_DIRECT_SYNTHESIS_COMPLETE"
 exit

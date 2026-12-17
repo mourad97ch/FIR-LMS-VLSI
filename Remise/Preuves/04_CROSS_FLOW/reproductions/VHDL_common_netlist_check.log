@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# xsim v2022.2.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3783773 on Tue Feb 21 23:41:56 MST 2023
+# Start of session at: Wed Dec 16 22:12:41 2026
+# Process ID: 17312
+# Current directory: C:/Users/achra/Documents/Session/Session 8 Automne 2026/Conception en VLSI/tmp/projet_session/vhdl_validation
+# Command line: xsim.exe -log a1_netlist_vhdl.log -mode tcl -source {xsim.dir/a1_netlist_vhdl/xsim_script.tcl}
+# Log file: C:/Users/achra/Documents/Session/Session 8 Automne 2026/Conception en VLSI/tmp/projet_session/vhdl_validation/a1_netlist_vhdl.log
+# Journal file: C:/Users/achra/Documents/Session/Session 8 Automne 2026/Conception en VLSI/tmp/projet_session/vhdl_validation\xsim.jou
+# Running On: Mourad, OS: Windows, CPU Frequency: 2918 MHz, CPU Physical cores: 10, Host memory: 16786 MB
+#-----------------------------------------------------------
+source xsim.dir/a1_netlist_vhdl/xsim_script.tcl
+# xsim {a1_netlist_vhdl} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Note: A1_NETLIST_CHECK samples=2000 errors=0
+Time: 100213500 ps  Iteration: 0  Process: /a1_netlist_tb/stimulus  File: C:/Users/achra/Documents/Session/Session 8 Automne 2026/Conception en VLSI/tmp/projet_session/vhdl_validation/a1_netlist_tb.vhd
+Note: A1_NETLIST_PASS_REFERENCE
+Time: 100213500 ps  Iteration: 0  Process: /a1_netlist_tb/stimulus  File: C:/Users/achra/Documents/Session/Session 8 Automne 2026/Conception en VLSI/tmp/projet_session/vhdl_validation/a1_netlist_tb.vhd
+$finish called at time : 100213500 ps
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:17 . Memory (MB): peak = 239.219 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 18584 KB (Peak: 18584 KB), Simulation CPU Usage: 16421 ms
+INFO: [Common 17-206] Exiting xsim at Wed Dec 16 22:13:00 2026...

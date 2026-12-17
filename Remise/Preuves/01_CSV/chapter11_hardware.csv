@@ -1,0 +1,4 @@
+configuration,bits,rounding,overflow_policy,LUT,FF,DSP,BRAM,wns_ns,whs_ns,critical_path_ns,internal_path_ns,fmax_projected_mhz,min_period_projected_ns,clock_period_ns,sample_period_ns,latency_samples,stage
+P0,16,ROUND,SAT,890,1456,16,0,9.609,0.184,3.334,14.292,69.2558713626296,14.439208984375,25,50,1,post-synthesis estimated routing
+P1,14,ROUND,SAT,809,1316,16,0,9.609,0.184,3.334,14.319,69.1296349428702,14.465576171875,25,50,1,post-synthesis estimated routing
+P2,12,ROUND,SAT,724,1176,16,0,9.609,0.184,3.334,14.642,67.6197708587843,14.78857421875,25,50,1,post-synthesis estimated routing

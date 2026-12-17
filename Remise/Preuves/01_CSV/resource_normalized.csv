@@ -1,0 +1,4 @@
+﻿architecture,LUT_over_A1,FF_over_A1,DSP_over_A1,BRAM_over_A1,note
+A1,1.0,1.0,1.0,N/A,resources normalized separately; BRAM baseline zero
+A2,2.159493670886076,8.106666666666667,1.0,N/A,resources normalized separately; BRAM baseline zero
+A3,2.1772151898734178,9.706666666666667,1.0,N/A,resources normalized separately; BRAM baseline zero

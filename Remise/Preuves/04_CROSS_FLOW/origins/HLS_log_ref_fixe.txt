@@ -1,0 +1,219 @@
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2022.2.2 (64-bit)
+  **** SW Build 3779808 on Feb 17 2023
+  **** IP Build 3783773 on Tue Feb 21 23:41:56 MST 2023
+    ** Copyright 1986-2023 Xilinx, Inc. All Rights Reserved.
+
+source C:/Xilinx/Vitis_HLS/2022.2/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] Running 'C:/Xilinx/Vitis_HLS/2022.2/bin/unwrapped/win64.o/vitis_hls.exe'
+INFO: [HLS 200-10] For user 'achra' on host 'mourad' (Windows NT_amd64 version 6.2) on Tue Nov 03 03:02:34 -0500 2026
+INFO: [HLS 200-10] In directory 'C:/hls_team'
+Sourcing Tcl script 'run_ref_fixe.tcl'
+INFO: [HLS 200-1510] Running: open_project -reset prj_ref_fixe 
+INFO: [HLS 200-10] Creating and opening project 'C:/hls_team/prj_ref_fixe'.
+INFO: [HLS 200-1510] Running: set_top fir_LMS 
+INFO: [HLS 200-1510] Running: add_files src_ref_fixe/LMS.cpp 
+INFO: [HLS 200-10] Adding design file 'src_ref_fixe/LMS.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files src_ref_fixe/LMS.h 
+INFO: [HLS 200-10] Adding design file 'src_ref_fixe/LMS.h' to the project
+INFO: [HLS 200-1510] Running: add_files -tb src_ref_fixe/LMS_TB_14bits.cpp 
+INFO: [HLS 200-10] Adding test bench file 'src_ref_fixe/LMS_TB_14bits.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb src_ref_fixe/yn.txt 
+INFO: [HLS 200-10] Adding test bench file 'src_ref_fixe/yn.txt' to the project
+INFO: [HLS 200-1510] Running: add_files -tb src_ref_fixe/inp.txt 
+INFO: [HLS 200-10] Adding test bench file 'src_ref_fixe/inp.txt' to the project
+INFO: [HLS 200-1510] Running: add_files -tb src_ref_fixe/inpest.txt 
+INFO: [HLS 200-10] Adding test bench file 'src_ref_fixe/inpest.txt' to the project
+INFO: [HLS 200-1510] Running: open_solution sol -flow_target vivado 
+INFO: [HLS 200-10] Creating and opening solution 'C:/hls_team/prj_ref_fixe/sol'.
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see www.xilinx.com/cgi-bin/docs/rdoc?v=2022.2;t=hls+guidance;d=200-1505.html
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vivado' configuration: config_interface -m_axi_latency=0
+INFO: [HLS 200-1510] Running: set_part xc7k160tffv676-1 
+INFO: [HLS 200-1611] Setting target device to 'xc7k160t-ffv676-1'
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: set_clock_uncertainty 2.7 
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 2.7ns.
+INFO: [HLS 200-1510] Running: config_compile -pipeline_loops 0 
+INFO: [HLS 200-1510] Running: csim_design 
+Running Dispatch Server on port: 64320
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch GCC as the compiler.
+   Compiling ../../../../src_ref_fixe/LMS_TB_14bits.cpp in debug mode
+   Compiling ../../../../src_ref_fixe/LMS.cpp in debug mode
+   Generating csim.exe
+In file included from C:/Xilinx/Vitis_HLS/2022.2/include/floating_point_v7_1_bitacc_cmodel.h:149:0,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/hls_fpo.h:143,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/hls_half_fpo.h:18,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/hls_half.h:25,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/etc/ap_private.h:52,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/ap_common.h:666,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/ap_fixed.h:9,
+                 from ../../../../src_ref_fixe/LMS.h:6,
+                 from ../../../../src_ref_fixe/LMS_TB_14bits.cpp:1:
+C:/Xilinx/Vitis_HLS/2022.2/include/gmp.h:58:0: warning: "__GMP_LIBGMP_DLL" redefined
+ #define __GMP_LIBGMP_DLL  0
+ 
+In file included from C:/Xilinx/Vitis_HLS/2022.2/include/hls_fpo.h:143:0,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/hls_half_fpo.h:18,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/hls_half.h:25,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/etc/ap_private.h:52,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/ap_common.h:666,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/ap_fixed.h:9,
+                 from ../../../../src_ref_fixe/LMS.h:6,
+                 from ../../../../src_ref_fixe/LMS_TB_14bits.cpp:1:
+C:/Xilinx/Vitis_HLS/2022.2/include/floating_point_v7_1_bitacc_cmodel.h:141:0: note: this is the location of the previous definition
+ #define __GMP_LIBGMP_DLL 1
+ 
+In file included from C:/Xilinx/Vitis_HLS/2022.2/include/floating_point_v7_1_bitacc_cmodel.h:149:0,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/hls_fpo.h:143,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/hls_half_fpo.h:18,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/hls_half.h:25,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/etc/ap_private.h:52,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/ap_common.h:666,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/ap_fixed.h:9,
+                 from ../../../../src_ref_fixe/LMS.h:6,
+                 from ../../../../src_ref_fixe/LMS.cpp:1:
+C:/Xilinx/Vitis_HLS/2022.2/include/gmp.h:58:0: warning: "__GMP_LIBGMP_DLL" redefined
+ #define __GMP_LIBGMP_DLL  0
+ 
+In file included from C:/Xilinx/Vitis_HLS/2022.2/include/hls_fpo.h:143:0,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/hls_half_fpo.h:18,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/hls_half.h:25,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/etc/ap_private.h:52,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/ap_common.h:666,
+                 from C:/Xilinx/Vitis_HLS/2022.2/include/ap_fixed.h:9,
+                 from ../../../../src_ref_fixe/LMS.h:6,
+                 from ../../../../src_ref_fixe/LMS.cpp:1:
+C:/Xilinx/Vitis_HLS/2022.2/include/floating_point_v7_1_bitacc_cmodel.h:141:0: note: this is the location of the previous definition
+ #define __GMP_LIBGMP_DLL 1
+ 
+Max error = 0.0093635, RMSE = 0.00338124, failures = 0/2000
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-111] Finished Command csim_design CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 4.983 seconds; current allocated memory: 0.539 MB.
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.025 seconds; current allocated memory: 92.234 MB.
+INFO: [HLS 200-10] Analyzing design file 'src_ref_fixe/LMS.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 4.284 seconds; current allocated memory: 94.562 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:530:146)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' into 'ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed(int)'
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:530:146)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::mult ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator*<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1270:55)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::mult ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator*<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1270:61)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:530:146)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function '_ZN8ssdm_intILi29ELb1EEC2EDq29_i' into 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:401:80)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:403:5)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function '_ZN8ssdm_intILi29ELb1EEC2EDq29_i' into 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:401:80)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:403:5)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<28, 4, true>::plus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1347:325)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<28, 4, true>::plus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1347:345)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<28, 4, true>::plus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1347:333)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<28, 4, true>::plus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+=<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1367:248)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<29, 5, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+=<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1367:246)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+=<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'fir(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src_ref_fixe/LMS.cpp:26:5)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::mult ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator*<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' into 'fir(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src_ref_fixe/LMS.cpp:26:11)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+=<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'fir(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src_ref_fixe/LMS.cpp:20:6)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::mult ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator*<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' into 'fir(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src_ref_fixe/LMS.cpp:20:12)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:530:146)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function '_ZN8ssdm_intILi15ELb1EEC2EDq15_i' into 'ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:401:80)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:403:5)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::minus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator-<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1348:327)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::minus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator-<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1348:347)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::minus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator-<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1348:335)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function '_ZN8ssdm_intILi14ELb1EEC2EDq14_i' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:401:80)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:403:5)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<15, 3, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)'
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:530:146)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' into 'ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::mult ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator*<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1270:55)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' into 'ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::mult ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator*<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1270:61)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:530:146)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function '_ZN8ssdm_intILi43ELb1EEC2EDq43_i' into 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:401:80)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:403:5)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function '_ZN8ssdm_intILi43ELb1EEC2EDq43_i' into 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:401:80)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:403:5)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(int)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<42, 6, true>::plus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1347:325)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<42, 6, true>::plus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1347:345)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<42, 6, true>::plus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:1347:333)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:808:9)
+INFO: [HLS 214-131] Inlining function '_ZN8ssdm_intILi14ELb1EEC2EDq14_i' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:401:80)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' (C:/Xilinx/Vitis_HLS/2022.2/common/technology/autopilot\ap_fixed_base.h:403:5)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)' into 'ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<43, 7, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)'
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::minus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator-<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' into 'LMS(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src_ref_fixe/LMS.cpp:40:9)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<42, 6, true>::plus ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<42, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' into 'LMS(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src_ref_fixe/LMS.cpp:44:14)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::mult ap_fixed_base<28, 4, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator*<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' into 'LMS(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src_ref_fixe/LMS.cpp:44:20)
+INFO: [HLS 214-131] Inlining function 'ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<14, 2, true>::mult ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator*<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<14, 2, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const' into 'LMS(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src_ref_fixe/LMS.cpp:44:18)
+INFO: [HLS 214-178] Inlining function 'fir(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' into 'fir_LMS(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, int)' (src_ref_fixe/LMS.cpp:54:0)
+INFO: [HLS 214-178] Inlining function 'LMS(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' into 'fir_LMS(ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<14, 2, (ap_q_mode)5, (ap_o_mode)3, 0>, int)' (src_ref_fixe/LMS.cpp:54:0)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 4.665 seconds; current allocated memory: 96.363 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.001 seconds; current allocated memory: 96.383 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.125 seconds; current allocated memory: 111.391 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.083 seconds; current allocated memory: 119.750 MB.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.113 seconds; current allocated memory: 147.402 MB.
+INFO: [HLS 200-472] Inferring partial write operation for 'shift_reg.V' (src_ref_fixe/LMS.cpp:17:15)
+INFO: [HLS 200-472] Inferring partial write operation for 'input.V' (src_ref_fixe/LMS.cpp:18:12)
+INFO: [HLS 200-472] Inferring partial write operation for 'shift_reg.V' (src_ref_fixe/LMS.cpp:23:14)
+INFO: [HLS 200-472] Inferring partial write operation for 'input.V' (src_ref_fixe/LMS.cpp:24:11)
+INFO: [HLS 200-472] Inferring partial write operation for 'c.V' (src_ref_fixe/LMS.cpp:44:8)
+INFO: [HLS 200-472] Inferring partial write operation for 'updated_c.V' (src_ref_fixe/LMS.cpp:45:16)
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.164 seconds; current allocated memory: 150.016 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'fir_LMS' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fir_LMS' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=mul_ln1347_1) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=mul_ln1347) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=r_V_2) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.334 seconds; current allocated memory: 150.016 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.13 seconds; current allocated memory: 150.016 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fir_LMS' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_LMS/x' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_LMS/y' to 'ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_LMS/mhu' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_LMS/ref' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'fir_LMS/nbTrain' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'fir_LMS' to 'ap_ctrl_hs'.
+WARNING: [RTGEN 206-101] Register 'train_count' is power-on initialization.
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_14s_14s_26ns_26_4_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_28s_14s_38_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_mul_14s_14s_28_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fir_LMS'.
+INFO: [RTMG 210-278] Implementing memory 'fir_LMS_shift_reg_V_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'fir_LMS_input_V_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.328 seconds; current allocated memory: 152.109 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.564 seconds; current allocated memory: 157.719 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.316 seconds; current allocated memory: 158.703 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for fir_LMS.
+INFO: [VLOG 209-307] Generating Verilog RTL for fir_LMS.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 138.13 MHz
+INFO: [HLS 200-111] Finished Command csynth_design CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 11.286 seconds; current allocated memory: 67.125 MB.
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 1 seconds. Total elapsed time: 28.074 seconds; peak allocated memory: 159.234 MB.
+INFO: [Common 17-206] Exiting vitis_hls at Tue Nov  3 03:03:01 2026...

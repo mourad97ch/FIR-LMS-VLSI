@@ -1,0 +1,3 @@
+implementation_id,clock_ns,estimated_clock_ns,latency_min,latency_max,II_min,II_max,BRAM,DSP,FF,LUT
+HLS_BASE,25.0,9.391,54,54,55,55,0,2,554,859
+HLS_PARALLEL,25.0,24.975,2,2,2,2,0,10,388,1465

@@ -1,0 +1,9 @@
+configuration,SNRq_threshold_dB,max_MSEss_degradation_percent,observed_degradation_percent,numerical_and_timing_admissible,selected_proposal,criteria_status
+P0_ROUND_SAT,55,5,0,1,0,local engineering proposal; team approval not claimed
+P1_ROUND_SAT,55,5,0.915110963220145,1,1,local engineering proposal; team approval not claimed
+P1_TRUNC_SAT,55,5,-0.10397271741639,0,0,local engineering proposal; team approval not claimed
+P2_ROUND_SAT,55,5,18.9216869673359,0,0,local engineering proposal; team approval not claimed
+P0_ROUND_WRAP,55,5,0,0,0,local engineering proposal; team approval not claimed
+P1_ROUND_WRAP,55,5,0.915110963220145,0,0,local engineering proposal; team approval not claimed
+P1_TRUNC_WRAP,55,5,-0.10397271741639,0,0,local engineering proposal; team approval not claimed
+P2_ROUND_WRAP,55,5,18.9216869673359,0,0,local engineering proposal; team approval not claimed

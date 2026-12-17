@@ -1,0 +1,1236 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Wed Dec 16 01:36:37 2026
+| Host         : Mourad running 64-bit major release  (build 9200)
+| Command      : report_timing -max_paths 10 -input_pins -file {C:/Users/achra/Documents/Session/Session 8 Automne 2026/Conception en VLSI/Assemblage_final_GEI1064/Etude_cross_flow/runs/HLS_PARALLEL/Vivado/HLS_PARALLEL_critical_paths.rpt}
+| Design       : cross_lms
+| Device       : 7k160t-fbg676
+| Speed File   : -3  PRODUCTION 1.12 2017-02-17
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             3.439ns  (required time - arrival time)
+  Source:                 d[0]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            w1[0]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.026ns  (logic 5.094ns (56.436%)  route 3.932ns (43.564%))
+  Logic Levels:           23  (CARRY4=15 DSP48E1=1 LUT1=2 LUT2=1 LUT3=3 LUT6=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  d[0] (IN)
+                         net (fo=1, unset)            0.508    13.008    d[0]
+                                                                      r  e[3]_INST_0_i_5/I3
+                         LUT6 (Prop_lut6_I3_O)        0.043    13.051 r  e[3]_INST_0_i_5/O
+                         net (fo=1, unplaced)         0.334    13.385    e[3]_INST_0_i_5_n_0
+                                                                      r  e[3]_INST_0_i_1/S[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.281    13.666 r  e[3]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    13.673    e[3]_INST_0_i_1_n_0
+                                                                      r  e[7]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.723 r  e[7]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.723    e[7]_INST_0_i_1_n_0
+                                                                      r  e[11]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.773 r  e[11]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.773    e[11]_INST_0_i_1_n_0
+                                                                      r  e[15]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    13.927 f  e[15]_INST_0_i_2/O[3]
+                         net (fo=18, unplaced)        0.513    14.440    e[15]_INST_0_i_2_n_4
+                                                                      f  e[15]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.124    14.564 r  e[15]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    14.564    e[15]_INST_0_i_4_n_0
+                                                                      r  e[15]_INST_0_i_1/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    14.826 r  e[15]_INST_0_i_1/CO[1]
+                         net (fo=16, unplaced)        0.223    15.049    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/CO[0]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/I0
+                         LUT3 (Prop_lut3_I0_O)        0.120    15.169 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/O
+                         net (fo=75, unplaced)        0.434    15.603    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/A[15]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392    17.995 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/P[1]
+                         net (fo=1, unplaced)         0.434    18.428    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p__0[1]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043    18.471 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/O
+                         net (fo=1, unplaced)         0.000    18.471    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246    18.717 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/CO[3]
+                         net (fo=1, unplaced)         0.007    18.724    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.774 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CO[3]
+                         net (fo=1, unplaced)         0.000    18.774    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.824 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CO[3]
+                         net (fo=1, unplaced)         0.000    18.824    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.874 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    18.874    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.028 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/O[3]
+                         net (fo=2, unplaced)         0.467    19.495    mag_V_8_fu_507_p2[19]
+                                                                      f  w1[4]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.120    19.615 r  w1[4]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    19.615    w1[4]_INST_0_i_4_n_0
+                                                                      r  w1[4]_INST_0_i_1/S[2]
+                         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.177    19.792 r  w1[4]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    19.799    w1[4]_INST_0_i_1_n_0
+                                                                      r  w1[8]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.849 r  w1[8]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.849    w1[8]_INST_0_i_1_n_0
+                                                                      r  w1[12]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.899 r  w1[12]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.899    w1[12]_INST_0_i_1_n_0
+                                                                      r  w1[15]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    20.015 f  w1[15]_INST_0_i_1/O[2]
+                         net (fo=4, unplaced)         0.268    20.283    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/rounded_V_4_fu_527_p2[14]
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/I2
+                         LUT3 (Prop_lut3_I2_O)        0.130    20.413 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/O
+                         net (fo=1, unplaced)         0.000    20.413    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    20.675 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/CO[1]
+                         net (fo=16, unplaced)        0.223    20.898    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/icmp_ln1027_3_fu_557_p2
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[0]_INST_0/I1
+                         LUT3 (Prop_lut3_I1_O)        0.120    21.018 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[0]_INST_0/O
+                         net (fo=2, unset)            0.508    21.526    w1[0]
+                                                                      r  w1[0] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.526    
+  -------------------------------------------------------------------
+                         slack                                  3.439    
+
+Slack (MET) :             3.439ns  (required time - arrival time)
+  Source:                 d[0]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            w1[10]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.026ns  (logic 5.094ns (56.436%)  route 3.932ns (43.564%))
+  Logic Levels:           23  (CARRY4=15 DSP48E1=1 LUT1=2 LUT2=1 LUT3=2 LUT5=1 LUT6=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  d[0] (IN)
+                         net (fo=1, unset)            0.508    13.008    d[0]
+                                                                      r  e[3]_INST_0_i_5/I3
+                         LUT6 (Prop_lut6_I3_O)        0.043    13.051 r  e[3]_INST_0_i_5/O
+                         net (fo=1, unplaced)         0.334    13.385    e[3]_INST_0_i_5_n_0
+                                                                      r  e[3]_INST_0_i_1/S[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.281    13.666 r  e[3]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    13.673    e[3]_INST_0_i_1_n_0
+                                                                      r  e[7]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.723 r  e[7]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.723    e[7]_INST_0_i_1_n_0
+                                                                      r  e[11]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.773 r  e[11]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.773    e[11]_INST_0_i_1_n_0
+                                                                      r  e[15]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    13.927 f  e[15]_INST_0_i_2/O[3]
+                         net (fo=18, unplaced)        0.513    14.440    e[15]_INST_0_i_2_n_4
+                                                                      f  e[15]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.124    14.564 r  e[15]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    14.564    e[15]_INST_0_i_4_n_0
+                                                                      r  e[15]_INST_0_i_1/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    14.826 r  e[15]_INST_0_i_1/CO[1]
+                         net (fo=16, unplaced)        0.223    15.049    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/CO[0]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/I0
+                         LUT3 (Prop_lut3_I0_O)        0.120    15.169 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/O
+                         net (fo=75, unplaced)        0.434    15.603    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/A[15]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392    17.995 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/P[1]
+                         net (fo=1, unplaced)         0.434    18.428    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p__0[1]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043    18.471 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/O
+                         net (fo=1, unplaced)         0.000    18.471    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246    18.717 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/CO[3]
+                         net (fo=1, unplaced)         0.007    18.724    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.774 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CO[3]
+                         net (fo=1, unplaced)         0.000    18.774    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.824 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CO[3]
+                         net (fo=1, unplaced)         0.000    18.824    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.874 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    18.874    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.028 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/O[3]
+                         net (fo=2, unplaced)         0.467    19.495    mag_V_8_fu_507_p2[19]
+                                                                      f  w1[4]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.120    19.615 r  w1[4]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    19.615    w1[4]_INST_0_i_4_n_0
+                                                                      r  w1[4]_INST_0_i_1/S[2]
+                         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.177    19.792 r  w1[4]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    19.799    w1[4]_INST_0_i_1_n_0
+                                                                      r  w1[8]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.849 r  w1[8]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.849    w1[8]_INST_0_i_1_n_0
+                                                                      r  w1[12]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.899 r  w1[12]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.899    w1[12]_INST_0_i_1_n_0
+                                                                      r  w1[15]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    20.015 f  w1[15]_INST_0_i_1/O[2]
+                         net (fo=4, unplaced)         0.268    20.283    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/rounded_V_4_fu_527_p2[14]
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/I2
+                         LUT3 (Prop_lut3_I2_O)        0.130    20.413 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/O
+                         net (fo=1, unplaced)         0.000    20.413    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    20.675 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/CO[1]
+                         net (fo=16, unplaced)        0.223    20.898    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/icmp_ln1027_3_fu_557_p2
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[10]_INST_0/I1
+                         LUT5 (Prop_lut5_I1_O)        0.120    21.018 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[10]_INST_0/O
+                         net (fo=2, unset)            0.508    21.526    w1[10]
+                                                                      r  w1[10] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.526    
+  -------------------------------------------------------------------
+                         slack                                  3.439    
+
+Slack (MET) :             3.439ns  (required time - arrival time)
+  Source:                 d[0]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            w1[11]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.026ns  (logic 5.094ns (56.436%)  route 3.932ns (43.564%))
+  Logic Levels:           23  (CARRY4=15 DSP48E1=1 LUT1=2 LUT2=1 LUT3=2 LUT5=1 LUT6=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  d[0] (IN)
+                         net (fo=1, unset)            0.508    13.008    d[0]
+                                                                      r  e[3]_INST_0_i_5/I3
+                         LUT6 (Prop_lut6_I3_O)        0.043    13.051 r  e[3]_INST_0_i_5/O
+                         net (fo=1, unplaced)         0.334    13.385    e[3]_INST_0_i_5_n_0
+                                                                      r  e[3]_INST_0_i_1/S[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.281    13.666 r  e[3]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    13.673    e[3]_INST_0_i_1_n_0
+                                                                      r  e[7]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.723 r  e[7]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.723    e[7]_INST_0_i_1_n_0
+                                                                      r  e[11]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.773 r  e[11]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.773    e[11]_INST_0_i_1_n_0
+                                                                      r  e[15]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    13.927 f  e[15]_INST_0_i_2/O[3]
+                         net (fo=18, unplaced)        0.513    14.440    e[15]_INST_0_i_2_n_4
+                                                                      f  e[15]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.124    14.564 r  e[15]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    14.564    e[15]_INST_0_i_4_n_0
+                                                                      r  e[15]_INST_0_i_1/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    14.826 r  e[15]_INST_0_i_1/CO[1]
+                         net (fo=16, unplaced)        0.223    15.049    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/CO[0]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/I0
+                         LUT3 (Prop_lut3_I0_O)        0.120    15.169 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/O
+                         net (fo=75, unplaced)        0.434    15.603    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/A[15]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392    17.995 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/P[1]
+                         net (fo=1, unplaced)         0.434    18.428    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p__0[1]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043    18.471 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/O
+                         net (fo=1, unplaced)         0.000    18.471    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246    18.717 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/CO[3]
+                         net (fo=1, unplaced)         0.007    18.724    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.774 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CO[3]
+                         net (fo=1, unplaced)         0.000    18.774    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.824 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CO[3]
+                         net (fo=1, unplaced)         0.000    18.824    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.874 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    18.874    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.028 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/O[3]
+                         net (fo=2, unplaced)         0.467    19.495    mag_V_8_fu_507_p2[19]
+                                                                      f  w1[4]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.120    19.615 r  w1[4]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    19.615    w1[4]_INST_0_i_4_n_0
+                                                                      r  w1[4]_INST_0_i_1/S[2]
+                         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.177    19.792 r  w1[4]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    19.799    w1[4]_INST_0_i_1_n_0
+                                                                      r  w1[8]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.849 r  w1[8]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.849    w1[8]_INST_0_i_1_n_0
+                                                                      r  w1[12]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.899 r  w1[12]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.899    w1[12]_INST_0_i_1_n_0
+                                                                      r  w1[15]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    20.015 f  w1[15]_INST_0_i_1/O[2]
+                         net (fo=4, unplaced)         0.268    20.283    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/rounded_V_4_fu_527_p2[14]
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/I2
+                         LUT3 (Prop_lut3_I2_O)        0.130    20.413 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/O
+                         net (fo=1, unplaced)         0.000    20.413    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    20.675 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/CO[1]
+                         net (fo=16, unplaced)        0.223    20.898    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/icmp_ln1027_3_fu_557_p2
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[11]_INST_0/I1
+                         LUT5 (Prop_lut5_I1_O)        0.120    21.018 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[11]_INST_0/O
+                         net (fo=2, unset)            0.508    21.526    w1[11]
+                                                                      r  w1[11] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.526    
+  -------------------------------------------------------------------
+                         slack                                  3.439    
+
+Slack (MET) :             3.439ns  (required time - arrival time)
+  Source:                 d[0]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            w1[12]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.026ns  (logic 5.094ns (56.436%)  route 3.932ns (43.564%))
+  Logic Levels:           23  (CARRY4=15 DSP48E1=1 LUT1=2 LUT2=1 LUT3=2 LUT5=1 LUT6=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  d[0] (IN)
+                         net (fo=1, unset)            0.508    13.008    d[0]
+                                                                      r  e[3]_INST_0_i_5/I3
+                         LUT6 (Prop_lut6_I3_O)        0.043    13.051 r  e[3]_INST_0_i_5/O
+                         net (fo=1, unplaced)         0.334    13.385    e[3]_INST_0_i_5_n_0
+                                                                      r  e[3]_INST_0_i_1/S[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.281    13.666 r  e[3]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    13.673    e[3]_INST_0_i_1_n_0
+                                                                      r  e[7]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.723 r  e[7]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.723    e[7]_INST_0_i_1_n_0
+                                                                      r  e[11]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.773 r  e[11]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.773    e[11]_INST_0_i_1_n_0
+                                                                      r  e[15]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    13.927 f  e[15]_INST_0_i_2/O[3]
+                         net (fo=18, unplaced)        0.513    14.440    e[15]_INST_0_i_2_n_4
+                                                                      f  e[15]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.124    14.564 r  e[15]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    14.564    e[15]_INST_0_i_4_n_0
+                                                                      r  e[15]_INST_0_i_1/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    14.826 r  e[15]_INST_0_i_1/CO[1]
+                         net (fo=16, unplaced)        0.223    15.049    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/CO[0]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/I0
+                         LUT3 (Prop_lut3_I0_O)        0.120    15.169 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/O
+                         net (fo=75, unplaced)        0.434    15.603    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/A[15]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392    17.995 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/P[1]
+                         net (fo=1, unplaced)         0.434    18.428    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p__0[1]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043    18.471 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/O
+                         net (fo=1, unplaced)         0.000    18.471    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246    18.717 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/CO[3]
+                         net (fo=1, unplaced)         0.007    18.724    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.774 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CO[3]
+                         net (fo=1, unplaced)         0.000    18.774    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.824 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CO[3]
+                         net (fo=1, unplaced)         0.000    18.824    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.874 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    18.874    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.028 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/O[3]
+                         net (fo=2, unplaced)         0.467    19.495    mag_V_8_fu_507_p2[19]
+                                                                      f  w1[4]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.120    19.615 r  w1[4]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    19.615    w1[4]_INST_0_i_4_n_0
+                                                                      r  w1[4]_INST_0_i_1/S[2]
+                         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.177    19.792 r  w1[4]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    19.799    w1[4]_INST_0_i_1_n_0
+                                                                      r  w1[8]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.849 r  w1[8]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.849    w1[8]_INST_0_i_1_n_0
+                                                                      r  w1[12]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.899 r  w1[12]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.899    w1[12]_INST_0_i_1_n_0
+                                                                      r  w1[15]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    20.015 f  w1[15]_INST_0_i_1/O[2]
+                         net (fo=4, unplaced)         0.268    20.283    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/rounded_V_4_fu_527_p2[14]
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/I2
+                         LUT3 (Prop_lut3_I2_O)        0.130    20.413 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/O
+                         net (fo=1, unplaced)         0.000    20.413    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    20.675 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/CO[1]
+                         net (fo=16, unplaced)        0.223    20.898    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/icmp_ln1027_3_fu_557_p2
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[12]_INST_0/I1
+                         LUT5 (Prop_lut5_I1_O)        0.120    21.018 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[12]_INST_0/O
+                         net (fo=2, unset)            0.508    21.526    w1[12]
+                                                                      r  w1[12] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.526    
+  -------------------------------------------------------------------
+                         slack                                  3.439    
+
+Slack (MET) :             3.439ns  (required time - arrival time)
+  Source:                 d[0]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            w1[13]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.026ns  (logic 5.094ns (56.436%)  route 3.932ns (43.564%))
+  Logic Levels:           23  (CARRY4=15 DSP48E1=1 LUT1=2 LUT2=1 LUT3=2 LUT5=1 LUT6=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  d[0] (IN)
+                         net (fo=1, unset)            0.508    13.008    d[0]
+                                                                      r  e[3]_INST_0_i_5/I3
+                         LUT6 (Prop_lut6_I3_O)        0.043    13.051 r  e[3]_INST_0_i_5/O
+                         net (fo=1, unplaced)         0.334    13.385    e[3]_INST_0_i_5_n_0
+                                                                      r  e[3]_INST_0_i_1/S[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.281    13.666 r  e[3]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    13.673    e[3]_INST_0_i_1_n_0
+                                                                      r  e[7]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.723 r  e[7]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.723    e[7]_INST_0_i_1_n_0
+                                                                      r  e[11]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.773 r  e[11]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.773    e[11]_INST_0_i_1_n_0
+                                                                      r  e[15]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    13.927 f  e[15]_INST_0_i_2/O[3]
+                         net (fo=18, unplaced)        0.513    14.440    e[15]_INST_0_i_2_n_4
+                                                                      f  e[15]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.124    14.564 r  e[15]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    14.564    e[15]_INST_0_i_4_n_0
+                                                                      r  e[15]_INST_0_i_1/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    14.826 r  e[15]_INST_0_i_1/CO[1]
+                         net (fo=16, unplaced)        0.223    15.049    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/CO[0]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/I0
+                         LUT3 (Prop_lut3_I0_O)        0.120    15.169 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/O
+                         net (fo=75, unplaced)        0.434    15.603    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/A[15]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392    17.995 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/P[1]
+                         net (fo=1, unplaced)         0.434    18.428    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p__0[1]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043    18.471 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/O
+                         net (fo=1, unplaced)         0.000    18.471    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246    18.717 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/CO[3]
+                         net (fo=1, unplaced)         0.007    18.724    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.774 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CO[3]
+                         net (fo=1, unplaced)         0.000    18.774    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.824 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CO[3]
+                         net (fo=1, unplaced)         0.000    18.824    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.874 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    18.874    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.028 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/O[3]
+                         net (fo=2, unplaced)         0.467    19.495    mag_V_8_fu_507_p2[19]
+                                                                      f  w1[4]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.120    19.615 r  w1[4]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    19.615    w1[4]_INST_0_i_4_n_0
+                                                                      r  w1[4]_INST_0_i_1/S[2]
+                         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.177    19.792 r  w1[4]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    19.799    w1[4]_INST_0_i_1_n_0
+                                                                      r  w1[8]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.849 r  w1[8]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.849    w1[8]_INST_0_i_1_n_0
+                                                                      r  w1[12]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.899 r  w1[12]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.899    w1[12]_INST_0_i_1_n_0
+                                                                      r  w1[15]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    20.015 f  w1[15]_INST_0_i_1/O[2]
+                         net (fo=4, unplaced)         0.268    20.283    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/rounded_V_4_fu_527_p2[14]
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/I2
+                         LUT3 (Prop_lut3_I2_O)        0.130    20.413 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/O
+                         net (fo=1, unplaced)         0.000    20.413    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    20.675 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/CO[1]
+                         net (fo=16, unplaced)        0.223    20.898    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/icmp_ln1027_3_fu_557_p2
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[13]_INST_0/I1
+                         LUT5 (Prop_lut5_I1_O)        0.120    21.018 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[13]_INST_0/O
+                         net (fo=2, unset)            0.508    21.526    w1[13]
+                                                                      r  w1[13] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.526    
+  -------------------------------------------------------------------
+                         slack                                  3.439    
+
+Slack (MET) :             3.439ns  (required time - arrival time)
+  Source:                 d[0]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            w1[14]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.026ns  (logic 5.094ns (56.436%)  route 3.932ns (43.564%))
+  Logic Levels:           23  (CARRY4=15 DSP48E1=1 LUT1=2 LUT2=1 LUT3=2 LUT5=1 LUT6=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  d[0] (IN)
+                         net (fo=1, unset)            0.508    13.008    d[0]
+                                                                      r  e[3]_INST_0_i_5/I3
+                         LUT6 (Prop_lut6_I3_O)        0.043    13.051 r  e[3]_INST_0_i_5/O
+                         net (fo=1, unplaced)         0.334    13.385    e[3]_INST_0_i_5_n_0
+                                                                      r  e[3]_INST_0_i_1/S[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.281    13.666 r  e[3]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    13.673    e[3]_INST_0_i_1_n_0
+                                                                      r  e[7]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.723 r  e[7]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.723    e[7]_INST_0_i_1_n_0
+                                                                      r  e[11]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.773 r  e[11]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.773    e[11]_INST_0_i_1_n_0
+                                                                      r  e[15]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    13.927 f  e[15]_INST_0_i_2/O[3]
+                         net (fo=18, unplaced)        0.513    14.440    e[15]_INST_0_i_2_n_4
+                                                                      f  e[15]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.124    14.564 r  e[15]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    14.564    e[15]_INST_0_i_4_n_0
+                                                                      r  e[15]_INST_0_i_1/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    14.826 r  e[15]_INST_0_i_1/CO[1]
+                         net (fo=16, unplaced)        0.223    15.049    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/CO[0]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/I0
+                         LUT3 (Prop_lut3_I0_O)        0.120    15.169 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/O
+                         net (fo=75, unplaced)        0.434    15.603    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/A[15]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392    17.995 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/P[1]
+                         net (fo=1, unplaced)         0.434    18.428    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p__0[1]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043    18.471 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/O
+                         net (fo=1, unplaced)         0.000    18.471    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246    18.717 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/CO[3]
+                         net (fo=1, unplaced)         0.007    18.724    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.774 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CO[3]
+                         net (fo=1, unplaced)         0.000    18.774    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.824 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CO[3]
+                         net (fo=1, unplaced)         0.000    18.824    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.874 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    18.874    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.028 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/O[3]
+                         net (fo=2, unplaced)         0.467    19.495    mag_V_8_fu_507_p2[19]
+                                                                      f  w1[4]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.120    19.615 r  w1[4]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    19.615    w1[4]_INST_0_i_4_n_0
+                                                                      r  w1[4]_INST_0_i_1/S[2]
+                         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.177    19.792 r  w1[4]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    19.799    w1[4]_INST_0_i_1_n_0
+                                                                      r  w1[8]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.849 r  w1[8]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.849    w1[8]_INST_0_i_1_n_0
+                                                                      r  w1[12]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.899 r  w1[12]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.899    w1[12]_INST_0_i_1_n_0
+                                                                      r  w1[15]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    20.015 f  w1[15]_INST_0_i_1/O[2]
+                         net (fo=4, unplaced)         0.268    20.283    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/rounded_V_4_fu_527_p2[14]
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/I2
+                         LUT3 (Prop_lut3_I2_O)        0.130    20.413 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/O
+                         net (fo=1, unplaced)         0.000    20.413    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    20.675 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/CO[1]
+                         net (fo=16, unplaced)        0.223    20.898    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/icmp_ln1027_3_fu_557_p2
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[14]_INST_0/I1
+                         LUT5 (Prop_lut5_I1_O)        0.120    21.018 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[14]_INST_0/O
+                         net (fo=2, unset)            0.508    21.526    w1[14]
+                                                                      r  w1[14] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.526    
+  -------------------------------------------------------------------
+                         slack                                  3.439    
+
+Slack (MET) :             3.439ns  (required time - arrival time)
+  Source:                 d[0]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            w1[15]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.026ns  (logic 5.094ns (56.436%)  route 3.932ns (43.564%))
+  Logic Levels:           23  (CARRY4=15 DSP48E1=1 LUT1=2 LUT2=1 LUT3=2 LUT5=1 LUT6=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  d[0] (IN)
+                         net (fo=1, unset)            0.508    13.008    d[0]
+                                                                      r  e[3]_INST_0_i_5/I3
+                         LUT6 (Prop_lut6_I3_O)        0.043    13.051 r  e[3]_INST_0_i_5/O
+                         net (fo=1, unplaced)         0.334    13.385    e[3]_INST_0_i_5_n_0
+                                                                      r  e[3]_INST_0_i_1/S[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.281    13.666 r  e[3]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    13.673    e[3]_INST_0_i_1_n_0
+                                                                      r  e[7]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.723 r  e[7]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.723    e[7]_INST_0_i_1_n_0
+                                                                      r  e[11]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.773 r  e[11]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.773    e[11]_INST_0_i_1_n_0
+                                                                      r  e[15]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    13.927 f  e[15]_INST_0_i_2/O[3]
+                         net (fo=18, unplaced)        0.513    14.440    e[15]_INST_0_i_2_n_4
+                                                                      f  e[15]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.124    14.564 r  e[15]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    14.564    e[15]_INST_0_i_4_n_0
+                                                                      r  e[15]_INST_0_i_1/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    14.826 r  e[15]_INST_0_i_1/CO[1]
+                         net (fo=16, unplaced)        0.223    15.049    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/CO[0]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/I0
+                         LUT3 (Prop_lut3_I0_O)        0.120    15.169 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/O
+                         net (fo=75, unplaced)        0.434    15.603    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/A[15]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392    17.995 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/P[1]
+                         net (fo=1, unplaced)         0.434    18.428    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p__0[1]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043    18.471 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/O
+                         net (fo=1, unplaced)         0.000    18.471    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246    18.717 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/CO[3]
+                         net (fo=1, unplaced)         0.007    18.724    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.774 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CO[3]
+                         net (fo=1, unplaced)         0.000    18.774    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.824 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CO[3]
+                         net (fo=1, unplaced)         0.000    18.824    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.874 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    18.874    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.028 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/O[3]
+                         net (fo=2, unplaced)         0.467    19.495    mag_V_8_fu_507_p2[19]
+                                                                      f  w1[4]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.120    19.615 r  w1[4]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    19.615    w1[4]_INST_0_i_4_n_0
+                                                                      r  w1[4]_INST_0_i_1/S[2]
+                         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.177    19.792 r  w1[4]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    19.799    w1[4]_INST_0_i_1_n_0
+                                                                      r  w1[8]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.849 r  w1[8]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.849    w1[8]_INST_0_i_1_n_0
+                                                                      r  w1[12]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.899 r  w1[12]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.899    w1[12]_INST_0_i_1_n_0
+                                                                      r  w1[15]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    20.015 f  w1[15]_INST_0_i_1/O[2]
+                         net (fo=4, unplaced)         0.268    20.283    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/rounded_V_4_fu_527_p2[14]
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/I2
+                         LUT3 (Prop_lut3_I2_O)        0.130    20.413 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/O
+                         net (fo=1, unplaced)         0.000    20.413    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    20.675 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/CO[1]
+                         net (fo=16, unplaced)        0.223    20.898    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/icmp_ln1027_3_fu_557_p2
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0/I3
+                         LUT5 (Prop_lut5_I3_O)        0.120    21.018 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0/O
+                         net (fo=16, unset)           0.508    21.526    w1[15]
+                                                                      r  w1[15] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.526    
+  -------------------------------------------------------------------
+                         slack                                  3.439    
+
+Slack (MET) :             3.439ns  (required time - arrival time)
+  Source:                 d[0]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            w1[1]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.026ns  (logic 5.094ns (56.436%)  route 3.932ns (43.564%))
+  Logic Levels:           23  (CARRY4=15 DSP48E1=1 LUT1=2 LUT2=1 LUT3=2 LUT5=1 LUT6=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  d[0] (IN)
+                         net (fo=1, unset)            0.508    13.008    d[0]
+                                                                      r  e[3]_INST_0_i_5/I3
+                         LUT6 (Prop_lut6_I3_O)        0.043    13.051 r  e[3]_INST_0_i_5/O
+                         net (fo=1, unplaced)         0.334    13.385    e[3]_INST_0_i_5_n_0
+                                                                      r  e[3]_INST_0_i_1/S[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.281    13.666 r  e[3]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    13.673    e[3]_INST_0_i_1_n_0
+                                                                      r  e[7]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.723 r  e[7]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.723    e[7]_INST_0_i_1_n_0
+                                                                      r  e[11]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.773 r  e[11]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.773    e[11]_INST_0_i_1_n_0
+                                                                      r  e[15]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    13.927 f  e[15]_INST_0_i_2/O[3]
+                         net (fo=18, unplaced)        0.513    14.440    e[15]_INST_0_i_2_n_4
+                                                                      f  e[15]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.124    14.564 r  e[15]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    14.564    e[15]_INST_0_i_4_n_0
+                                                                      r  e[15]_INST_0_i_1/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    14.826 r  e[15]_INST_0_i_1/CO[1]
+                         net (fo=16, unplaced)        0.223    15.049    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/CO[0]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/I0
+                         LUT3 (Prop_lut3_I0_O)        0.120    15.169 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/O
+                         net (fo=75, unplaced)        0.434    15.603    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/A[15]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392    17.995 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/P[1]
+                         net (fo=1, unplaced)         0.434    18.428    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p__0[1]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043    18.471 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/O
+                         net (fo=1, unplaced)         0.000    18.471    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246    18.717 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/CO[3]
+                         net (fo=1, unplaced)         0.007    18.724    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.774 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CO[3]
+                         net (fo=1, unplaced)         0.000    18.774    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.824 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CO[3]
+                         net (fo=1, unplaced)         0.000    18.824    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.874 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    18.874    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.028 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/O[3]
+                         net (fo=2, unplaced)         0.467    19.495    mag_V_8_fu_507_p2[19]
+                                                                      f  w1[4]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.120    19.615 r  w1[4]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    19.615    w1[4]_INST_0_i_4_n_0
+                                                                      r  w1[4]_INST_0_i_1/S[2]
+                         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.177    19.792 r  w1[4]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    19.799    w1[4]_INST_0_i_1_n_0
+                                                                      r  w1[8]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.849 r  w1[8]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.849    w1[8]_INST_0_i_1_n_0
+                                                                      r  w1[12]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.899 r  w1[12]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.899    w1[12]_INST_0_i_1_n_0
+                                                                      r  w1[15]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    20.015 f  w1[15]_INST_0_i_1/O[2]
+                         net (fo=4, unplaced)         0.268    20.283    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/rounded_V_4_fu_527_p2[14]
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/I2
+                         LUT3 (Prop_lut3_I2_O)        0.130    20.413 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/O
+                         net (fo=1, unplaced)         0.000    20.413    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    20.675 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/CO[1]
+                         net (fo=16, unplaced)        0.223    20.898    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/icmp_ln1027_3_fu_557_p2
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[1]_INST_0/I1
+                         LUT5 (Prop_lut5_I1_O)        0.120    21.018 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[1]_INST_0/O
+                         net (fo=2, unset)            0.508    21.526    w1[1]
+                                                                      r  w1[1] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.526    
+  -------------------------------------------------------------------
+                         slack                                  3.439    
+
+Slack (MET) :             3.439ns  (required time - arrival time)
+  Source:                 d[0]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            w1[2]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.026ns  (logic 5.094ns (56.436%)  route 3.932ns (43.564%))
+  Logic Levels:           23  (CARRY4=15 DSP48E1=1 LUT1=2 LUT2=1 LUT3=2 LUT5=1 LUT6=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  d[0] (IN)
+                         net (fo=1, unset)            0.508    13.008    d[0]
+                                                                      r  e[3]_INST_0_i_5/I3
+                         LUT6 (Prop_lut6_I3_O)        0.043    13.051 r  e[3]_INST_0_i_5/O
+                         net (fo=1, unplaced)         0.334    13.385    e[3]_INST_0_i_5_n_0
+                                                                      r  e[3]_INST_0_i_1/S[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.281    13.666 r  e[3]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    13.673    e[3]_INST_0_i_1_n_0
+                                                                      r  e[7]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.723 r  e[7]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.723    e[7]_INST_0_i_1_n_0
+                                                                      r  e[11]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.773 r  e[11]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.773    e[11]_INST_0_i_1_n_0
+                                                                      r  e[15]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    13.927 f  e[15]_INST_0_i_2/O[3]
+                         net (fo=18, unplaced)        0.513    14.440    e[15]_INST_0_i_2_n_4
+                                                                      f  e[15]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.124    14.564 r  e[15]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    14.564    e[15]_INST_0_i_4_n_0
+                                                                      r  e[15]_INST_0_i_1/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    14.826 r  e[15]_INST_0_i_1/CO[1]
+                         net (fo=16, unplaced)        0.223    15.049    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/CO[0]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/I0
+                         LUT3 (Prop_lut3_I0_O)        0.120    15.169 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/O
+                         net (fo=75, unplaced)        0.434    15.603    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/A[15]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392    17.995 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/P[1]
+                         net (fo=1, unplaced)         0.434    18.428    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p__0[1]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043    18.471 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/O
+                         net (fo=1, unplaced)         0.000    18.471    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246    18.717 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/CO[3]
+                         net (fo=1, unplaced)         0.007    18.724    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.774 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CO[3]
+                         net (fo=1, unplaced)         0.000    18.774    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.824 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CO[3]
+                         net (fo=1, unplaced)         0.000    18.824    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.874 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    18.874    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.028 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/O[3]
+                         net (fo=2, unplaced)         0.467    19.495    mag_V_8_fu_507_p2[19]
+                                                                      f  w1[4]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.120    19.615 r  w1[4]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    19.615    w1[4]_INST_0_i_4_n_0
+                                                                      r  w1[4]_INST_0_i_1/S[2]
+                         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.177    19.792 r  w1[4]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    19.799    w1[4]_INST_0_i_1_n_0
+                                                                      r  w1[8]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.849 r  w1[8]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.849    w1[8]_INST_0_i_1_n_0
+                                                                      r  w1[12]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.899 r  w1[12]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.899    w1[12]_INST_0_i_1_n_0
+                                                                      r  w1[15]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    20.015 f  w1[15]_INST_0_i_1/O[2]
+                         net (fo=4, unplaced)         0.268    20.283    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/rounded_V_4_fu_527_p2[14]
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/I2
+                         LUT3 (Prop_lut3_I2_O)        0.130    20.413 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/O
+                         net (fo=1, unplaced)         0.000    20.413    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    20.675 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/CO[1]
+                         net (fo=16, unplaced)        0.223    20.898    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/icmp_ln1027_3_fu_557_p2
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[2]_INST_0/I1
+                         LUT5 (Prop_lut5_I1_O)        0.120    21.018 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[2]_INST_0/O
+                         net (fo=2, unset)            0.508    21.526    w1[2]
+                                                                      r  w1[2] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.526    
+  -------------------------------------------------------------------
+                         slack                                  3.439    
+
+Slack (MET) :             3.439ns  (required time - arrival time)
+  Source:                 d[0]
+                            (input port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            w1[3]
+                            (output port clocked by clk  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk
+  Path Type:              Max at Slow Process Corner
+  Requirement:            12.500ns  (clk rise@25.000ns - clk fall@12.500ns)
+  Data Path Delay:        9.026ns  (logic 5.094ns (56.436%)  route 3.932ns (43.564%))
+  Logic Levels:           23  (CARRY4=15 DSP48E1=1 LUT1=2 LUT2=1 LUT3=2 LUT5=1 LUT6=1)
+  Input Delay:            0.000ns
+  Output Delay:           0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk fall edge)       12.500    12.500 f  
+                         input delay                  0.000    12.500    
+                                                      0.000    12.500 r  d[0] (IN)
+                         net (fo=1, unset)            0.508    13.008    d[0]
+                                                                      r  e[3]_INST_0_i_5/I3
+                         LUT6 (Prop_lut6_I3_O)        0.043    13.051 r  e[3]_INST_0_i_5/O
+                         net (fo=1, unplaced)         0.334    13.385    e[3]_INST_0_i_5_n_0
+                                                                      r  e[3]_INST_0_i_1/S[0]
+                         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.281    13.666 r  e[3]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    13.673    e[3]_INST_0_i_1_n_0
+                                                                      r  e[7]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.723 r  e[7]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.723    e[7]_INST_0_i_1_n_0
+                                                                      r  e[11]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    13.773 r  e[11]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    13.773    e[11]_INST_0_i_1_n_0
+                                                                      r  e[15]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    13.927 f  e[15]_INST_0_i_2/O[3]
+                         net (fo=18, unplaced)        0.513    14.440    e[15]_INST_0_i_2_n_4
+                                                                      f  e[15]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.124    14.564 r  e[15]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    14.564    e[15]_INST_0_i_4_n_0
+                                                                      r  e[15]_INST_0_i_1/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    14.826 r  e[15]_INST_0_i_1/CO[1]
+                         net (fo=16, unplaced)        0.223    15.049    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/CO[0]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/I0
+                         LUT3 (Prop_lut3_I0_O)        0.120    15.169 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/e[15]_INST_0/O
+                         net (fo=75, unplaced)        0.434    15.603    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/A[15]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/A[29]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[1])
+                                                      2.392    17.995 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p/P[1]
+                         net (fo=1, unplaced)         0.434    18.428    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/p__0[1]
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043    18.471 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24/O
+                         net (fo=1, unplaced)         0.000    18.471    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_24_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246    18.717 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17/CO[3]
+                         net (fo=1, unplaced)         0.007    18.724    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_17_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.774 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12/CO[3]
+                         net (fo=1, unplaced)         0.000    18.774    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_12_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.824 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7/CO[3]
+                         net (fo=1, unplaced)         0.000    18.824    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_7_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    18.874 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    18.874    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_2_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154    19.028 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0_i_1/O[3]
+                         net (fo=2, unplaced)         0.467    19.495    mag_V_8_fu_507_p2[19]
+                                                                      f  w1[4]_INST_0_i_4/I0
+                         LUT1 (Prop_lut1_I0_O)        0.120    19.615 r  w1[4]_INST_0_i_4/O
+                         net (fo=1, unplaced)         0.000    19.615    w1[4]_INST_0_i_4_n_0
+                                                                      r  w1[4]_INST_0_i_1/S[2]
+                         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.177    19.792 r  w1[4]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.007    19.799    w1[4]_INST_0_i_1_n_0
+                                                                      r  w1[8]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.849 r  w1[8]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.849    w1[8]_INST_0_i_1_n_0
+                                                                      r  w1[12]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050    19.899 r  w1[12]_INST_0_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000    19.899    w1[12]_INST_0_i_1_n_0
+                                                                      r  w1[15]_INST_0_i_1/CI
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.116    20.015 f  w1[15]_INST_0_i_1/O[2]
+                         net (fo=4, unplaced)         0.268    20.283    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/rounded_V_4_fu_527_p2[14]
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/I2
+                         LUT3 (Prop_lut3_I2_O)        0.130    20.413 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14/O
+                         net (fo=1, unplaced)         0.000    20.413    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_14_n_0
+                                                                      r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/DI[0]
+                         CARRY4 (Prop_carry4_DI[0]_CO[1])
+                                                      0.262    20.675 f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[15]_INST_0_i_3/CO[1]
+                         net (fo=16, unplaced)        0.223    20.898    mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/icmp_ln1027_3_fu_557_p2
+                                                                      f  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0/I1
+                         LUT5 (Prop_lut5_I1_O)        0.120    21.018 r  mac_muladd_16s_16s_32s_33_1_1_U7/cross_lms_mac_muladd_16s_16s_32s_33_1_1_DSP48_3_U/w1[3]_INST_0/O
+                         net (fo=2, unset)            0.508    21.526    w1[3]
+                                                                      r  w1[3] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       25.000    25.000 r  
+                         clock pessimism              0.000    25.000    
+                         clock uncertainty           -0.035    24.965    
+                         output delay                -0.000    24.965    
+  -------------------------------------------------------------------
+                         required time                         24.965    
+                         arrival time                         -21.526    
+  -------------------------------------------------------------------
+                         slack                                  3.439    
+
+
+
+

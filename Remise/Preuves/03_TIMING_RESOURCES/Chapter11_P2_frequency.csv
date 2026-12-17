@@ -1,0 +1,2 @@
+configuration,wns_25_ns,whs_25_ns,critical_path_25_ns,min_period_projected_ns,fmax_projected_mhz,probe_period_ns,stage
+P2,9.609,0.184,3.334,14.78857421875,67.61977085878429,14.79,post-synthesis estimated routing

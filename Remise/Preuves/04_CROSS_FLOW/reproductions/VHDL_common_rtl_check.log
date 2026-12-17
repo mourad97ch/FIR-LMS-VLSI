@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# xsim v2022.2.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3783773 on Tue Feb 21 23:41:56 MST 2023
+# Start of session at: Wed Dec 16 02:04:03 2026
+# Process ID: 35372
+# Current directory: C:/Users/achra/AppData/Local/Temp/GEI1064_CROSS_VHDL
+# Command line: xsim.exe -log common_rtl_check.log -mode tcl -source {xsim.dir/cross_rtl_export/xsim_script.tcl}
+# Log file: C:/Users/achra/AppData/Local/Temp/GEI1064_CROSS_VHDL/common_rtl_check.log
+# Journal file: C:/Users/achra/AppData/Local/Temp/GEI1064_CROSS_VHDL\xsim.jou
+# Running On: Mourad, OS: Windows, CPU Frequency: 2918 MHz, CPU Physical cores: 10, Host memory: 16786 MB
+#-----------------------------------------------------------
+source xsim.dir/cross_rtl_export/xsim_script.tcl
+# xsim {cross_rtl_export} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Note: A1_RTL_CHECK samples=2000 errors=0
+Time: 100013500 ps  Iteration: 0  Process: /a1_lms_tb/line__19  File: C:/Users/achra/AppData/Local/Temp/GEI1064_CROSS_VHDL/a1_lms_tb.vhd
+Note: A1_RTL_PASS_REFERENCE
+Time: 100013500 ps  Iteration: 0  Process: /a1_lms_tb/line__19  File: C:/Users/achra/AppData/Local/Temp/GEI1064_CROSS_VHDL/a1_lms_tb.vhd
+$stop called at time : 100013500 ps
+exit
+INFO: [Common 17-206] Exiting xsim at Wed Dec 16 02:04:06 2026...

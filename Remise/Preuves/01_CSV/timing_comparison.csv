@@ -1,0 +1,5 @@
+﻿architecture,target_clock_ns,critical_path_ns,wns_ns,estimated_fmax_mhz,startpoint,endpoint,logic_levels,dominant_operator_chain,timing_pass,stage,method
+A0_FIR,25,7.239,5.226,68.73797085510036,gateway_in_fix16_14[15],gateway_out[33],17,multiply + four FIR sums,True,post-synthesis estimated routing,half-cycle: 1000/(2*(12.5-WNS))
+A1_LMS,25,20.167,-7.703,24.748799683215363,gw_x[15],gw_out_w0[0],43,FIR > Qy > error > Qe > mu_e > correction > weight update,False,post-synthesis estimated routing,half-cycle: 1000/(2*(12.5-WNS))
+A2_RLA_D1_5_D2_3,25,10.435,2.03,47.75549188156638,gw_x[15],gw_out_e[14],30,FIR product and sums > Qy > error > Qe,True,post-synthesis estimated routing,half-cycle: 1000/(2*(12.5-WNS)); projection not measured throughput
+A3_RLA_Retimed,25,3.334,9.609,69.51202558042542,gw_x[15],U0/a3_rla_dut_struct/fir/rt_produit0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/D,1,input > FIR product DSP > RT_produit0,True,post-synthesis estimated routing,all path groups: verified projection Tmin 14.386 ns; limiting register path 14.239 ns; not reciprocal of 3.334 ns

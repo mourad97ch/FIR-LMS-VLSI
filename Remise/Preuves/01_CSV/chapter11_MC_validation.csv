@@ -1,0 +1,9 @@
+configuration,samples,latency_samples,Emax_y_MC_reference,Emax_e_MC_reference,Ew_max_MC_reference,exact_match
+P0_ROUND_SAT,2000,1,0,0,0,1
+P1_ROUND_SAT,2000,1,0,0,0,1
+P1_TRUNC_SAT,2000,1,0,0,0,1
+P2_ROUND_SAT,2000,1,0,0,0,1
+P0_ROUND_WRAP,2000,1,0,0,0,1
+P1_ROUND_WRAP,2000,1,0,0,0,1
+P1_TRUNC_WRAP,2000,1,0,0,0,1
+P2_ROUND_WRAP,2000,1,0,0,0,1

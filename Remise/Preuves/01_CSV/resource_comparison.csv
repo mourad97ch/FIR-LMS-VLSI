@@ -1,0 +1,5 @@
+﻿architecture,lut,ff,dsp,bram,latency_cycles,estimated_fmax_mhz,latency_definition
+A0_FIR,135,70,5,0,0,68.73797085510036,additional arithmetic registers
+A1_LMS,395,150,16,0,0,24.748799683215363,y/e/new weights combinational; state delay one sample = two base cycles
+A2_RLA_D1_5_D2_3,853,1216,16,0,0,47.75549188156638,zero additional output sample delay; D1/D2 adaptation states distinct from output latency
+A3_RLA_Retimed,860,1456,16,0,2,69.51202558042542,one sample = two base cycles = 50 ns; observation ports aligned

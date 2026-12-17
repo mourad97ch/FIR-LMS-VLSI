@@ -1,0 +1,9 @@
+configuration,amplitude_factor,N_overflow,max_abs_weight,MSE_ss,MSE_y_vs_stress_HP,HP_reference_finite,HP_reference_bounded,HP_max_abs_weight,scope
+P0_ROUND_SAT,8,5348,1.99993896484375,0,NaN,1,0,1.50722990845763e+198,Auxiliary amplitude stress only; HP bounded flag means all finite and max_abs_weight<=10; MSE unavailable if divergent
+P1_ROUND_SAT,8,5348,1.999755859375,0,NaN,1,0,1.50722990845763e+198,Auxiliary amplitude stress only; HP bounded flag means all finite and max_abs_weight<=10; MSE unavailable if divergent
+P1_TRUNC_SAT,8,5348,1.999755859375,0,NaN,1,0,1.50722990845763e+198,Auxiliary amplitude stress only; HP bounded flag means all finite and max_abs_weight<=10; MSE unavailable if divergent
+P2_ROUND_SAT,8,5348,1.9990234375,0,NaN,1,0,1.50722990845763e+198,Auxiliary amplitude stress only; HP bounded flag means all finite and max_abs_weight<=10; MSE unavailable if divergent
+P0_ROUND_WRAP,8,3311,0,0,NaN,1,0,1.50722990845763e+198,Auxiliary amplitude stress only; HP bounded flag means all finite and max_abs_weight<=10; MSE unavailable if divergent
+P1_ROUND_WRAP,8,3311,0,0,NaN,1,0,1.50722990845763e+198,Auxiliary amplitude stress only; HP bounded flag means all finite and max_abs_weight<=10; MSE unavailable if divergent
+P1_TRUNC_WRAP,8,3311,0,0,NaN,1,0,1.50722990845763e+198,Auxiliary amplitude stress only; HP bounded flag means all finite and max_abs_weight<=10; MSE unavailable if divergent
+P2_ROUND_WRAP,8,3311,0,0,NaN,1,0,1.50722990845763e+198,Auxiliary amplitude stress only; HP bounded flag means all finite and max_abs_weight<=10; MSE unavailable if divergent

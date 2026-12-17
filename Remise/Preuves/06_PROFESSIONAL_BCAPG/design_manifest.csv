@@ -1,0 +1,6 @@
+architecture,model,sha256,revision,toolchain,stage,dataset
+A0,00_MODELS/A0_FIR.slx,aa65902a128e02f44bb291d9d9c3537bc34ddf8700b00a55284122801cac07c9,8ecc23e,MATLAB R2021b / Model Composer 2022.2 / Vivado 2022.2.2,post-synthèse,"jeu commun, 2000 points"
+A1,00_MODELS/A1_LMS.slx,cbdb582bee653624c668912bcd3a02fb393abcf5908a131c83f2b199215bbac0,488785d,MATLAB R2021b / Model Composer 2022.2 / Vivado 2022.2.2,post-synthèse,"jeu commun, 2000 points"
+A2,00_MODELS/A2_RLA_D1_5_D2_3.slx,e56eb1652b88a559a08d2c79570f8b395ea7fd5fcac6b6af07fd7339cab50b52,fb5e196,MATLAB R2021b / Model Composer 2022.2 / Vivado 2022.2.2,post-synthèse,"jeu commun, 2000 points"
+A3,00_MODELS/A3_RLA_Retimed.slx,800924de49207ef93d7b780ec3ae66aba5208d22c5462d1c212adf5bf7b859a0,ae2f1ad,MATLAB R2021b / Model Composer 2022.2 / Vivado 2022.2.2,post-synthèse,"jeu commun, 2000 points"
+A3/P1,00_MODELS/Chapter11/Chapter11_P1_ROUND_SAT.slx,ac5d175d6c8de8b62311c05c053d1bfa8c3ba6ab3eade3794ba6bfe85dd5a022,Étude locale basée sur ae2f1ad,MATLAB R2021b / Model Composer 2022.2 / Vivado 2022.2.2,post-synthèse,"jeu commun, 2000 points"

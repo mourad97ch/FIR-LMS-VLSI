@@ -1,0 +1,4 @@
+﻿transition,baseline,candidate,G_CP_percent,G_f_percent,delta_WNS_ns,delta_LUT,delta_FF,delta_DSP,delta_latency_samples,limitation
+RLA,A1,A2,48.2570536024198,92.96084049665711,9.733,458,1066,0,0,CP is delay of worst-slack path at 25 ns; A3 also has a 14.239 ns full-cycle internal path; Fmax projections use all relevant groups
+RET,A2,A3,68.04983229516053,45.55818156541083,7.579000000000001,7,240,0,1,CP is delay of worst-slack path at 25 ns; A3 also has a 14.239 ns full-cycle internal path; Fmax projections use all relevant groups
+TOTAL,A1,A3,83.46804185054793,180.87029056026694,17.312,465,1306,0,1,CP is delay of worst-slack path at 25 ns; A3 also has a 14.239 ns full-cycle internal path; Fmax projections use all relevant groups

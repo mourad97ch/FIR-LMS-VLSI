@@ -1,0 +1,6 @@
+result,source,derivation,scope
+A0 à A3,01_CSV/A0_A3_comparison.csv,Assemblage CSV et rapports natifs,Post-synthèse
+P1,01_CSV/chapter11_precision.csv;01_CSV/chapter11_hardware.csv,Simulations et synthèses locales,Nominal et stress distingués
+Flots,04_CROSS_FLOW/SOURCE_MAP.md,Archives et reproductions séparées,Voir classe de comparabilité
+Contrôles,05_TEAM_BCAPG/team_cross_checks.csv,Recalcul depuis traces archivées,Contrôle automatisé
+Économie,07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx,Heures estimées et taux pédagogiques,"R1 reconstruit, classe S conditionnelle"

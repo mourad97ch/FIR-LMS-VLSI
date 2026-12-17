@@ -1,0 +1,8 @@
+criterion,selected_architecture,selected_precision,measured_value,comparison_reference,engineering_interpretation,decision_status
+Timing,A3_FINAL,P1_ROUND_SAT,"WNS +9,609 ns ; WHS +0,184 ns","A1 WNS −7,703 ns ; A2 +2,030 ns",Admissible post-synthèse à 25 ns,Recommandation technique locale ; accord collectif non attesté
+Ressources,A3_FINAL,P1_ROUND_SAT,809 LUT ; 1316 FF ; 16 DSP ; 0 BRAM,P0 : 890 LUT /1456 FF ; A3 historique 860/1456,"−9,10 % LUT et −9,62 % FF contre P0 comparable",Recommandation technique locale ; accord collectif non attesté
+Précision,A3_FINAL,P1_ROUND_SAT,"SNRq 57,847771759 dB ; Emax_y 0,002514774761","P0 SNRq 65,401895912 ; P2 41,907576938","P1 satisfait le critère de travail 55 dB, P2 rejeté",Recommandation technique locale ; accord collectif non attesté
+Adaptation,A3_FINAL,P1_ROUND_SAT,"MSE_ss 0,000126930475 ; overflow 0/2000","P0 MSE_ss 0,000125779454","+0,915 % de MSE finale ; convergence observée sur un jeu",Recommandation technique locale ; accord collectif non attesté
+Latence et débit,A3_FINAL,P1_ROUND_SAT,1 échantillon ajouté = 50 ns ; cadence 20 Méch/s,A2 : 0 échantillon ajouté ; même cadence,Coût accepté pour marge ; vérifier budget système,Recommandation technique locale ; accord collectif non attesté
+Complexité,A3_FINAL,P1_ROUND_SAT,"RLA 5/3, cut-set, état et formats hétérogènes","HLS parallèle : LMS conventionnel, 561 LUT/132 FF/10 DSP",A3 pour objectif RLA ; HLS pour besoin conventionnel,Recommandation technique locale ; accord collectif non attesté
+Limite,A3_FINAL,P1_ROUND_SAT,"Routage, carte et puissance non mesurés",Rapports post-synthèse OOC,"Candidate au transfert, sans qualification système",Recommandation technique locale ; accord collectif non attesté

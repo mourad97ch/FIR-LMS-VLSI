@@ -1,0 +1,15 @@
+activity_id,R1_hours,R2_hours,delta_hours,R1_cost,R2_cost,delta_cost,reason
+W01,12,10,-2,1200,1000,-200,"Référentiels, états, cadence déjà définis"
+W02,12,20,8,1200,2000,800,A3 : +240 FF et un échantillon de retard contre A2
+W03,8,16,8,800,1600,800,"P1 : 57,848 dB, 809 LUT, conversions hétérogènes"
+W04,8,12,4,800,1200,400,Alignement 2000 points et régressions quantification
+W05,12,14,2,1200,1400,200,"Coeur valide, packaging système non réalisé"
+W06,20,24,4,2000,2400,400,Aucune interface AXI validée ; aligner CE et transactions
+W07,12,16,4,1200,1600,400,Contrat demi-cycle OOC à convertir en contraintes système
+W08,16,20,4,1600,2000,400,Driver et synchronisation à développer
+W09,16,20,4,1600,2000,400,2000 points coeur ne couvrent pas AXI et back-pressure
+W10,16,24,8,1600,2400,800,"WNS positif post-synthèse, routage physique non mesuré"
+W11,16,24,8,960,1440,480,Aucun essai carte ni puissance
+W12,12,20,8,720,1200,480,"Plusieurs précisions, reset et conditions de transfert"
+W13,12,16,4,1200,1600,400,"Fiches, sources, limites et manuel IP"
+W14,8,12,4,800,1200,400,Revue et décision de transfert à organiser

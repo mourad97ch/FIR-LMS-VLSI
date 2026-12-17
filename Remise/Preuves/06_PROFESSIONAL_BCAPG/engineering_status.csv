@@ -1,0 +1,10 @@
+item,status,evidence
+MATLAB / MC P1,PASS,"2000 y/e/cinq poids, référence fixe P1 ; erreur entière 0"
+A2 / A3 16 bits,PASS,"2000 points alignés, égalité exacte ; retiming seul"
+A3_FINAL / A2 exact,NON REVENDIQUÉ,"P1 change la précision ; utiliser SNR/MSE, pas égalité bit à bit"
+Timing,PASS post-synthèse,"25 ns : WNS +9,609 / WHS +0,184 ; routage estimé"
+Overflow,PASS nominal,0 sur 2000 points ; stress hors domaine distinct
+Convergence,OBSERVÉE,"MSE_ss 0,000126930475 ; aucune preuve universelle"
+Ressources,MESURÉES en synthèse,"809 LUT, 1316 FF, 16 DSP, 0 BRAM"
+Post-implantation,NON MESURÉ,Pas de routage exécuté pour cette candidate
+Carte / puissance,NON MESURÉ,Pas de mesure physique

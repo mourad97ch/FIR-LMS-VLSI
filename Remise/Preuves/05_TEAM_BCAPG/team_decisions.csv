@@ -1,0 +1,6 @@
+decision_id,subject,decision,basis,scope
+D1,A2,RLA D1=5 D2=3,A2 passe le setup au contrat nominal,Décision technique documentée
+D2,A3,Coupure après les produits FIR,Équivalence alignée et marge améliorée,Décision technique documentée
+D3,Précision,P1 ROUND/SAT,"57,848 dB et 809 LUT",Décision technique documentée
+D4,Comparaison des flots,Comparer le LMS conventionnel entre outils,RLA et retiming forment une étude architecturale séparée,Décision technique documentée
+D5,Sélection,A3/P1 pour la cible RLA,"Cadence nominale post-synthèse avec +9,609 ns de WNS",Décision technique documentée

@@ -1,0 +1,5 @@
+﻿architecture,path_class,startpoint,endpoint,logic_levels,dominant_operator_chain,critical_path_ns,critical_requirement_ns,register_path_delay_ns,wns_ns
+A0,FIR,gateway_in_fix16_14[15],gateway_out[33],17,multiply > four FIR sums,7.239,12.5,N/A,5.226
+A1,mixed,gw_x[15],gw_out_w0[0],43,FIR > Qy > error > Qe > mu_e > correction > weight update,20.167,12.5,19.889,-7.703
+A2,error,gw_x[15],gw_out_e[14],30,FIR > Qy > error > Qe,10.435,12.5,10.156,2.03
+A3,retimed,gw_x[15],U0/a3_rla_dut_struct/fir/rt_produit0/srl_delay.synth_reg_srl_inst/partial_one.last_srlc33e/reg_array[0].fde_used.u2/D,1,input > FIR product DSP > RT_produit0,3.334,12.5,14.239,9.609

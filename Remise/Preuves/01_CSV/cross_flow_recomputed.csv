@@ -1,0 +1,4 @@
+implementation,samples,Emax_y_integer,Emax_e_integer,Ew_max_integer,nonzero_values
+HLS BASE,2000,0,0,0,0
+HLS PARALLELE,2000,0,0,0,0
+VHDL,2000,0,0,0,0

@@ -1,0 +1,4 @@
+test_case,samples,max_error_all_seven_outputs,latency_samples
+zero_input,2000,0,0
+signed_impulses_ties,2000,0,0
+signed_bounds,2000,0,0
