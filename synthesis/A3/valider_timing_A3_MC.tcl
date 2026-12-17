@@ -36,7 +36,7 @@ report_utilization -hierarchical -file $out/A3_MC_utilization_hierarchical.rpt
 report_exceptions -file $out/A3_MC_exceptions.rpt
 check_timing -verbose -file $out/A3_MC_check_timing.rpt
 write_checkpoint -force $out/A3_MC_analyzed.dcp
-write_verilog -force -mode funcsim -rename_top A3_MC_netlist $out/A3_MC_funcsim.v
+write_vhdl -force -mode funcsim -rename_top A3_MC_netlist $out/A3_MC_funcsim.vhd
 write_xdc -force $out/A3_MC_constraints.xdc
 puts A3_MC_TIMING_REPORTS_CREATED
 exit

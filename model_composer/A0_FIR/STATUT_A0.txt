@@ -58,11 +58,10 @@ REPRODUCTION
    Ce script lit le checkpoint A0_native_synth.dcp conserve dans le projet,
    contraint les interfaces et exporte les rapports et la netlist fonctionnelle.
 3. Dans MATLAB, executer preparer_validation_netlist_A0 : le dossier indique
-   contient input.hex, expected.hex, A0_netlist_tb.sv et la netlist.
-4. Dans ce dossier : xvlog --sv A0_netlist_tb.sv A0_corrected_funcsim.v
-   avec le glbl.v fourni par Vivado ; xelab A0_netlist_tb glbl
-   -L unisims_ver -L unimacro_ver -L secureip -s A0_netlist_check ;
-   xsim A0_netlist_check -runall. Verifier errors=0 et le message PASS.
+   contient input.hex et expected.hex. Exporter la netlist fonctionnelle en VHDL.
+4. Lancer synthesis/A0/run_netlist.ps1 -Netlist <A0_corrected_funcsim.vhd>
+   -WorkDirectory <dossier des vecteurs>.
+   Verifier errors=0 et le message PASS.
 
 TRANSMISSION
 A0 est pret pour la verification croisee et la reprise par Haroun.

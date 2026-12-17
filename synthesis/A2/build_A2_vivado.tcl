@@ -14,4 +14,4 @@ report_timing_summary -report_unconstrained -file $here/A2_VHDL_timing_summary.r
 report_timing -max_paths 10 -input_pins -file $here/A2_VHDL_critical_paths.rpt
 report_timing -from [all_registers] -to [all_registers] -max_paths 10 -input_pins -file $here/A2_VHDL_register_paths.rpt
 check_timing -verbose -file $here/A2_VHDL_check_timing.rpt
-write_verilog -force -mode funcsim -rename_top a2_rla_netlist $here/A2_VHDL_funcsim.v
+write_vhdl -force -mode funcsim -rename_top a2_rla_netlist $here/A2_VHDL_funcsim.vhd

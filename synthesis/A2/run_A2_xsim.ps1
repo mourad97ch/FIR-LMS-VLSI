@@ -1,27 +1,41 @@
-param([switch]$Netlist)
-$ErrorActionPreference='Stop'
-$bin='C:/Xilinx/Vivado/2022.2/bin'
-Push-Location $PSScriptRoot
+param(
+    [switch]$Netlist,
+    [string]$NetlistPath = (Join-Path $PSScriptRoot 'A2_VHDL_funcsim.vhd'),
+    [string]$WorkDirectory = (Join-Path $env:TEMP 'GEI1064_A2_VHDL_RTL'),
+    [string]$VivadoBin = 'C:\Xilinx\Vivado\2022.2\bin'
+)
+
+$ErrorActionPreference = 'Stop'
+$env:PROCESSOR_ARCHITECTURE = 'AMD64'
+$rtl = Join-Path $PSScriptRoot 'a2_rla.vhd'
+$bench = Join-Path $PSScriptRoot 'a2_tb.vhd'
+New-Item -ItemType Directory -Force -Path $WorkDirectory | Out-Null
+$work = (Resolve-Path -LiteralPath $WorkDirectory).Path
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'vectors_XSIM.txt') -Destination $work -Force
+if ($Netlist) { $NetlistPath = (Resolve-Path -LiteralPath $NetlistPath).Path }
+
+Push-Location -LiteralPath $work
 try {
+    $sources = @($rtl, $bench)
+    if ($Netlist) { $sources = @($rtl, $NetlistPath, $bench) }
+    & (Join-Path $VivadoBin 'xvhdl.bat') --2008 @sources
+    if ($LASTEXITCODE) { throw 'A2 VHDL compilation failed' }
+
+    $snapshot = 'A2_RTL'
+    $top = 'work.a2_tb'
+    $arguments = @()
     if ($Netlist) {
-        & "$bin/xvlog.bat" -sv -d NETLIST a2_tb.sv A2_VHDL_funcsim.v "$bin/../data/verilog/src/glbl.v"
-        if ($LASTEXITCODE) { throw 'Netlist compilation failed' }
-        & "$bin/xelab.bat" a2_tb glbl -L unisims_ver -L unimacro_ver -L secureip -s A2_netlist
-        $snapshot='A2_netlist'
-    } else {
-        & "$bin/xvhdl.bat" --2008 a2_rla.vhd
-        if ($LASTEXITCODE) { throw 'VHDL compilation failed' }
-        & "$bin/xvlog.bat" -sv a2_tb.sv
-        if ($LASTEXITCODE) { throw 'Testbench compilation failed' }
-        & "$bin/xelab.bat" a2_tb -s A2_RTL
-        $snapshot='A2_RTL'
+        $snapshot = 'A2_netlist'
+        $top = 'work.a2_tb_netlist'
+        $arguments = @('-L','unisim','-L','unimacro','-L','secureip')
     }
-    if ($LASTEXITCODE) { throw 'Elaboration failed' }
-    & "$bin/xsim.bat" $snapshot -runall -log "$snapshot.log"
-    if ($LASTEXITCODE -or !(Select-String -LiteralPath "$snapshot.log" -SimpleMatch 'A2 PASS:')) {
+    & (Join-Path $VivadoBin 'xelab.bat') $top @arguments -s $snapshot
+    if ($LASTEXITCODE) { throw 'A2 elaboration failed' }
+    & (Join-Path $VivadoBin 'xsim.bat') $snapshot -runall -log "$snapshot.log"
+    if ($LASTEXITCODE -or !(Select-String -LiteralPath "$snapshot.log" -SimpleMatch 'A2 PASS:' -Quiet)) {
         throw 'A2 comparison failed'
     }
-    Move-Item -Force A2_RTL_observations.csv "${snapshot}_samples.csv"
+    Move-Item -LiteralPath 'A2_RTL_observations.csv' -Destination "${snapshot}_samples.csv" -Force
 } finally {
     Pop-Location
 }
