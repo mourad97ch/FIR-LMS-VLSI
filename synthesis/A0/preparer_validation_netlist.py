@@ -1,29 +1,51 @@
-"""Convert the frozen MATLAB/MC CSV into exact fixed-point simulator words."""
+"""Prepare exact simulator words from the MATLAB reference and the five FIR coefficients."""
+import argparse
 import csv
 from decimal import Decimal, ROUND_HALF_EVEN
 from pathlib import Path
-import sys
 
 root = Path(__file__).resolve().parents[2]
-dest = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name('simulation')
-dest.mkdir(parents=True, exist_ok=True)
-source = Path(sys.argv[2]) if len(sys.argv) > 2 else root/'data/csv'
-rows = list(csv.DictReader((source/'A0_FIR_signals.csv').open()))
-assert len(rows) == 2000
-def word(text, frac, bits):
-    scaled = Decimal(text) * (1 << frac)
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('output', type=Path, nargs='?', default=Path(__file__).with_name('simulation'))
+parser.add_argument('--dataset', choices=('historical', 'common'), default='historical')
+args = parser.parse_args()
+
+if args.dataset == 'historical':
+    data = root / 'data/csv'
+else:
+    data = root / 'synthesis/A0/common_regenerated'
+    if not (data / 'A0_FIR_signals.csv').is_file():
+        data = root / 'Remise/Preuves/01_CSV'
+
+def read_csv(name):
+    with (data / name).open(encoding='utf-8-sig', newline='') as stream:
+        return list(csv.DictReader(stream))
+
+def fixed_integer(text, fraction, bits):
+    scaled = Decimal(text) * (1 << fraction)
     exact = int(scaled.to_integral_value(rounding=ROUND_HALF_EVEN))
-    assert abs(scaled-exact) < Decimal('0.001'), 'CSV does not identify a fixed-point word'
-    assert -(1 << (bits-1)) <= exact < (1 << (bits-1))
-    return f'{exact & ((1 << bits)-1):0{(bits+3)//4}x}'
-for name, col, frac, bits in [('input.hex','x',14,16), ('expected.hex','y_matlab',28,36)]:
-    (dest/name).write_text('\n'.join(word(r[col], frac, bits) for r in rows)+'\n')
-samples=[int((Decimal(r['x'])*(1<<14)).to_integral_value()) for r in rows]
-coefs=list(csv.DictReader((source/'A0_FIR_coefficients.csv').open()))
-w=[int((Decimal(coefs[0][f'w{k}_matlab'])*(1<<14)).to_integral_value()) for k in range(5)]
-samples += [0]*8 + [-32768,32767,0,1,-1,16384,-16384,32766]*7
-expected=[sum(w[k]*samples[n-k] for k in range(5) if n>=k) for n in range(len(samples))]
-assert all(word(rows[n]['y_matlab'],28,36)==f'{expected[n]&((1<<36)-1):09x}' for n in range(2000))
-(dest/'input.hex').write_text('\n'.join(f'{v&65535:04x}' for v in samples)+'\n')
-(dest/'expected.hex').write_text('\n'.join(f'{v&((1<<36)-1):09x}' for v in expected)+'\n')
-print('A0_VALIDATION_WORDS=2000 official + 64 boundary/history vectors')
+    if abs(scaled - exact) >= Decimal('0.001') or not -(1 << (bits-1)) <= exact < (1 << (bits-1)):
+        raise ValueError(f'Invalid fixed-point sample: {text}')
+    return exact
+
+def write_words(filename, values, bits):
+    mask = (1 << bits) - 1
+    width = (bits + 3) // 4
+    words = (f'{value & mask:0{width}x}' for value in values)
+    (args.output / filename).write_text('\n'.join(words) + '\n', encoding='ascii')
+
+rows = read_csv('A0_FIR_signals.csv')
+if len(rows) != 2000:
+    raise ValueError('The reference must contain 2000 rows.')
+coefficients = read_csv('A0_FIR_coefficients.csv')[0]
+weights = [fixed_integer(coefficients[f'w{k}_matlab'], 14, 16) for k in range(5)]
+samples = [fixed_integer(row['x'], 14, 16) for row in rows]
+samples += [0] * 8 + [-32768, 32767, 0, 1, -1, 16384, -16384, 32766] * 7
+expected = [sum(weights[k] * samples[n-k] for k in range(min(5, n+1))) for n in range(len(samples))]
+reference = [fixed_integer(row['y_matlab'], 28, 36) for row in rows]
+if expected[:len(rows)] != reference:
+    raise ValueError('The integer FIR disagrees with the MATLAB reference.')
+args.output.mkdir(parents=True, exist_ok=True)
+write_words('input.hex', samples, 16)
+write_words('expected.hex', expected, 36)
+print(f'{len(samples)} vectors prepared ({args.dataset}).')

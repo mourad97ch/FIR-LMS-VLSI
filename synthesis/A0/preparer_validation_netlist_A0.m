@@ -20,7 +20,5 @@ fid=fopen(fullfile(destination,'input.hex'),'w');
 fprintf(fid,'%04X\n',uint16(mod(x,2^16)));fclose(fid);
 fid=fopen(fullfile(destination,'expected.hex'),'w');
 fprintf(fid,'%09X\n',uint64(mod(y,2^36)));fclose(fid);
-copyfile(fullfile(here,'A0_corrected_funcsim.v'),destination);
-copyfile(fullfile(here,'A0_netlist_tb.sv'),destination);
 fprintf('2000 vecteurs officiels et 64 cas limites exportes vers %s\n',destination);
 end

@@ -24,7 +24,7 @@ report_utilization -hierarchical -file $out/A0_utilization_hierarchical.rpt
 report_exceptions -file $out/A0_exceptions.rpt
 check_timing -verbose -file $out/A0_check_timing.rpt
 write_checkpoint -force $out/A0_corrected_synth.dcp
-write_verilog -force -mode funcsim -rename_top A0_corrected $out/A0_corrected_funcsim.v
+write_vhdl -force -mode funcsim -rename_top A0_corrected $out/A0_corrected_funcsim.vhd
 write_xdc -force $out/A0_analysis_constraints.xdc
 puts A0_CORRECTED_TIMING_COMPLETE
 exit
